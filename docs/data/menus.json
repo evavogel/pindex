@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T05:54+01:00",
+ "generated": "2026-12-02T08:12+01:00",
  "today": "2026-12-02",
  "estimated_portion_g": 550,
  "mensas": [
@@ -1446,7 +1446,7 @@
    "date": "2026-12-02",
    "line": "SOUL FOOD",
    "name": "Rindsschmorbraten & Lebkuchen-Jus",
-   "desc": "Butter-Polenta · Rotkraut",
+   "desc": "Butter-Polenta · Broccoli",
    "diet": "meat",
    "kcal": null,
    "protein": null,
@@ -1479,8 +1479,8 @@
    "mensa": "fusion",
    "date": "2026-12-02",
    "line": "VEGAN",
-   "name": "Küstenburger",
-   "desc": "Sesam-Bun · Krautsalat · Tartarsauce · Eisberg · Zwiebeln · Pommes Artisanales",
+   "name": "Gyros Burger",
+   "desc": "Sesam-Bun · Tzatziki · Eisberg · Zwiebeln · Pommes Artisanales",
    "diet": "vegan",
    "kcal": null,
    "protein": null,
@@ -1499,6 +1499,7 @@
    },
    "allergens": [
     "Gluten",
+    "Soja",
     "Sellerie",
     "Senf",
     "Sesam",
@@ -1548,7 +1549,7 @@
    "mensa": "fusion",
    "date": "2026-12-02",
    "line": "WORLD OF ASIA",
-   "name": "Spicy Katsu-Chicken",
+   "name": "Schweinsgeschnetzeltes Hoisin Sauce",
    "desc": "Jasminreis · Wok-Gemüse",
    "diet": "meat",
    "kcal": null,
