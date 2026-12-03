@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T10:21+01:00",
+ "generated": "2026-12-03T12:59+01:00",
  "today": "2026-12-03",
  "estimated_portion_g": 555,
  "mensas": [
@@ -1192,7 +1192,7 @@
    "mensa": "foodmarket",
    "date": "2026-12-03",
    "line": "green daily",
-   "name": "Rösti Burratella",
+   "name": "Gnocchi Burratella",
    "desc": "Tomaten Sauce · Cherry Tomaten · Zucchetti · Peperoni · Burrata Stracciatella · Basilikum Pesto",
    "diet": "vegetarian",
    "kcal": 499.5,
@@ -1219,6 +1219,7 @@
     "ext": 14.5
    },
    "allergens": [
+    "Gluten",
     "Ei",
     "Milch, Laktose",
     "Schalenfrüchte",
@@ -1232,8 +1233,8 @@
    "mensa": "foodmarket",
    "date": "2026-12-03",
    "line": "grill",
-   "name": "Chicken Crispy Bowl",
-   "desc": "Pouletschenkelsteak in Pankopanade · Umami BBQ Sauce · Karotten Krautsalat · Sushireis Sesam · Schnittlauch",
+   "name": "Chicken Nuggets Bowl",
+   "desc": "Umami BBQ Sauce · Karotten Krautsalat · Sushireis Sesam · Schnittlauch",
    "diet": "meat",
    "kcal": 838.0,
    "protein": 28.9,
