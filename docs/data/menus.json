@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T06:21+01:00",
+ "generated": "2026-12-03T10:21+01:00",
  "today": "2026-12-03",
  "estimated_portion_g": 555,
  "mensas": [
@@ -802,7 +802,7 @@
    "allergens": [
     "Gluten",
     "Soja",
-    "Sesam"
+    "Sulfite"
    ],
    "climate": null,
    "balanced": null,
@@ -839,10 +839,7 @@
     "ext": 13.9
    },
    "allergens": [
-    "Gluten",
-    "Soja",
-    "Sellerie",
-    "Senf"
+    "Sulfite"
    ],
    "climate": null,
    "balanced": null,
@@ -881,7 +878,8 @@
    "allergens": [
     "Gluten",
     "Soja",
-    "Sellerie"
+    "Sellerie",
+    "Sulfite"
    ],
    "climate": null,
    "balanced": null,
@@ -919,10 +917,9 @@
    },
    "allergens": [
     "Gluten",
-    "Ei",
     "Soja",
-    "Sellerie",
-    "Weichtiere"
+    "Sulfite",
+    "Lupinen"
    ],
    "climate": null,
    "balanced": null,
@@ -1147,6 +1144,7 @@
    "allergens": [
     "Gluten",
     "Milch, Laktose",
+    "Sellerie",
     "Sulfite"
    ],
    "climate": null,
@@ -1558,6 +1556,7 @@
     "Milch, Laktose",
     "Sellerie",
     "Senf",
+    "Sesam",
     "Sulfite",
     "Lupinen"
    ],
@@ -1588,7 +1587,6 @@
     "ext": 14.5
    },
    "allergens": [
-    "Erdnüsse",
     "Sellerie",
     "Senf",
     "Sulfite",
@@ -1603,7 +1601,7 @@
    "date": "2026-12-03",
    "line": "WORLD OF ASIA VEGI",
    "name": "Fried Rice mit Samosa",
-   "desc": "Spiegelei",
+   "desc": "Asia Gemüse",
    "diet": "vegetarian",
    "kcal": null,
    "protein": null,
@@ -1622,7 +1620,6 @@
    },
    "allergens": [
     "Gluten",
-    "Ei",
     "Soja",
     "Sellerie",
     "Senf",
