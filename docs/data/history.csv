@@ -2944,11 +2944,11 @@ Chinakohl · Zwiebeln · Peperoni · Lauch · Onsen-Ei",vegetarian,25.9,715.0,12
 2026-12-04,foodmarket,green daily,Spätzlipfanne mit Spiegelei,Spätzli · Pilze · Wurzelgemüse · Mangold · Krautstiel · Bergkäse · Petersilie,vegetarian,33.0,830.5,82.5,41.8,,7.7,4.7,550,True,7.0,11.5,14.5
 2026-12-04,foodmarket,grill,Beef Calvados,Rindfleisch · Calvadossauce · Nudeln · Gerösteter Rosenkohl · Silberzwiebeln · Croutons,meat,34.1,643.5,88.0,13.8,,14.3,2.8,550,True,10.5,13.5,16.5
 2026-12-04,foodmarket,pasta classica vegi,G`hacktes mit Hörnli,Pflanzenhack · Reibkäse · Apfelmus · Salat oder Lemonade,vegan,25.9,753.5,143.0,6.6,,19.2,1.8,550,True,7.0,11.5,14.5
-2026-12-04,foodmarket,pasta della nonna,Farfalle alla bufala,Tomatensugo · Büffel Mozzarella · Basilikumpesto · Rucola · Salat oder Lemonade,vegetarian,36.9,957.0,121.0,33.0,,10.4,4.1,550,True,9.5,13.5,16.5
+2026-12-04,foodmarket,pasta della nonna,Pasta Mascarpone,Tomatensugo · Mascarpone · Basilikumpesto · Rucola · Salat oder Lemonade,vegetarian,36.9,957.0,121.0,33.0,,10.4,4.1,550,True,9.5,13.5,16.5
 2026-12-04,foodmarket,pizza classica,Pizza Margherita,Salat oder Lemonade,vegetarian,54.5,1149.5,165.0,29.1,,6.0,7.2,550,True,7.0,11.5,14.5
-2026-12-04,fusion,MEATWORKS,Rindshacksteak,Wachholderbeeren-Sauce · Bratkartoffeln · Broccoli,meat,,,,,,,,,False,8.5,12.5,15.5
-2026-12-04,fusion,SOUL FOOD,Maispoularde Alfredo,Parmesansauce · Pappardelle · Grill-Gemüse,meat,,,,,,,,,False,12.5,15.5,18.5
-2026-12-04,fusion,VEGAN,Banh Mi,Soja-Geschnetzeltes · Süss-Saurem Gemüse · Gurken · Röstzwiebeln · Limetten-Dip,vegan,,,,,,,,,False,8.9,12.9,16.9
+2026-12-04,fusion,MEATWORKS,Rindshacksteak,Wachholderbeeren-Sauce · Kartoffelstock · Karotten,meat,,,,,,,,,False,8.5,12.5,15.5
+2026-12-04,fusion,SOUL FOOD,Maispoularde Alfredo,Parmesansauce · Pappardelle · Broccoli,meat,,,,,,,,,False,12.5,15.5,18.5
+2026-12-04,fusion,VEGAN,Currywurst,Pommes Frites · Salat oder Homemade Getränk,vegan,,,,,,,,,False,8.9,12.9,16.9
 2026-12-04,fusion,VEGI,Gefüllte Paprika & Feta,Ajvar-Reis · Tomatensauce · Salat oder Homemade-Getränk,vegetarian,,,,,,,,,False,7.0,11.5,14.5
 2026-12-04,fusion,WORLD OF ASIA,Pork-Pad Thai,Jasminreis · Wok-Gemüse,meat,,,,,,,,,False,10.5,12.9,14.5
 2026-12-04,fusion,WORLD OF ASIA VEGI,Chettinad Sweet Potato,Jasminreis · Wok-Gemüse,vegetarian,,,,,,,,,False,8.5,10.5,12.5
@@ -2980,7 +2980,7 @@ Chinakohl · Zwiebeln · Peperoni · Lauch · Onsen-Ei",vegetarian,25.9,715.0,12
 2026-12-04,polysnack,PASTA,Spaghetti Carbonara,Spaghetti · Speck-Rahmsauce · Reibkäse,meat,33.5,808.5,88.0,34.1,,7.7,3.2,550,True,10.9,12.9,15.9
 2026-12-04,polysnack,VERDE,Insalata Cesare,Lattich · Champignons · Cherry Tomaten · Traiteur Ei · Parmesanhobel · Croutons · Kresse · Add on: Pouletstr..,meat,41.2,764.5,20.9,55.0,,3.9,5.6,550,True,10.5,12.5,15.5
 2026-12-04,polyterrasse,GARDEN,Farfalle al Bufala,Tomatensugo · Büffel Mozzarella · Basilikumpesto · Rucola · Salat,vegetarian,27.5,775.5,93.5,31.4,,11.0,2.4,550,True,7.0,11.5,14.5
-2026-12-04,polyterrasse,HOME,Hokifilet à la Mer,Zitronenpfeffer Sauce · Salzkartoffeln · Blattspinat,fish,30.2,594.0,51.1,26.9,,7.7,4.0,550,True,8.5,12.5,15.5
+2026-12-04,polyterrasse,HOME,Hokifilet a la Mer oder Calamaresringli,Zitronenpfeffer Sauce · Salzkartoffeln · Blattspinat,fish,30.2,594.0,51.1,26.9,,7.7,4.0,550,True,8.5,12.5,15.5
 2026-12-04,polyterrasse,STREET,Curry Wurst,Pikante Sauce · Pommes Frites,meat,31.4,1012.0,88.0,55.0,,24.8,7.6,550,True,9.5,11.5,15.5
 2026-12-04,polyterrasse,VEGAN,Stir Fry Hack,Planted Hack · Sojasauce · Reis · Gurken · Karotten · Mungsprossen · Sesam · Koriander,vegan,31.9,577.5,99.0,13.8,,5.0,4.8,550,True,7.0,11.5,14.5
 2026-12-04,raemi59,global,Mejadra,"Linsen Reis Gericht, Gurken-Rüebli Salat, Sesam Dip",vegan,21.01,742.0,76.64,35.87,15.58,25.1,4.93,600.0,False,6.9,9.0,13.5

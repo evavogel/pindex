@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T07:12+01:00",
+ "generated": "2026-12-04T17:20+01:00",
  "today": "2026-12-04",
  "estimated_portion_g": 550,
  "mensas": [
@@ -760,14 +760,9 @@
     "ext": 14.5
    },
    "allergens": [
-    "Gluten",
-    "Erdnüsse",
-    "Soja",
     "Milch, Laktose",
-    "Schalenfrüchte",
-    "Senf",
-    "Sesam",
-    "Sulfite"
+    "Sulfite",
+    "Lupinen"
    ],
    "climate": null,
    "balanced": null,
@@ -806,10 +801,10 @@
    "allergens": [
     "Gluten",
     "Ei",
-    "Fisch",
     "Soja",
     "Sellerie",
-    "Weichtiere"
+    "Senf",
+    "Sulfite"
    ],
    "climate": null,
    "balanced": null,
@@ -848,7 +843,8 @@
    "allergens": [
     "Gluten",
     "Soja",
-    "Sellerie"
+    "Sulfite",
+    "Lupinen"
    ],
    "climate": null,
    "balanced": null,
@@ -886,10 +882,9 @@
    },
    "allergens": [
     "Gluten",
-    "Ei",
     "Soja",
-    "Sellerie",
-    "Weichtiere"
+    "Sulfite",
+    "Lupinen"
    ],
    "climate": null,
    "balanced": null,
@@ -1177,8 +1172,8 @@
    "mensa": "foodmarket",
    "date": "2026-12-04",
    "line": "pasta della nonna",
-   "name": "Farfalle alla bufala",
-   "desc": "Tomatensugo · Büffel Mozzarella · Basilikumpesto · Rucola · Salat oder Lemonade",
+   "name": "Pasta Mascarpone",
+   "desc": "Tomatensugo · Mascarpone · Basilikumpesto · Rucola · Salat oder Lemonade",
    "diet": "vegetarian",
    "kcal": 957.0,
    "protein": 36.9,
@@ -1258,7 +1253,7 @@
    "date": "2026-12-04",
    "line": "MEATWORKS",
    "name": "Rindshacksteak",
-   "desc": "Wachholderbeeren-Sauce · Bratkartoffeln · Broccoli",
+   "desc": "Wachholderbeeren-Sauce · Kartoffelstock · Karotten",
    "diet": "meat",
    "kcal": null,
    "protein": null,
@@ -1292,7 +1287,7 @@
    "date": "2026-12-04",
    "line": "SOUL FOOD",
    "name": "Maispoularde Alfredo",
-   "desc": "Parmesansauce · Pappardelle · Grill-Gemüse",
+   "desc": "Parmesansauce · Pappardelle · Broccoli",
    "diet": "meat",
    "kcal": null,
    "protein": null,
@@ -1311,6 +1306,7 @@
    },
    "allergens": [
     "Gluten",
+    "Ei",
     "Milch, Laktose",
     "Sellerie",
     "Senf",
@@ -1325,8 +1321,8 @@
    "mensa": "fusion",
    "date": "2026-12-04",
    "line": "VEGAN",
-   "name": "Banh Mi",
-   "desc": "Soja-Geschnetzeltes · Süss-Saurem Gemüse · Gurken · Röstzwiebeln · Limetten-Dip",
+   "name": "Currywurst",
+   "desc": "Pommes Frites · Salat oder Homemade Getränk",
    "diet": "vegan",
    "kcal": null,
    "protein": null,
@@ -1414,6 +1410,7 @@
    },
    "allergens": [
     "Gluten",
+    "Fisch",
     "Soja",
     "Sellerie",
     "Senf",
@@ -1449,6 +1446,7 @@
    "allergens": [
     "Sellerie",
     "Senf",
+    "Sesam",
     "Sulfite",
     "Lupinen"
    ],
@@ -2569,7 +2567,7 @@
    "mensa": "polyterrasse",
    "date": "2026-12-04",
    "line": "HOME",
-   "name": "Hokifilet à la Mer",
+   "name": "Hokifilet a la Mer oder Calamaresringli",
    "desc": "Zitronenpfeffer Sauce · Salzkartoffeln · Blattspinat",
    "diet": "fish",
    "kcal": 594.0,
@@ -2601,7 +2599,8 @@
     "Milch, Laktose",
     "Sellerie",
     "Senf",
-    "Sulfite"
+    "Sulfite",
+    "Weichtiere"
    ],
    "climate": null,
    "balanced": null,
