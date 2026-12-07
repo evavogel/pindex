@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T14:42+01:00",
+ "generated": "2026-12-07T18:19+01:00",
  "today": "2026-12-07",
  "estimated_portion_g": 540,
  "mensas": [
@@ -15924,6 +15924,71 @@
    "mensa": "obere",
    "error": "menu page returned no dishes",
    "kept": 0
+  },
+  {
+   "mensa": "untere",
+   "error": "KeyError: 'dish'",
+   "kept": 15
+  },
+  {
+   "mensa": "raemi59",
+   "error": "KeyError: 'dish'",
+   "kept": 10
+  },
+  {
+   "mensa": "platte14",
+   "error": "KeyError: 'dish'",
+   "kept": 10
+  },
+  {
+   "mensa": "insieme",
+   "error": "KeyError: 'dish'",
+   "kept": 10
+  },
+  {
+   "mensa": "zzm",
+   "error": "KeyError: 'dish'",
+   "kept": 10
+  },
+  {
+   "mensa": "irchel",
+   "error": "KeyError: 'dish'",
+   "kept": 25
+  },
+  {
+   "mensa": "yard",
+   "error": "KeyError: 'dish'",
+   "kept": 20
+  },
+  {
+   "mensa": "greenlab",
+   "error": "KeyError: 'dish'",
+   "kept": 10
+  },
+  {
+   "mensa": "tierspital",
+   "error": "KeyError: 'dish'",
+   "kept": 10
+  },
+  {
+   "mensa": "binzmuehle",
+   "error": "KeyError: 'dish'",
+   "kept": 10
+  },
+  {
+   "mensa": "bim11",
+   "error": "KeyError: 'dish'",
+   "kept": 15
+  },
+  {
+   "mensa": "cityport",
+   "error": "KeyError: 'dish'",
+   "kept": 5
+  },
+  {
+   "mensa": "botgarten",
+   "error": "KeyError: 'dish'",
+   "kept": 10
   },
   {
    "mensa": "polysnack",
