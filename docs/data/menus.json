@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-06T23:46+01:00",
- "today": "2026-12-06",
+ "generated": "2026-12-07T14:42+01:00",
+ "today": "2026-12-07",
  "estimated_portion_g": 540,
  "mensas": [
   {
@@ -276,8 +276,11 @@
     "ext": 15.9
    },
    "allergens": [
+    "Gluten",
     "Soja",
-    "Sellerie"
+    "Milch, Laktose",
+    "Sellerie",
+    "Sulfite"
    ],
    "climate": null,
    "balanced": null,
@@ -836,7 +839,9 @@
     "ext": 14.5
    },
    "allergens": [
-    "Gluten"
+    "Gluten",
+    "Fisch",
+    "Sulfite"
    ],
    "climate": null,
    "balanced": null,
@@ -873,10 +878,12 @@
     "ext": 13.9
    },
    "allergens": [
+    "Gluten",
     "Ei",
     "Erdnüsse",
     "Soja",
-    "Sulfite"
+    "Sulfite",
+    "Lupinen"
    ],
    "climate": null,
    "balanced": null,
@@ -914,7 +921,9 @@
    },
    "allergens": [
     "Gluten",
-    "Soja"
+    "Soja",
+    "Sulfite",
+    "Lupinen"
    ],
    "climate": null,
    "balanced": null,
@@ -951,13 +960,9 @@
     "ext": 16.5
    },
    "allergens": [
-    "Gluten",
-    "Ei",
     "Soja",
-    "Milch, Laktose",
-    "Sellerie",
-    "Senf",
-    "Weichtiere"
+    "Sulfite",
+    "Lupinen"
    ],
    "climate": null,
    "balanced": null,
@@ -1084,6 +1089,84 @@
    "climate": null,
    "balanced": null,
    "url": "https://ethz.ch/en/campus/getting-to-know/cafes-restaurants-shops/gastronomy/restaurants-and-cafeterias/zentrum/dozentenfoyer.html"
+  },
+  {
+   "mensa": "foodlab",
+   "date": "2026-12-07",
+   "line": "East",
+   "name": "Korean Fried Rice",
+   "desc": "Jasminreis · Ei · Kimchi · Karotten · Nori Algen · Gyoza",
+   "diet": "vegetarian",
+   "kcal": 712.8,
+   "protein": 18.4,
+   "carbs": 118.8,
+   "fat": 17.3,
+   "fiber": null,
+   "sugar": 6.5,
+   "salt": 5.8,
+   "weight": 540,
+   "estimated": true,
+   "per100": {
+    "kcal": 132,
+    "protein": 3.4,
+    "fat": 3.2,
+    "carbs": 22.0,
+    "sugar": 1.2,
+    "salt": 1.08,
+    "satfat": 0.6
+   },
+   "prices": {
+    "stud": 8.9,
+    "staff": 10.9,
+    "ext": 12.9
+   },
+   "allergens": [
+    "Gluten",
+    "Ei",
+    "Soja",
+    "Sesam"
+   ],
+   "climate": null,
+   "balanced": null,
+   "url": "https://ethz.ch/en/campus/getting-to-know/cafes-restaurants-shops/gastronomy/restaurants-and-cafeterias/zentrum/food-lab.html"
+  },
+  {
+   "mensa": "foodlab",
+   "date": "2026-12-07",
+   "line": "West",
+   "name": "Pouletgeschnetzeltes Zürcher Art",
+   "desc": "Champignons · Rahmsauce · Rösti · grüne Bohnen",
+   "diet": "meat",
+   "kcal": 491.4,
+   "protein": 20.0,
+   "carbs": 50.8,
+   "fat": 20.5,
+   "fiber": null,
+   "sugar": 5.9,
+   "salt": 3.4,
+   "weight": 540,
+   "estimated": true,
+   "per100": {
+    "kcal": 91,
+    "protein": 3.7,
+    "fat": 3.8,
+    "carbs": 9.4,
+    "sugar": 1.1,
+    "salt": 0.63,
+    "satfat": 0.8
+   },
+   "prices": {
+    "stud": 9.9,
+    "staff": 11.9,
+    "ext": 13.9
+   },
+   "allergens": [
+    "Milch, Laktose",
+    "Sulfite"
+   ],
+   "climate": null,
+   "balanced": null,
+   "url": "https://ethz.ch/en/campus/getting-to-know/cafes-restaurants-shops/gastronomy/restaurants-and-cafeterias/zentrum/food-lab.html"
   },
   {
    "mensa": "foodmarket",
@@ -1248,7 +1331,7 @@
    "mensa": "foodmarket",
    "date": "2026-12-07",
    "line": "pasta della nonna",
-   "name": "Yaki Udon Noodles",
+   "name": "Yaki Weizen Noodles",
    "desc": "Smoked Tofu · Teriyaki Sauce · Karotten · Frühlingszwiebeln · Sesam · Chili",
    "diet": "vegan",
    "kcal": 723.6,
@@ -1402,7 +1485,7 @@
    "date": "2026-12-07",
    "line": "SOUL FOOD",
    "name": "Hirsch Ragout",
-   "desc": "Spätzli · Rosenkohl · Maroni",
+   "desc": "Spätzli · Rotkraut · Marroni",
    "diet": "meat",
    "kcal": null,
    "protein": null,
@@ -1415,9 +1498,9 @@
    "estimated": false,
    "per100": null,
    "prices": {
-    "stud": 10.5,
-    "staff": 13.5,
-    "ext": 16.5
+    "stud": 12.5,
+    "staff": 15.5,
+    "ext": 18.5
    },
    "allergens": [
     "Gluten",
@@ -1491,6 +1574,7 @@
    },
    "allergens": [
     "Gluten",
+    "Ei",
     "Milch, Laktose",
     "Sellerie",
     "Senf",
@@ -2321,8 +2405,8 @@
    "mensa": "polyterrasse",
    "date": "2026-12-07",
    "line": "GARDEN",
-   "name": "Lasagne Mediterranea",
-   "desc": "Zucchetti · Peperoni · Auberginen · Pflanzenhack · Italienische Kräuter · Tomatensauce · Bechamel · Käse übe..",
+   "name": "Tortellini al pomodoro",
+   "desc": "Tortellini mit Käse · Tomatensauce · Reibkäse · Tagessalat",
    "diet": "vegetarian",
    "kcal": 577.8,
    "protein": 31.3,
@@ -2349,9 +2433,8 @@
    },
    "allergens": [
     "Gluten",
-    "Milch, Laktose",
-    "Sellerie",
-    "Sulfite"
+    "Ei",
+    "Milch, Laktose"
    ],
    "climate": null,
    "balanced": null,
@@ -2362,7 +2445,7 @@
    "date": "2026-12-07",
    "line": "HOME",
    "name": "Poulet Basilikum",
-   "desc": "Poulethackbällchen · Basilikumsauce · Gnocchi · Blumenkohl · Erbsen · Bohnen · Karotten",
+   "desc": "Poulethackbällchen · Basilikumsauce · Gnocchi · Wintergemüse",
    "diet": "meat",
    "kcal": 907.2,
    "protein": 29.2,
@@ -2441,7 +2524,7 @@
    "date": "2026-12-07",
    "line": "VEGAN",
    "name": "Protein Nuggets",
-   "desc": "Zitronen-Vegannaise · Pommes rissolées · Blattspinat",
+   "desc": "Zitronen-Vegannaise · Pommes rissolées · Bohnen",
    "diet": "vegan",
    "kcal": 891.0,
    "protein": 24.8,
@@ -3335,19 +3418,19 @@
    "kcal": 658.8,
    "protein": 25.4,
    "carbs": 86.4,
-   "fat": 23.2,
+   "fat": 23.8,
    "fiber": null,
    "sugar": 5.9,
-   "salt": 5.4,
+   "salt": 5.5,
    "weight": 540,
    "estimated": true,
    "per100": {
     "kcal": 122,
     "protein": 4.7,
-    "fat": 4.3,
+    "fat": 4.4,
     "carbs": 16.0,
     "sugar": 1.1,
-    "salt": 1.0,
+    "salt": 1.01,
     "satfat": 2.4
    },
    "prices": {
@@ -3356,8 +3439,11 @@
     "ext": 15.9
    },
    "allergens": [
+    "Gluten",
     "Soja",
-    "Sellerie"
+    "Milch, Laktose",
+    "Sellerie",
+    "Sulfite"
    ],
    "climate": null,
    "balanced": null,
@@ -4163,6 +4249,128 @@
    "climate": null,
    "balanced": null,
    "url": "https://ethz.ch/en/campus/getting-to-know/cafes-restaurants-shops/gastronomy/restaurants-and-cafeterias/zentrum/dozentenfoyer.html"
+  },
+  {
+   "mensa": "foodlab",
+   "date": "2026-12-08",
+   "line": "East",
+   "name": "Mung Bean Burger",
+   "desc": "Sesam Bun · Organic Mung Bean Patty · Tomaten · Eisbergsalat · Smoky BBQ Sauce · Pommes",
+   "diet": "vegetarian",
+   "kcal": 1161.0,
+   "protein": 38.3,
+   "carbs": 124.2,
+   "fat": 52.9,
+   "fiber": null,
+   "sugar": 6.5,
+   "salt": 5.9,
+   "weight": 540,
+   "estimated": true,
+   "per100": {
+    "kcal": 215,
+    "protein": 7.1,
+    "fat": 9.8,
+    "carbs": 23.0,
+    "sugar": 1.2,
+    "salt": 1.1,
+    "satfat": 1.1
+   },
+   "prices": {
+    "stud": 10.9,
+    "staff": 12.9,
+    "ext": 14.9
+   },
+   "allergens": [
+    "Gluten",
+    "Ei",
+    "Milch, Laktose",
+    "Sesam"
+   ],
+   "climate": null,
+   "balanced": null,
+   "url": "https://ethz.ch/en/campus/getting-to-know/cafes-restaurants-shops/gastronomy/restaurants-and-cafeterias/zentrum/food-lab.html"
+  },
+  {
+   "mensa": "foodlab",
+   "date": "2026-12-08",
+   "line": "Pasta",
+   "name": "Pasta Plausch",
+   "desc": "Rigatoni · Bolognese · Käserahmsauce · Basilikum Pesto · Reibkäse",
+   "diet": "meat",
+   "kcal": 1198.8,
+   "protein": 59.4,
+   "carbs": 118.8,
+   "fat": 54.0,
+   "fiber": null,
+   "sugar": 6.5,
+   "salt": 5.0,
+   "weight": 540,
+   "estimated": true,
+   "per100": {
+    "kcal": 222,
+    "protein": 11.0,
+    "fat": 10.0,
+    "carbs": 22.0,
+    "sugar": 1.2,
+    "salt": 0.92,
+    "satfat": 4.6
+   },
+   "prices": {
+    "stud": 7.9,
+    "staff": 9.9,
+    "ext": 11.9
+   },
+   "allergens": [
+    "Gluten",
+    "Ei",
+    "Milch, Laktose",
+    "Schalenfrüchte"
+   ],
+   "climate": null,
+   "balanced": null,
+   "url": "https://ethz.ch/en/campus/getting-to-know/cafes-restaurants-shops/gastronomy/restaurants-and-cafeterias/zentrum/food-lab.html"
+  },
+  {
+   "mensa": "foodlab",
+   "date": "2026-12-08",
+   "line": "West",
+   "name": "Foodlab Cheese Burger",
+   "desc": "Sesam Bun · rote Zwiebeln gepickelt · Beef Burger · Eisbergsalat · Käse · Tomaten · Cocktail Sauce · Pommes..",
+   "diet": "meat",
+   "kcal": 1112.4,
+   "protein": 43.2,
+   "carbs": 102.6,
+   "fat": 54.0,
+   "fiber": null,
+   "sugar": 15.1,
+   "salt": 7.9,
+   "weight": 540,
+   "estimated": true,
+   "per100": {
+    "kcal": 206,
+    "protein": 8.0,
+    "fat": 10.0,
+    "carbs": 19.0,
+    "sugar": 2.8,
+    "salt": 1.46,
+    "satfat": 2.5
+   },
+   "prices": {
+    "stud": 11.9,
+    "staff": 13.9,
+    "ext": 15.9
+   },
+   "allergens": [
+    "Gluten",
+    "Ei",
+    "Milch, Laktose",
+    "Sellerie",
+    "Sesam",
+    "Sulfite"
+   ],
+   "climate": null,
+   "balanced": null,
+   "url": "https://ethz.ch/en/campus/getting-to-know/cafes-restaurants-shops/gastronomy/restaurants-and-cafeterias/zentrum/food-lab.html"
   },
   {
    "mensa": "foodmarket",
@@ -6453,19 +6661,19 @@
    "kcal": 658.8,
    "protein": 25.4,
    "carbs": 86.4,
-   "fat": 23.2,
+   "fat": 23.8,
    "fiber": null,
    "sugar": 5.9,
-   "salt": 5.2,
+   "salt": 5.5,
    "weight": 540,
    "estimated": true,
    "per100": {
     "kcal": 122,
     "protein": 4.7,
-    "fat": 4.3,
+    "fat": 4.4,
     "carbs": 16.0,
     "sugar": 1.1,
-    "salt": 0.96,
+    "salt": 1.01,
     "satfat": 2.4
    },
    "prices": {
@@ -6474,8 +6682,11 @@
     "ext": 15.9
    },
    "allergens": [
+    "Gluten",
     "Soja",
-    "Sellerie"
+    "Milch, Laktose",
+    "Sellerie",
+    "Sulfite"
    ],
    "climate": null,
    "balanced": null,
@@ -7241,6 +7452,127 @@
    "climate": null,
    "balanced": null,
    "url": "https://ethz.ch/en/campus/getting-to-know/cafes-restaurants-shops/gastronomy/restaurants-and-cafeterias/zentrum/dozentenfoyer.html"
+  },
+  {
+   "mensa": "foodlab",
+   "date": "2026-12-09",
+   "line": "East",
+   "name": "Älpler Magronen",
+   "desc": "Maccaroni · Rahmsauce · Zwiebeln · Kartoffeln · Apfelmus · Röstzwiebeln",
+   "diet": "vegetarian",
+   "kcal": 912.6,
+   "protein": 28.6,
+   "carbs": 102.6,
+   "fat": 40.5,
+   "fiber": null,
+   "sugar": 17.8,
+   "salt": 3.9,
+   "weight": 540,
+   "estimated": true,
+   "per100": {
+    "kcal": 169,
+    "protein": 5.3,
+    "fat": 7.5,
+    "carbs": 19.0,
+    "sugar": 3.3,
+    "salt": 0.72,
+    "satfat": 3.9
+   },
+   "prices": {
+    "stud": 8.9,
+    "staff": 10.9,
+    "ext": 12.9
+   },
+   "allergens": [
+    "Gluten",
+    "Ei",
+    "Milch, Laktose",
+    "Sulfite"
+   ],
+   "climate": null,
+   "balanced": null,
+   "url": "https://ethz.ch/en/campus/getting-to-know/cafes-restaurants-shops/gastronomy/restaurants-and-cafeterias/zentrum/food-lab.html"
+  },
+  {
+   "mensa": "foodlab",
+   "date": "2026-12-09",
+   "line": "Pasta",
+   "name": "Pasta Plausch",
+   "desc": "Rigatoni · Bolognese · Käserahmsauce · Basilikum Pesto · Reibkäse",
+   "diet": "meat",
+   "kcal": 1198.8,
+   "protein": 59.4,
+   "carbs": 118.8,
+   "fat": 54.0,
+   "fiber": null,
+   "sugar": 6.5,
+   "salt": 5.0,
+   "weight": 540,
+   "estimated": true,
+   "per100": {
+    "kcal": 222,
+    "protein": 11.0,
+    "fat": 10.0,
+    "carbs": 22.0,
+    "sugar": 1.2,
+    "salt": 0.92,
+    "satfat": 4.6
+   },
+   "prices": {
+    "stud": 7.9,
+    "staff": 9.9,
+    "ext": 11.9
+   },
+   "allergens": [
+    "Gluten",
+    "Ei",
+    "Milch, Laktose",
+    "Schalenfrüchte"
+   ],
+   "climate": null,
+   "balanced": null,
+   "url": "https://ethz.ch/en/campus/getting-to-know/cafes-restaurants-shops/gastronomy/restaurants-and-cafeterias/zentrum/food-lab.html"
+  },
+  {
+   "mensa": "foodlab",
+   "date": "2026-12-09",
+   "line": "West",
+   "name": "Poutine",
+   "desc": "Pulled Pork · BBQ Sauce · Cole Slaw · roten Zwiebeln · Pommes Frites",
+   "diet": "meat",
+   "kcal": 804.6,
+   "protein": 35.1,
+   "carbs": 70.2,
+   "fat": 39.4,
+   "fiber": null,
+   "sugar": 20.0,
+   "salt": 5.4,
+   "weight": 540,
+   "estimated": true,
+   "per100": {
+    "kcal": 149,
+    "protein": 6.5,
+    "fat": 7.3,
+    "carbs": 13.0,
+    "sugar": 3.7,
+    "salt": 1.0,
+    "satfat": 1.8
+   },
+   "prices": {
+    "stud": 9.9,
+    "staff": 11.9,
+    "ext": 13.9
+   },
+   "allergens": [
+    "Soja",
+    "Milch, Laktose",
+    "Sellerie",
+    "Senf",
+    "Sulfite"
+   ],
+   "climate": null,
+   "balanced": null,
+   "url": "https://ethz.ch/en/campus/getting-to-know/cafes-restaurants-shops/gastronomy/restaurants-and-cafeterias/zentrum/food-lab.html"
   },
   {
    "mensa": "foodmarket",
@@ -9518,19 +9850,19 @@
    "kcal": 658.8,
    "protein": 25.4,
    "carbs": 86.4,
-   "fat": 23.2,
+   "fat": 23.8,
    "fiber": null,
    "sugar": 5.9,
-   "salt": 5.1,
+   "salt": 5.5,
    "weight": 540,
    "estimated": true,
    "per100": {
     "kcal": 122,
     "protein": 4.7,
-    "fat": 4.3,
+    "fat": 4.4,
     "carbs": 16.0,
     "sugar": 1.1,
-    "salt": 0.95,
+    "salt": 1.01,
     "satfat": 2.4
    },
    "prices": {
@@ -9539,8 +9871,11 @@
     "ext": 15.9
    },
    "allergens": [
+    "Gluten",
     "Soja",
-    "Sellerie"
+    "Milch, Laktose",
+    "Sellerie",
+    "Sulfite"
    ],
    "climate": null,
    "balanced": null,
@@ -10302,6 +10637,127 @@
    "climate": null,
    "balanced": null,
    "url": "https://ethz.ch/en/campus/getting-to-know/cafes-restaurants-shops/gastronomy/restaurants-and-cafeterias/zentrum/dozentenfoyer.html"
+  },
+  {
+   "mensa": "foodlab",
+   "date": "2026-12-10",
+   "line": "East",
+   "name": "Coconut Curry",
+   "desc": "Süsskartoffeln · Karotten · Chinakohl · Lattich · Limetten · Koriander · Sojasprossen · Jasminreis",
+   "diet": "vegan",
+   "kcal": 637.2,
+   "protein": 11.9,
+   "carbs": 75.6,
+   "fat": 30.8,
+   "fiber": null,
+   "sugar": 8.1,
+   "salt": 5.5,
+   "weight": 540,
+   "estimated": true,
+   "per100": {
+    "kcal": 118,
+    "protein": 2.2,
+    "fat": 5.7,
+    "carbs": 14.0,
+    "sugar": 1.5,
+    "salt": 1.01,
+    "satfat": 4.4
+   },
+   "prices": {
+    "stud": 8.9,
+    "staff": 10.9,
+    "ext": 12.9
+   },
+   "allergens": [
+    "Gluten",
+    "Soja",
+    "Sellerie",
+    "Senf"
+   ],
+   "climate": null,
+   "balanced": null,
+   "url": "https://ethz.ch/en/campus/getting-to-know/cafes-restaurants-shops/gastronomy/restaurants-and-cafeterias/zentrum/food-lab.html"
+  },
+  {
+   "mensa": "foodlab",
+   "date": "2026-12-10",
+   "line": "Pasta",
+   "name": "Pasta Plausch",
+   "desc": "Rigatoni · Bolognese · Käserahmsauce · Basilikum Pesto · Reibkäse",
+   "diet": "meat",
+   "kcal": 1198.8,
+   "protein": 59.4,
+   "carbs": 118.8,
+   "fat": 54.0,
+   "fiber": null,
+   "sugar": 6.5,
+   "salt": 5.0,
+   "weight": 540,
+   "estimated": true,
+   "per100": {
+    "kcal": 222,
+    "protein": 11.0,
+    "fat": 10.0,
+    "carbs": 22.0,
+    "sugar": 1.2,
+    "salt": 0.92,
+    "satfat": 4.6
+   },
+   "prices": {
+    "stud": 7.9,
+    "staff": 9.9,
+    "ext": 11.9
+   },
+   "allergens": [
+    "Gluten",
+    "Ei",
+    "Milch, Laktose",
+    "Schalenfrüchte"
+   ],
+   "climate": null,
+   "balanced": null,
+   "url": "https://ethz.ch/en/campus/getting-to-know/cafes-restaurants-shops/gastronomy/restaurants-and-cafeterias/zentrum/food-lab.html"
+  },
+  {
+   "mensa": "foodlab",
+   "date": "2026-12-10",
+   "line": "West",
+   "name": "Lasagne al Forno",
+   "desc": "Rindfleischbolognese · Bechamel · Tomatensauce · Teigwarenblätter · Reibkäse",
+   "diet": "meat",
+   "kcal": 615.6,
+   "protein": 30.2,
+   "carbs": 59.4,
+   "fat": 28.1,
+   "fiber": null,
+   "sugar": 17.8,
+   "salt": 3.6,
+   "weight": 540,
+   "estimated": true,
+   "per100": {
+    "kcal": 114,
+    "protein": 5.6,
+    "fat": 5.2,
+    "carbs": 11.0,
+    "sugar": 3.3,
+    "salt": 0.67,
+    "satfat": 1.8
+   },
+   "prices": {
+    "stud": 9.9,
+    "staff": 11.9,
+    "ext": 13.9
+   },
+   "allergens": [
+    "Gluten",
+    "Ei",
+    "Milch, Laktose",
+    "Sellerie",
+    "Sulfite"
+   ],
+   "climate": null,
+   "balanced": null,
+   "url": "https://ethz.ch/en/campus/getting-to-know/cafes-restaurants-shops/gastronomy/restaurants-and-cafeterias/zentrum/food-lab.html"
   },
   {
    "mensa": "foodmarket",
@@ -12588,19 +13044,19 @@
    "kcal": 658.8,
    "protein": 25.4,
    "carbs": 86.4,
-   "fat": 23.2,
+   "fat": 23.8,
    "fiber": null,
    "sugar": 5.9,
-   "salt": 5.2,
+   "salt": 5.5,
    "weight": 540,
    "estimated": true,
    "per100": {
     "kcal": 122,
     "protein": 4.7,
-    "fat": 4.3,
+    "fat": 4.4,
     "carbs": 16.0,
     "sugar": 1.1,
-    "salt": 0.96,
+    "salt": 1.01,
     "satfat": 2.4
    },
    "prices": {
@@ -12609,8 +13065,11 @@
     "ext": 15.9
    },
    "allergens": [
+    "Gluten",
     "Soja",
-    "Sellerie"
+    "Milch, Laktose",
+    "Sellerie",
+    "Sulfite"
    ],
    "climate": null,
    "balanced": null,
@@ -15463,11 +15922,6 @@
  "errors": [
   {
    "mensa": "obere",
-   "error": "menu page returned no dishes",
-   "kept": 0
-  },
-  {
-   "mensa": "foodlab",
    "error": "menu page returned no dishes",
    "kept": 0
   },
