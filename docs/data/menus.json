@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T00:13+01:00",
+ "generated": "2026-12-08T15:36+01:00",
  "today": "2026-12-08",
  "estimated_portion_g": 535,
  "mensas": [
@@ -839,7 +839,6 @@
    "allergens": [
     "Gluten",
     "Soja",
-    "Senf",
     "Sesam",
     "Sulfite"
    ],
@@ -852,7 +851,7 @@
    "date": "2026-12-08",
    "line": "GARDEN",
    "name": "Morakot",
-   "desc": "Grünes Thai Gemüsecurry · Sellerie · Zucchetti · Karotten, Kohlrabi · Sojaprodukt · Vollkornreis · Frühlings..",
+   "desc": "Grünes Thai Gemüsecurry · Sellerie · Zucchetti · Karotten, Kohlrabi · Soja · Vollkornreis · Frühlingsrolle",
    "diet": "vegan",
    "kcal": 535.0,
    "protein": 12.8,
@@ -881,7 +880,8 @@
     "Gluten",
     "Soja",
     "Sellerie",
-    "Sesam"
+    "Sulfite",
+    "Lupinen"
    ],
    "climate": null,
    "balanced": null,
@@ -918,11 +918,11 @@
     "ext": 15.9
    },
    "allergens": [
-    "Ei",
+    "Soja",
     "Milch, Laktose",
     "Schalenfrüchte",
-    "Sellerie",
-    "Senf"
+    "Sulfite",
+    "Lupinen"
    ],
    "climate": null,
    "balanced": null,
@@ -959,11 +959,11 @@
     "ext": 16.5
    },
    "allergens": [
-    "Ei",
+    "Soja",
     "Milch, Laktose",
     "Schalenfrüchte",
-    "Sellerie",
-    "Senf"
+    "Sulfite",
+    "Lupinen"
    ],
    "climate": null,
    "balanced": null,
@@ -974,7 +974,7 @@
    "date": "2026-12-08",
    "line": "Favorite",
    "name": "Gebratener Rotbarsch",
-   "desc": "Kräutermarinade · Blattmangold Kartoffeln · Karotten\n\npro 100 gr.",
+   "desc": "Kräutermarinade · Blattmangold Kartoffeln Hasselback · Mischgemüse\n\npro 100 gr.",
    "diet": "fish",
    "kcal": 406.6,
    "protein": 29.4,
@@ -1091,8 +1091,8 @@
    "mensa": "foodlab",
    "date": "2026-12-08",
    "line": "East",
-   "name": "Mung Bean Burger",
-   "desc": "Sesam Bun · Organic Mung Bean Patty · Tomaten · Eisbergsalat · Smoky BBQ Sauce · Pommes",
+   "name": "Quinoa Randen Burger",
+   "desc": "Sesam Bun · Quinoa Randen Patty · Tomaten · Eisbergsalat · Smoky BBQ Sauce · Pommes",
    "diet": "vegetarian",
    "kcal": 1150.2,
    "protein": 38.0,
@@ -1493,7 +1493,7 @@
    "mensa": "fusion",
    "date": "2026-12-08",
    "line": "MEATWORKS",
-   "name": "Rindhackbraten",
+   "name": "Rindshackbraten",
    "desc": "Rotweinsauce · Kartoffelstock · Broccoli",
    "diet": "meat",
    "kcal": null,
@@ -1529,7 +1529,7 @@
    "date": "2026-12-08",
    "line": "SOUL FOOD",
    "name": "Cheeseburger",
-   "desc": "Sesam-Bun · Rindfleisch · Käse · Eisberg · Essiggurken · Ketchup · Pommes Frites",
+   "desc": "Sesam-Bun · Rindfleisch · Käse · Eisberg · Essiggurken · Cocktail Sauce · Pommes Frites",
    "diet": "meat",
    "kcal": null,
    "protein": null,
@@ -1563,7 +1563,7 @@
    "mensa": "fusion",
    "date": "2026-12-08",
    "line": "VEGAN",
-   "name": "Red Dhofar-Geschnetzeltes",
+   "name": "Erbsen-Protein Red Dhofar",
    "desc": "Orangen-Couscous · Minze-Zucchetti",
    "diet": "vegan",
    "kcal": null,
@@ -1585,6 +1585,7 @@
     "Gluten",
     "Sellerie",
     "Senf",
+    "Sesam",
     "Sulfite",
     "Lupinen"
    ],
@@ -1596,7 +1597,7 @@
    "mensa": "fusion",
    "date": "2026-12-08",
    "line": "VEGI",
-   "name": "Penne al Pomodoro",
+   "name": "Spaghetti - Basilikum-Parmesan Sauce",
    "desc": "Reibkäse · Salat oder Homemade-Getränk",
    "diet": "vegetarian",
    "kcal": null,
@@ -1616,7 +1617,6 @@
    },
    "allergens": [
     "Gluten",
-    "Ei",
     "Milch, Laktose",
     "Sellerie",
     "Senf",
@@ -1631,7 +1631,7 @@
    "mensa": "fusion",
    "date": "2026-12-08",
    "line": "WORLD OF ASIA",
-   "name": "Lamm-Rogan Josh",
+   "name": "Truten Curry",
    "desc": "Jasminreis · Wok-Gemüse",
    "diet": "meat",
    "kcal": null,
@@ -2448,6 +2448,161 @@
    "url": "https://app.food2050.ch/de/zfv/universitat-zurich,platte-14/platte-14/mittagsverpflegung,hauptspeisen,ying/2026-12-08"
   },
   {
+   "mensa": "polysnack",
+   "date": "2026-12-08",
+   "line": "MINESTRA",
+   "name": "Zuppa di zucca",
+   "desc": "Kürbissuppe · Rahm · Croutons",
+   "diet": "vegetarian",
+   "kcal": 326.4,
+   "protein": 10.2,
+   "carbs": 33.7,
+   "fat": 16.1,
+   "fiber": null,
+   "sugar": 3.7,
+   "salt": 4.3,
+   "weight": 535,
+   "estimated": true,
+   "per100": {
+    "kcal": 61,
+    "protein": 1.9,
+    "fat": 3.0,
+    "carbs": 6.3,
+    "sugar": 0.7,
+    "salt": 0.8,
+    "satfat": 1.0
+   },
+   "prices": {
+    "stud": 8.5,
+    "staff": 8.5,
+    "ext": 8.5
+   },
+   "allergens": [
+    "Gluten",
+    "Milch, Laktose",
+    "Sellerie"
+   ],
+   "climate": null,
+   "balanced": null,
+   "url": "https://ethz.ch/en/campus/getting-to-know/cafes-restaurants-shops/gastronomy/restaurants-and-cafeterias/zentrum/polysnack.html"
+  },
+  {
+   "mensa": "polysnack",
+   "date": "2026-12-08",
+   "line": "PASTA",
+   "name": "Zöpfli \"Santo Stefano\"",
+   "desc": "Zöpfli-Pasta · Kapern · Oliven · Rucola · Dörrtomaten",
+   "diet": "vegetarian",
+   "kcal": 834.6,
+   "protein": 39.6,
+   "carbs": 107.0,
+   "fat": 23.5,
+   "fiber": null,
+   "sugar": 3.7,
+   "salt": 3.7,
+   "weight": 535,
+   "estimated": true,
+   "per100": {
+    "kcal": 156,
+    "protein": 7.4,
+    "fat": 4.4,
+    "carbs": 20.0,
+    "sugar": 0.7,
+    "salt": 0.7,
+    "satfat": 1.9
+   },
+   "prices": {
+    "stud": 9.9,
+    "staff": 11.9,
+    "ext": 14.9
+   },
+   "allergens": [
+    "Gluten",
+    "Milch, Laktose"
+   ],
+   "climate": null,
+   "balanced": null,
+   "url": "https://ethz.ch/en/campus/getting-to-know/cafes-restaurants-shops/gastronomy/restaurants-and-cafeterias/zentrum/polysnack.html"
+  },
+  {
+   "mensa": "polysnack",
+   "date": "2026-12-08",
+   "line": "PIZZA",
+   "name": "Pizza Piccante",
+   "desc": "Tomatensauce · Mozzarella · scharfer Salami · Rucola",
+   "diet": "meat",
+   "kcal": 1123.5,
+   "protein": 64.2,
+   "carbs": 139.1,
+   "fat": 32.1,
+   "fiber": null,
+   "sugar": 5.9,
+   "salt": 7.5,
+   "weight": 535,
+   "estimated": true,
+   "per100": {
+    "kcal": 210,
+    "protein": 12.0,
+    "fat": 6.0,
+    "carbs": 26.0,
+    "sugar": 1.1,
+    "salt": 1.4,
+    "satfat": 3.4
+   },
+   "prices": {
+    "stud": 10.9,
+    "staff": 12.9,
+    "ext": 15.9
+   },
+   "allergens": [
+    "Gluten",
+    "Milch, Laktose"
+   ],
+   "climate": null,
+   "balanced": null,
+   "url": "https://ethz.ch/en/campus/getting-to-know/cafes-restaurants-shops/gastronomy/restaurants-and-cafeterias/zentrum/polysnack.html"
+  },
+  {
+   "mensa": "polysnack",
+   "date": "2026-12-08",
+   "line": "VERDE",
+   "name": "Wintersalat",
+   "desc": "Nüsslisalat · Ziegenkäse · Orangen · Granatapfel · Baumnüsse · Honig-Senf Dressing",
+   "diet": "vegetarian",
+   "kcal": 856.0,
+   "protein": 27.3,
+   "carbs": 26.2,
+   "fat": 69.5,
+   "fiber": null,
+   "sugar": 8.0,
+   "salt": 2.7,
+   "weight": 535,
+   "estimated": true,
+   "per100": {
+    "kcal": 160,
+    "protein": 5.1,
+    "fat": 13.0,
+    "carbs": 4.9,
+    "sugar": 1.5,
+    "salt": 0.5,
+    "satfat": 3.6
+   },
+   "prices": {
+    "stud": 11.9,
+    "staff": 13.9,
+    "ext": 16.9
+   },
+   "allergens": [
+    "Milch, Laktose",
+    "Schalenfrüchte",
+    "Senf",
+    "Sulfite"
+   ],
+   "climate": null,
+   "balanced": null,
+   "url": "https://ethz.ch/en/campus/getting-to-know/cafes-restaurants-shops/gastronomy/restaurants-and-cafeterias/zentrum/polysnack.html"
+  },
+  {
    "mensa": "polyterrasse",
    "date": "2026-12-08",
    "line": "GARDEN",
@@ -2489,8 +2644,8 @@
    "mensa": "polyterrasse",
    "date": "2026-12-08",
    "line": "HOME",
-   "name": "Kalbsragout alla Bolognese",
-   "desc": "Kalbshack · Tomatensauce · Rigatoni · Reibkäse · Salat",
+   "name": "Rigatoni con polpette",
+   "desc": "Rindsmeatballs · Tomatensauce · Rigatoni · Reibkäse · Salat",
    "diet": "meat",
    "kcal": 652.7,
    "protein": 35.3,
@@ -2528,7 +2683,7 @@
    "mensa": "polyterrasse",
    "date": "2026-12-08",
    "line": "LOCAL",
-   "name": "Kürbis Bratwurst",
+   "name": "Bratwurst mit Kürbis",
    "desc": "Honig-Senfsauce · Rösti · Rotkraut · Kürbiskernen",
    "diet": "meat",
    "kcal": 775.8,
@@ -4174,7 +4329,7 @@
    "date": "2026-12-09",
    "line": "Favorite",
    "name": "Truten- Brust- Saltimbocca",
-   "desc": "Salbeijus · Hasselback · Herbstgemüse · pro 100gr",
+   "desc": "Salbeijus · Kartoffel · Herbstgemüse · pro 100gr",
    "diet": "meat",
    "kcal": 454.8,
    "protein": 49.2,
@@ -4763,7 +4918,7 @@
    "mensa": "fusion",
    "date": "2026-12-09",
    "line": "VEGAN",
-   "name": "Crispy Burger",
+   "name": "Küsten Burger",
    "desc": "Red Bun · Eisberg · Tomaten · Gurken · Limetten-Mayo · Pommes Artisanales",
    "diet": "vegan",
    "kcal": null,
@@ -4831,7 +4986,7 @@
    "mensa": "fusion",
    "date": "2026-12-09",
    "line": "WORLD OF ASIA",
-   "name": "Truten Sha-Cha",
+   "name": "Ente Orangen-Erdnuss Sauce",
    "desc": "Jasminreis · Wok-Gemüse",
    "diet": "meat",
    "kcal": null,
@@ -4864,7 +5019,7 @@
    "mensa": "fusion",
    "date": "2026-12-09",
    "line": "WORLD OF ASIA VEGI",
-   "name": "Massaman-Paneer Curry",
+   "name": "Tofu Terjaki",
    "desc": "Jasminreis · Wok-Gemüse",
    "diet": "vegetarian",
    "kcal": null,
@@ -4883,7 +5038,6 @@
     "ext": 12.5
    },
    "allergens": [
-    "Milch, Laktose",
     "Sellerie",
     "Senf",
     "Sulfite",
@@ -12826,11 +12980,6 @@
    "mensa": "botgarten",
    "error": "KeyError: 'dish'",
    "kept": 8
-  },
-  {
-   "mensa": "polysnack",
-   "error": "menu page returned no dishes",
-   "kept": 0
   }
  ]
 }
