@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T15:36+01:00",
+ "generated": "2026-12-08T17:56+01:00",
  "today": "2026-12-08",
  "estimated_portion_g": 535,
  "mensas": [
@@ -5797,6 +5797,163 @@
    "url": "https://app.food2050.ch/de/zfv/universitat-zurich,platte-14/platte-14/mittagsverpflegung,hauptspeisen,ying/2026-12-09"
   },
   {
+   "mensa": "polysnack",
+   "date": "2026-12-09",
+   "line": "MINESTRA",
+   "name": "Zuppa ai funghi",
+   "desc": "Pilzsuppe · Rahm · Croutons",
+   "diet": "vegetarian",
+   "kcal": 947.0,
+   "protein": 35.3,
+   "carbs": 165.8,
+   "fat": 11.2,
+   "fiber": null,
+   "sugar": 3.2,
+   "salt": 6.4,
+   "weight": 535,
+   "estimated": true,
+   "per100": {
+    "kcal": 177,
+    "protein": 6.6,
+    "fat": 2.1,
+    "carbs": 31.0,
+    "sugar": 0.6,
+    "salt": 1.2,
+    "satfat": 0.5
+   },
+   "prices": {
+    "stud": 8.5,
+    "staff": 8.5,
+    "ext": 8.5
+   },
+   "allergens": [
+    "Gluten",
+    "Milch, Laktose",
+    "Sulfite"
+   ],
+   "climate": null,
+   "balanced": null,
+   "url": "https://ethz.ch/en/campus/getting-to-know/cafes-restaurants-shops/gastronomy/restaurants-and-cafeterias/zentrum/polysnack.html"
+  },
+  {
+   "mensa": "polysnack",
+   "date": "2026-12-09",
+   "line": "PASTA",
+   "name": "Pasta ai gamberetti e zafferano",
+   "desc": "Penne · Safransauce · Crevetten · Cipollotti · Rucola",
+   "diet": "fish",
+   "kcal": 1037.9,
+   "protein": 47.1,
+   "carbs": 144.4,
+   "fat": 26.2,
+   "fiber": null,
+   "sugar": 4.8,
+   "salt": 10.2,
+   "weight": 535,
+   "estimated": true,
+   "per100": {
+    "kcal": 194,
+    "protein": 8.8,
+    "fat": 4.9,
+    "carbs": 27.0,
+    "sugar": 0.9,
+    "salt": 1.9,
+    "satfat": 1.6
+   },
+   "prices": {
+    "stud": 11.9,
+    "staff": 13.9,
+    "ext": 16.9
+   },
+   "allergens": [
+    "Gluten",
+    "Krebstiere",
+    "Milch, Laktose",
+    "Sulfite"
+   ],
+   "climate": null,
+   "balanced": null,
+   "url": "https://ethz.ch/en/campus/getting-to-know/cafes-restaurants-shops/gastronomy/restaurants-and-cafeterias/zentrum/polysnack.html"
+  },
+  {
+   "mensa": "polysnack",
+   "date": "2026-12-09",
+   "line": "PIZZA",
+   "name": "Pizza \"Cleopatra\"",
+   "desc": "Tomatensauce · Mozzarella · Artischocken · Peperoni · Oregano",
+   "diet": "vegetarian",
+   "kcal": 642.0,
+   "protein": 33.2,
+   "carbs": 85.6,
+   "fat": 15.5,
+   "fiber": null,
+   "sugar": 11.2,
+   "salt": 4.3,
+   "weight": 535,
+   "estimated": true,
+   "per100": {
+    "kcal": 120,
+    "protein": 6.2,
+    "fat": 2.9,
+    "carbs": 16.0,
+    "sugar": 2.1,
+    "salt": 0.8,
+    "satfat": 1.7
+   },
+   "prices": {
+    "stud": 9.9,
+    "staff": 11.9,
+    "ext": 14.9
+   },
+   "allergens": [
+    "Gluten",
+    "Milch, Laktose"
+   ],
+   "climate": null,
+   "balanced": null,
+   "url": "https://ethz.ch/en/campus/getting-to-know/cafes-restaurants-shops/gastronomy/restaurants-and-cafeterias/zentrum/polysnack.html"
+  },
+  {
+   "mensa": "polysnack",
+   "date": "2026-12-09",
+   "line": "VERDE",
+   "name": "Tofu Bowl",
+   "desc": "Weizennudeln · Geräucherte Tofu · Edamame · grüne Peperoni · Limette · Koriander · Sesamsamen · Sesam-Wasabi",
+   "diet": "vegan",
+   "kcal": 765.0,
+   "protein": 37.5,
+   "carbs": 91.0,
+   "fat": 25.1,
+   "fiber": null,
+   "sugar": 10.2,
+   "salt": 11.2,
+   "weight": 535,
+   "estimated": true,
+   "per100": {
+    "kcal": 143,
+    "protein": 7.0,
+    "fat": 4.7,
+    "carbs": 17.0,
+    "sugar": 1.9,
+    "salt": 2.1,
+    "satfat": 0.7
+   },
+   "prices": {
+    "stud": 10.5,
+    "staff": 12.5,
+    "ext": 15.5
+   },
+   "allergens": [
+    "Gluten",
+    "Soja",
+    "Senf",
+    "Sesam"
+   ],
+   "climate": null,
+   "balanced": null,
+   "url": "https://ethz.ch/en/campus/getting-to-know/cafes-restaurants-shops/gastronomy/restaurants-and-cafeterias/zentrum/polysnack.html"
+  },
+  {
    "mensa": "polyterrasse",
    "date": "2026-12-09",
    "line": "GARDEN",
@@ -8986,6 +9143,165 @@
    "url": "https://app.food2050.ch/de/zfv/universitat-zurich,platte-14/platte-14/mittagsverpflegung,hauptspeisen,ying/2026-12-10"
   },
   {
+   "mensa": "polysnack",
+   "date": "2026-12-10",
+   "line": "MINESTRA",
+   "name": "Zuppa ai funghi",
+   "desc": "Pilzsuppe · Rahm · Croutons",
+   "diet": "vegetarian",
+   "kcal": 947.0,
+   "protein": 35.3,
+   "carbs": 165.8,
+   "fat": 11.2,
+   "fiber": null,
+   "sugar": 3.2,
+   "salt": 6.4,
+   "weight": 535,
+   "estimated": true,
+   "per100": {
+    "kcal": 177,
+    "protein": 6.6,
+    "fat": 2.1,
+    "carbs": 31.0,
+    "sugar": 0.6,
+    "salt": 1.2,
+    "satfat": 0.5
+   },
+   "prices": {
+    "stud": 8.5,
+    "staff": 8.5,
+    "ext": 8.5
+   },
+   "allergens": [
+    "Gluten",
+    "Milch, Laktose",
+    "Sulfite"
+   ],
+   "climate": null,
+   "balanced": null,
+   "url": "https://ethz.ch/en/campus/getting-to-know/cafes-restaurants-shops/gastronomy/restaurants-and-cafeterias/zentrum/polysnack.html"
+  },
+  {
+   "mensa": "polysnack",
+   "date": "2026-12-10",
+   "line": "PASTA",
+   "name": "Pasta al pesto rosso Combo",
+   "desc": "Strozzapreti · Tomatenpesto · Oliven · Basilikum · Grana Padano · 3dl SV Limonade · Mini Toblerone",
+   "diet": "vegetarian",
+   "kcal": 1011.1,
+   "protein": 32.1,
+   "carbs": 139.1,
+   "fat": 34.2,
+   "fiber": null,
+   "sugar": 30.5,
+   "salt": 1.6,
+   "weight": 535,
+   "estimated": true,
+   "per100": {
+    "kcal": 189,
+    "protein": 6.0,
+    "fat": 6.4,
+    "carbs": 26.0,
+    "sugar": 5.7,
+    "salt": 0.3,
+    "satfat": 2.2
+   },
+   "prices": {
+    "stud": 9.9,
+    "staff": 11.9,
+    "ext": 14.9
+   },
+   "allergens": [
+    "Gluten",
+    "Ei",
+    "Soja",
+    "Milch, Laktose",
+    "Schalenfrüchte"
+   ],
+   "climate": null,
+   "balanced": null,
+   "url": "https://ethz.ch/en/campus/getting-to-know/cafes-restaurants-shops/gastronomy/restaurants-and-cafeterias/zentrum/polysnack.html"
+  },
+  {
+   "mensa": "polysnack",
+   "date": "2026-12-10",
+   "line": "PIZZA",
+   "name": "Pizza Prosciutto Crudo e Pesto",
+   "desc": "Tomatensauce · Mozzarella · Rohschinken · Pesto Genovese",
+   "diet": "meat",
+   "kcal": 1321.5,
+   "protein": 69.5,
+   "carbs": 128.4,
+   "fat": 58.9,
+   "fiber": null,
+   "sugar": 5.9,
+   "salt": 9.6,
+   "weight": 535,
+   "estimated": true,
+   "per100": {
+    "kcal": 247,
+    "protein": 13.0,
+    "fat": 11.0,
+    "carbs": 24.0,
+    "sugar": 1.1,
+    "salt": 1.8,
+    "satfat": 4.2
+   },
+   "prices": {
+    "stud": 10.9,
+    "staff": 12.9,
+    "ext": 15.9
+   },
+   "allergens": [
+    "Gluten",
+    "Milch, Laktose",
+    "Schalenfrüchte"
+   ],
+   "climate": null,
+   "balanced": null,
+   "url": "https://ethz.ch/en/campus/getting-to-know/cafes-restaurants-shops/gastronomy/restaurants-and-cafeterias/zentrum/polysnack.html"
+  },
+  {
+   "mensa": "polysnack",
+   "date": "2026-12-10",
+   "line": "VERDE",
+   "name": "Tofu Bowl",
+   "desc": "Weizennudeln · Geräucherte Tofu · Edamame · grüne Peperoni · Limette · Koriander · Sesamsamen · Sesam-Wasabi",
+   "diet": "vegan",
+   "kcal": 765.0,
+   "protein": 37.5,
+   "carbs": 91.0,
+   "fat": 25.1,
+   "fiber": null,
+   "sugar": 10.2,
+   "salt": 11.2,
+   "weight": 535,
+   "estimated": true,
+   "per100": {
+    "kcal": 143,
+    "protein": 7.0,
+    "fat": 4.7,
+    "carbs": 17.0,
+    "sugar": 1.9,
+    "salt": 2.1,
+    "satfat": 0.7
+   },
+   "prices": {
+    "stud": 10.5,
+    "staff": 12.5,
+    "ext": 15.5
+   },
+   "allergens": [
+    "Gluten",
+    "Soja",
+    "Senf",
+    "Sesam"
+   ],
+   "climate": null,
+   "balanced": null,
+   "url": "https://ethz.ch/en/campus/getting-to-know/cafes-restaurants-shops/gastronomy/restaurants-and-cafeterias/zentrum/polysnack.html"
+  },
+  {
    "mensa": "polyterrasse",
    "date": "2026-12-10",
    "line": "GARDEN",
@@ -11987,6 +12303,163 @@
    "climate": "LOW",
    "balanced": true,
    "url": "https://app.food2050.ch/de/zfv/universitat-zurich,platte-14/platte-14/mittagsverpflegung,hauptspeisen,ying/2026-12-11"
+  },
+  {
+   "mensa": "polysnack",
+   "date": "2026-12-11",
+   "line": "MINESTRA",
+   "name": "Zuppa ai funghi",
+   "desc": "Pilzsuppe · Rahm · Croutons",
+   "diet": "vegetarian",
+   "kcal": 947.0,
+   "protein": 35.3,
+   "carbs": 165.8,
+   "fat": 11.2,
+   "fiber": null,
+   "sugar": 3.2,
+   "salt": 6.4,
+   "weight": 535,
+   "estimated": true,
+   "per100": {
+    "kcal": 177,
+    "protein": 6.6,
+    "fat": 2.1,
+    "carbs": 31.0,
+    "sugar": 0.6,
+    "salt": 1.2,
+    "satfat": 0.5
+   },
+   "prices": {
+    "stud": 8.5,
+    "staff": 8.5,
+    "ext": 8.5
+   },
+   "allergens": [
+    "Gluten",
+    "Milch, Laktose",
+    "Sulfite"
+   ],
+   "climate": null,
+   "balanced": null,
+   "url": "https://ethz.ch/en/campus/getting-to-know/cafes-restaurants-shops/gastronomy/restaurants-and-cafeterias/zentrum/polysnack.html"
+  },
+  {
+   "mensa": "polysnack",
+   "date": "2026-12-11",
+   "line": "PASTA",
+   "name": "Pasta Mascarpone e Pancetta",
+   "desc": "Gnocchetti Sardi · Mascarpone · Speck · Peperoncini · Sonnenblumenkerne · Basilikum",
+   "diet": "meat",
+   "kcal": 535.0,
+   "protein": 17.7,
+   "carbs": 19.3,
+   "fat": 43.3,
+   "fiber": null,
+   "sugar": 3.2,
+   "salt": 2.7,
+   "weight": 535,
+   "estimated": true,
+   "per100": {
+    "kcal": 100,
+    "protein": 3.3,
+    "fat": 8.1,
+    "carbs": 3.6,
+    "sugar": 0.6,
+    "salt": 0.5,
+    "satfat": 4.5
+   },
+   "prices": {
+    "stud": 9.9,
+    "staff": 11.9,
+    "ext": 14.9
+   },
+   "allergens": [
+    "Gluten",
+    "Ei",
+    "Milch, Laktose",
+    "Sellerie"
+   ],
+   "climate": null,
+   "balanced": null,
+   "url": "https://ethz.ch/en/campus/getting-to-know/cafes-restaurants-shops/gastronomy/restaurants-and-cafeterias/zentrum/polysnack.html"
+  },
+  {
+   "mensa": "polysnack",
+   "date": "2026-12-11",
+   "line": "PIZZA",
+   "name": "Pizza Quattro Formaggi",
+   "desc": "Tomatensauce · Mozzarella · Gorgonzola · Parmigiano\nReggiano · Pecorino",
+   "diet": "vegetarian",
+   "kcal": 1358.9,
+   "protein": 80.2,
+   "carbs": 117.7,
+   "fat": 64.2,
+   "fiber": null,
+   "sugar": 4.3,
+   "salt": 7.0,
+   "weight": 535,
+   "estimated": true,
+   "per100": {
+    "kcal": 254,
+    "protein": 15.0,
+    "fat": 12.0,
+    "carbs": 22.0,
+    "sugar": 0.8,
+    "salt": 1.3,
+    "satfat": 7.5
+   },
+   "prices": {
+    "stud": 10.9,
+    "staff": 12.9,
+    "ext": 15.9
+   },
+   "allergens": [
+    "Gluten",
+    "Milch, Laktose"
+   ],
+   "climate": null,
+   "balanced": null,
+   "url": "https://ethz.ch/en/campus/getting-to-know/cafes-restaurants-shops/gastronomy/restaurants-and-cafeterias/zentrum/polysnack.html"
+  },
+  {
+   "mensa": "polysnack",
+   "date": "2026-12-11",
+   "line": "VERDE",
+   "name": "Tofu Bowl",
+   "desc": "Weizennudeln · Geräucherte Tofu · Edamame · grüne Peperoni · Limette · Koriander · Sesamsamen · Sesam-Wasabi",
+   "diet": "vegan",
+   "kcal": 765.0,
+   "protein": 37.5,
+   "carbs": 91.0,
+   "fat": 25.1,
+   "fiber": null,
+   "sugar": 10.2,
+   "salt": 11.2,
+   "weight": 535,
+   "estimated": true,
+   "per100": {
+    "kcal": 143,
+    "protein": 7.0,
+    "fat": 4.7,
+    "carbs": 17.0,
+    "sugar": 1.9,
+    "salt": 2.1,
+    "satfat": 0.7
+   },
+   "prices": {
+    "stud": 10.5,
+    "staff": 12.5,
+    "ext": 15.5
+   },
+   "allergens": [
+    "Gluten",
+    "Soja",
+    "Senf",
+    "Sesam"
+   ],
+   "climate": null,
+   "balanced": null,
+   "url": "https://ethz.ch/en/campus/getting-to-know/cafes-restaurants-shops/gastronomy/restaurants-and-cafeterias/zentrum/polysnack.html"
   },
   {
    "mensa": "polyterrasse",
