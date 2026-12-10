@@ -3266,3 +3266,96 @@ Topping Speck + CHF 1.00",vegetarian,41.6,831.6,54.0,48.1,,4.3,7.2,540,True,10.5
 2026-12-09,yard,world two,Vindaloo Curry,"Schweinefleisch, Ingwer, Kartoffeln, Tomaten, gedämpfter Jasminreis, Rohkostsalat mit Cranberrys",meat,36.66,698.0,96.59,16.67,9.23,29.35,1.54,683.0,False,11.0,11.0,15.0
 2026-12-09,zzm,happy bowl,Planted Zürcher Art,"Gemüsespätzli, Petersilie",meat,51.77,902.0,69.71,42.49,9.32,11.27,6.46,550.0,False,6.1,9.0,13.0
 2026-12-09,zzm,lucky bowl,Hackfleisch Pfanne,"Lauch, Peperoni, Udonnudeln, Kokos Rahm Sauce",meat,27.97,587.0,52.68,27.82,5.07,7.59,4.24,469.0,False,7.5,10.5,15.0
+2026-12-10,alumni,Classic Pot,G`hacktes mit Hörnli,Rindsgehacktes · Hörnli · Apfelmus · Extrahartkäse,meat,34.2,733.0,96.3,21.4,,14.4,2.8,535,True,8.5,10.5,14.5
+2026-12-10,alumni,Classic Pot Vegan,G`hacktes mit Hörnli vegan,Sojagehacktes · Hörnli · Apfelmus · veganer Käse,vegan,25.1,636.6,112.3,5.9,,18.7,3.5,535,True,8.5,10.5,14.5
+2026-12-10,alumni,World Pot,Tandoori Chicken,Tandoorisauce · Basmatireis · Wok Gemüse,meat,25.1,652.7,85.6,23.5,,5.9,5.4,535,True,9.9,11.9,15.9
+2026-12-10,archimedes,The Chef,St. Galler Schüblig,Senf · Salzkartoffeln · Sauerkraut,meat,31.6,695.5,36.4,44.9,,2.1,5.8,535,True,8.9,11.9,14.9
+2026-12-10,archimedes,The Expert,Poulet Katsu Bowl,Basmatireis · Mango · Edamame · Spinat · Sweet chili Sauce · Röstzwiebeln · Eingelegter Ingwer · Kresse,meat,26.8,893.5,133.8,21.9,,40.1,4.5,535,True,12.5,14.5,17.5
+2026-12-10,archimedes,The Gardener,Vegane Carbonara,Spaghetti · Cremesauce · No-Bacon · Veganer Reibkäse · Salat,vegan,21.4,684.8,96.3,20.3,,5.3,3.0,535,True,7.9,10.9,13.9
+2026-12-10,archimedes,The Traveller,Planted Korean Burger,Planted Crispy Buns · Schwarzes Patty · Kimchi · Vegane Majo · Misopaste · Lattich · Pommes,vegan,31.6,1096.8,117.7,51.9,,10.7,6.5,535,True,11.5,13.5,16.5
+2026-12-10,bim11,one,Protein Bowl,"Linsen, Granatapfel, Hüttenkäse, Venerereis, Pak-Choi, Baumnuss, Radieschen",vegetarian,24.28,457.0,50.13,16.11,9.38,11.17,3.22,475.0,False,8.9,11.0,17.5
+2026-12-10,bim11,two,Pollo al Limone,"Pouletschenkelsteak, Caponata, Oliven, Sellerie, Kapern, Rosmarin Kartoffeln",meat,36.35,609.0,44.55,29.77,6.92,17.18,3.82,481.0,False,8.9,11.0,17.5
+2026-12-10,bim11,ying nyang,Green Thaicurry,"Kichererbsen, Karotten, Broccoli, Jasminreis, Koriander, Erdnüsse",vegan,21.72,715.0,89.16,27.09,14.07,13.32,3.46,525.0,False,8.9,11.0,17.5
+2026-12-10,binzmuehle,butcher,Brätkügeli,"Pilzrahmsauce, Pastetli, Erbsen-Karotten Reis",meat,26.48,920.0,104.12,40.92,11.5,17.63,2.63,600.0,False,7.5,10.5,15.0
+2026-12-10,binzmuehle,garden,Pad Thai,"Reisnudeln, Erdnüsse, Planted Hack, Karotten, Bundzwiebeln, Koriander, Menüsalat /Apfelmus",vegan,24.32,660.0,94.5,17.94,10.03,33.83,4.53,517.0,False,6.1,9.0,13.0
+2026-12-10,botgarten,butcher,Emmentaler Brätschnitzel,"Cocktailsauce, Bratkartoffeln, Tagesgemüse",meat,29.44,817.0,48.64,54.39,7.72,12.44,4.03,562.0,False,7.5,10.5,15.5
+2026-12-10,botgarten,farm,Sorrentina,"Gnocchi Tomatensauce, Auberginen Mozzarella, Menüsalat",vegetarian,29.87,900.0,147.44,19.59,11.17,16.04,4.96,695.0,False,6.1,9.0,13.0
+2026-12-10,cityport,tagesmenu,Käse Spätzlipfanne,"Röstzwiebeln, Apfelmus",vegetarian,37.59,860.0,105.1,29.86,7.68,17.13,5.69,500.0,False,6.1,13.0,9.0
+2026-12-10,clausiusbar,DELIGHT,Butter Chicken,"Pouletragout  
+Indischer Butter Currysauce 
+Basmatireis 
+Kabis · Senf · Peperoncini",meat,27.8,567.1,69.5,19.8,,5.9,4.5,535,True,9.2,12.2,14.5
+2026-12-10,clausiusbar,GARDEN,Chǎomiàn,Chow-Mein-Nudeln · Tofu geräuchert · Sojasauce · Knoblauch · Sesamöl · Peperoni · Pack CHoi · Karotten · Sri..,vegetarian,13.4,272.9,43.9,4.3,,6.4,5.8,535,True,8.9,11.9,13.9
+2026-12-10,clausiusbar,WOK GREEN,Rani,Austernpilze · Vindaloo Sauce · Zucchetti · Pfälzer · Süsskartoffeln · Basmatireis,vegan,11.2,379.9,74.9,2.7,,11.2,2.1,535,True,12.9,13.9,15.9
+2026-12-10,clausiusbar,WOK STREET,Vindaloo,Schwein oder Crevetten · Vindaloo Sauce · Zucchetti · Pfälzer · Süsskartoffeln · Basmatireis,fish,32.1,492.2,74.9,7.0,,9.6,3.2,535,True,13.2,14.2,16.5
+2026-12-10,dozentenfoyer,Favorite,Pasta con Brasato alla Genovese,"Kalbshackfleisch · Blumenkohl · Cherry Tomaten · Salbei · Basilikum · Reibkäse
+
+pro 100 gr.",meat,39.6,791.8,96.3,24.6,,3.2,3.4,535,True,3.2,3.2,3.2
+2026-12-10,dozentenfoyer,chefs world,Coq au Vin,Pappardelle · Speckwürfel · Silberzwiebel · Wurzelgemüse · Champignons,meat,43.3,540.4,32.6,24.6,,7.0,4.5,535,True,21.0,21.0,21.0
+2026-12-10,dozentenfoyer,vitality,Morakot,"Grünes Thai Gemüsecurry · Sellerie, Zucchetti, Karotten, Kohlrabi, Sojaprodukt · Vollkornreis · Frühlingsrol..",vegan,13.9,551.0,96.3,10.2,,10.2,5.0,535,True,14.9,14.9,14.9
+2026-12-10,foodlab,East,Coconut Curry,Süsskartoffeln · Karotten · Chinakohl · Lattich · Limetten · Koriander · Sojasprossen · Jasminreis,vegan,11.8,631.3,74.9,30.5,,8.0,5.4,535,True,8.9,10.9,12.9
+2026-12-10,foodlab,Pasta,Pasta Plausch,Rigatoni · Bolognese · Käserahmsauce · Basilikum Pesto · Reibkäse,meat,58.9,1187.7,117.7,53.5,,6.4,4.9,535,True,7.9,9.9,11.9
+2026-12-10,foodlab,West,Lasagne al Forno,Rindfleischbolognese · Bechamel · Tomatensauce · Teigwarenblätter · Reibkäse,meat,30.0,609.9,58.9,27.8,,17.7,3.6,535,True,9.9,11.9,13.9
+2026-12-10,foodmarket,fire,Alpenkräuter Bratwurst,Zwiebelsauce · Rösti · Mischgemüse,meat,25.1,695.5,45.5,43.9,,7.5,4.5,535,True,8.5,12.5,15.5
+2026-12-10,foodmarket,green daily,Melanzane alla Ricotta,Tomatensugo · Röstzwiebeln · Kräuterpolenta,vegetarian,18.7,513.6,38.0,31.6,,8.6,3.9,535,True,7.0,11.5,14.5
+2026-12-10,foodmarket,grill,Chicken & Orzo,Grillierte Pouletbrust · Teigwarenreis · Tomaten · Peperoni · Mais · Tirokafteri Dip · Feta · Petersilie,meat,53.0,770.4,64.2,32.1,,8.0,5.1,535,True,12.5,15.5,18.5
+2026-12-10,foodmarket,pasta classica vegi,Farfalle al pesto,Reibkäse · Grillgemüse · Rucola · Salat oder Lemonade,vegetarian,24.6,791.8,107.0,28.4,,10.7,2.0,535,True,7.0,11.5,14.5
+2026-12-10,foodmarket,pasta della nonna,Fried Mandu,Sriracha Mayo · Gebratener Reis · Wok Gemüse · Sesam · Koriander,vegan,12.3,727.6,149.8,8.6,,25.7,7.7,535,True,9.5,13.5,16.5
+2026-12-10,foodmarket,pizza classica,Pizza Margherita,Salat oder Lemonade,vegetarian,49.2,1070.0,149.8,28.9,,6.4,6.7,535,True,7.0,11.5,14.5
+2026-12-10,foodmarket,pizza mamma mia,Pizza bufala,Tomatensauce · Büffel Mozzarella · Basilikum · Salat oder Lemonade,vegetarian,53.5,1086.0,123.0,39.6,,6.4,5.9,535,True,10.5,13.5,16.5
+2026-12-10,fusion,MEATWORKS,Poulet-Unterschenkel,Pommes Frites · Ketchup · Salat oder Homemade-Getränk,meat,,,,,,,,,False,8.5,12.5,15.5
+2026-12-10,fusion,SOUL FOOD,Hot Dog mit Kalbsbratwurst,Cole-Slaw · Röstzwiebeln · Essiggurken · Chipotle-Dip · Cheddar-Käse · Wedges Kartoffeln,meat,,,,,,,,,False,11.5,14.5,17.5
+2026-12-10,fusion,VEGAN,Chili sin Carne,Süsskartoffeln · Nachos · Jalapeños · Sourcream,vegan,,,,,,,,,False,8.9,12.9,16.9
+2026-12-10,fusion,VEGI,Linguine mit Kürbissauce,Reibkäse · Salat oder Homemade-Getränk,vegetarian,,,,,,,,,False,7.0,11.5,14.5
+2026-12-10,fusion,WORLD OF ASIA,Beef-Madras,Jasminreis · Asia-Gemüse,meat,,,,,,,,,False,10.5,12.9,14.5
+2026-12-10,fusion,WORLD OF ASIA VEGI,Fried Noodles & Spring Rolls,Asia-Gemüse,vegetarian,,,,,,,,,False,8.5,10.5,12.5
+2026-12-10,greenlab,one,Reis Bowl,"Teriyaki Räuchertofu, Wildreis, Erbsen, Gurken, Sesam, Rüebli, Zwiebel Pickels",vegan,22.55,678.0,94.92,16.77,8.27,25.15,4.93,540.0,False,8.9,11.0,17.5
+2026-12-10,greenlab,two,Urdinkel Pasta,"Kürbis-Linsen-Pilz Bolognese, Federkohl, Sbrinz",vegetarian,28.47,561.0,76.3,11.18,16.07,10.77,3.4,490.0,False,8.9,11.0,17.5
+2026-12-10,insieme,pasta due,Italia Bowl,,meat,25.79,654.0,75.55,26.09,12.35,22.58,2.83,535.0,False,7.8,10.5,15.0
+2026-12-10,insieme,pasta uno,Neu im Insieme,Italia Bowl della Settimana & Pizza Portafoglio,meat,,,,,,,,,False,7.8,10.5,15.0
+2026-12-10,irchel,butcher,Brätkügeli,"Pilzrahmsauce, Pastetli, Erbsen-Karotten Reis",meat,26.46,920.0,103.34,41.72,11.69,17.51,2.63,600.0,False,7.5,10.5,15.0
+2026-12-10,irchel,farm,Quinoa Chili Burger,"Sesam Bun, Cole Slaw, Tomaten Salsa, Kartoffel Wedges, Menüsalat oder Apfelmus",vegetarian,24.3,1073.0,116.85,52.96,14.59,20.6,4.42,630.0,False,6.1,9.0,13.0
+2026-12-10,irchel,garden,Pad Thai,"Reisnudeln, Erdnüsse, Planted Hack, Karotten, Bundzwiebeln, Koriander, Menüsalat oder Apfelmus",vegan,24.22,629.0,88.26,18.01,9.41,27.3,4.53,492.0,False,6.1,9.0,13.0
+2026-12-10,irchel,hit,Paniertes Schnitzel,"Pommes Frites, Ketchup & Zitrone",meat,31.96,732.0,81.21,28.71,8.41,10.14,3.66,440.0,False,9.5,11.0,14.5
+2026-12-10,irchel,voll anders,Tantanmen,"Ramen Suppe, Pak Choi, Seitan, Erdnuss, Sesam, Champignons, Sprossen",vegan,35.32,730.0,79.86,26.14,9.58,13.28,6.4,770.0,False,14.5,16.5,18.5
+2026-12-10,mendokoro,Ichi,Miso Ramen,Pak Choi · Nori · Mariniertes Ei · Gerösteter Sesam,vegetarian,15.0,374.5,53.5,19.3,,4.8,6.5,535,True,10.5,12.5,15.5
+2026-12-10,mendokoro,Ni,Shoyu Ramen,Austernpilze · Nori · Mariniertes Ei · Frühlingszwiebeln,vegetarian,15.5,395.9,58.9,19.8,,4.3,7.0,535,True,10.5,12.5,15.5
+2026-12-10,mendokoro,Roku,Kimchi Ramen,Tofu Chashu · Nori · mariniertes Ei · Kimchi · Frühlingszwiebeln,vegetarian,7.5,401.2,9.6,8.0,,7.0,2.6,535,True,12.5,14.5,17.5
+2026-12-10,mendokoro,San,Tantanmen Ramen,Pflanzenhack · Pak Choi · Nori · Mariniertes Ei · Chiliöl,vegetarian,20.3,401.2,53.5,18.7,,4.8,6.9,535,True,12.5,14.5,17.5
+2026-12-10,mendokoro,Shi,Chicken Tonkatsu Bowl,Crunchy Chicken · Tonkatsu Sauce · Sushireis · Japanischer Krautsalat · Sesam,meat,31.0,936.2,155.2,20.3,,32.6,5.7,535,True,13.8,15.8,18.8
+2026-12-10,octavo,Drei,Würzige Käsespätzle,Schmorzwiebeln · Schnittlauch · Röstzwiebeln · Beilagensalat,vegetarian,26.8,968.4,91.0,53.5,,11.8,6.2,535,True,12.9,12.9,14.9
+2026-12-10,octavo,Eins,Kräuterschwein Cordon Bleu,Pommes Frites · Erbsen · Zitrone · Ketchup · Beilagensalat,meat,38.0,727.6,58.9,34.2,,10.2,3.6,535,True,18.0,18.0,20.0
+2026-12-10,octavo,Zwei,Chicken | Sweet Sour,Basmatireis · Karotten · Sellerie · Peperoni · Beilagensalat,meat,18.2,593.9,91.0,14.4,,23.0,2.1,535,True,12.9,12.9,14.9
+2026-12-10,platte14,yang,Meatballs,"Kokos Zitronengras Sauce, Wok Gemüse, Jasmin Reis",meat,30.76,715.0,72.54,34.31,5.89,9.99,4.16,550.0,False,7.8,10.5,15.0
+2026-12-10,platte14,ying,Maghmour,"Aubergine, Kichererbsen, Soja Joghurt, Mandeln, Linsen Bulgur",vegan,24.09,607.0,80.58,18.87,21.47,20.65,5.24,515.0,False,6.9,9.0,13.5
+2026-12-10,polysnack,MINESTRA,Zuppa ai funghi,Pilzsuppe · Rahm · Croutons,vegetarian,35.3,947.0,165.8,11.2,,3.2,6.4,535,True,8.5,8.5,8.5
+2026-12-10,polysnack,PASTA,Pasta al pesto rosso Combo,Strozzapreti · Tomatenpesto · Oliven · Basilikum · Grana Padano · 3dl SV Limonade · Mini Toblerone,vegetarian,32.1,1011.1,139.1,34.2,,30.5,1.6,535,True,9.9,11.9,14.9
+2026-12-10,polysnack,PIZZA,Pizza Prosciutto Crudo e Pesto,Tomatensauce · Mozzarella · Rohschinken · Pesto Genovese,meat,69.5,1321.5,128.4,58.9,,5.9,9.6,535,True,10.9,12.9,15.9
+2026-12-10,polysnack,VERDE,Tofu Bowl,Weizennudeln · Geräucherte Tofu · Edamame · grüne Peperoni · Limette · Koriander · Sesamsamen · Sesam-Wasabi,vegan,37.5,765.0,91.0,25.1,,10.2,11.2,535,True,10.5,12.5,15.5
+2026-12-10,polyterrasse,GARDEN,Rösti Burratella,Tomaten Sauce · Cherry Tomaten · Zucchetti · Peperoni · Burrata Stracciatella · Basilikum Pesto,vegetarian,13.4,508.2,53.5,24.1,,11.8,4.4,535,True,7.0,11.5,14.5
+2026-12-10,polyterrasse,HOME,Frikadelle,Kräuterjus · Spätzli · Saison Gemüse,meat,34.2,813.2,80.2,37.5,,8.0,5.8,535,True,8.5,12.5,15.5
+2026-12-10,polyterrasse,LOCAL,Raclette,"Gschwellti · Silberzwiebeln · Maiskolben · Cornichons
+
+Topping Speck + CHF 1.00",vegetarian,41.2,823.9,53.5,47.6,,4.3,7.1,535,True,10.5,12.5,16.5
+2026-12-10,polyterrasse,STREET,Chicken Karaage,Karaage Sauce · Basmatireis · Wok Gemüse · Limette · Sesam,meat,30.0,898.8,107.0,35.8,,16.6,8.7,535,True,11.5,13.5,17.5
+2026-12-10,polyterrasse,VEGAN,G`hacktes mit Hörnli,Pflanzenhack · Veganer Reibkäse · Apfelmus · Tagessalat,vegan,23.5,700.9,123.0,10.2,,17.7,1.9,535,True,7.0,11.5,14.5
+2026-12-10,raemi59,global,Maghmour,"Aubergine, Kichererbsen, Soja Joghurt, Mandeln, Linsen Bulgur",vegan,24.49,622.0,82.37,19.39,21.75,20.6,5.56,545.0,False,6.9,9.0,13.5
+2026-12-10,raemi59,traditional,Falafel,"Couscous Gemüse Pfanne, Minz Dip",vegan,24.16,705.0,98.83,21.49,11.06,15.83,6.4,520.0,False,6.9,9.0,13.5
+2026-12-10,riceup, Tofu Cashew Bowl,Tofu Cashew Bowl,Roter Reis · Marinierter Tofu · Saison Gemüse · Satay Sauce · Asia Krautsalat · Kräutersalat · Saison Topping,vegan,,,,,,,,,False,9.9,14.9,15.9
+2026-12-10,riceup,Chicken Satay Bowl,Chicken Satay Bowl,Reisnudeln · Gegrilltes Poulet Satay · Grüne Bohnen · Rotes Curry · Asia Krautsalat · Kräutersalat · Thai Chilli,meat,,,,,,,,,False,10.9,15.9,16.9
+2026-12-10,riceup,Grilled Shrimps,Grilled Shrimps Bowl,Jasmine Rice · Grilled Shrimps · Broccoli · rotes Curry · Asia Krautsalat · Kräutersalat · Puffed Rice,fish,,,,,,,,,False,11.9,16.9,17.9
+2026-12-10,riceup,Planted Bowl,Planted Bowl,Salatmischung · Planted Chicken Teriyaki · Sweet Corn · Tamarinden Sauce · Asia Kräutersalat · Erdnüsse,vegan,,,,,,,,,False,10.9,15.9,16.9
+2026-12-10,riceup,Rice Up! Bowl,Rice Up! Bowl,Jasmine Rice · Poulet-Bällchen · Broccoli · Grünes Curry · Asia Krautsalat · Kräutersalat · Saison Topping,meat,,,,,,,,,False,8.9,13.9,14.9
+2026-12-10,tannenbar,Green,Laksa Ramen,Planted · Erdnuss Curry · Ingwer · Bohnen · Peperoni · Limetten · Peperoncini · Koriander,vegan,24.6,545.7,64.2,20.9,,5.3,4.2,535,True,9.9,9.9,14.5
+2026-12-10,tannenbar,World,Laksa Ramen,Poulet · Erdnuss Curry · Ingwer · Bohnen · Peperoni · Limetten · Peperoncini · Koriander,meat,25.1,476.1,64.2,13.9,,5.9,4.1,535,True,9.9,9.9,14.5
+2026-12-10,tierspital,farm,Seitan Burrito,"Dirty Rice, Erbsen Mole,, Mais, Bohnen, Tomaten Sugo, Menüsalat",vegan,40.22,781.0,104.05,19.94,12.62,17.39,5.01,535.0,False,6.1,9.0,13.0
+2026-12-10,tierspital,garden,Fusilli,"Karotten-Mandel Pesto, Dörrtomate, Rucola, Erbsen, Chipolotti, Menüsalat",vegan,27.7,694.0,112.33,12.6,16.87,19.56,2.62,555.0,False,6.1,9.0,13.0
+2026-12-10,untere,butcher,Brätkügeli,"Pilzrahmsauce, Pastetli, Erbsen-Karotten Reis",meat,22.65,867.0,105.3,36.39,11.44,18.16,2.25,600.0,False,7.5,10.5,15.0
+2026-12-10,untere,garden,Pad Thai,"Reisnudeln, Erdnüsse, Planted Hack, Karotten, Bundzwiebeln, Koriander, Menüsalat /Apfelmus",vegan,22.68,545.0,68.98,17.74,9.65,29.43,5.52,517.0,False,6.1,9.0,13.0
+2026-12-10,untere,pure asia,Rotes Poulet Thai Curry,"Basmati Reis, Sesam Blattspinat, Sprossen",meat,26.47,579.0,82.81,12.23,13.44,11.16,2.33,647.0,False,9.0,11.0,15.0
+2026-12-10,yard,soul one,Gemüeseschnitzel,"Erbsen und Rüebli, Ketchup Zitronenschnitz, Pommes Frites",vegetarian,22.66,590.0,86.64,13.57,14.22,16.89,3.18,480.0,False,11.0,11.0,15.0
+2026-12-10,yard,soul two,Paniertes Schnitzel,"Erbsen und Rüebli, Ketchup Zitronenschnitz, Pommes Frites",meat,33.76,703.0,74.19,27.35,11.17,17.77,3.22,475.0,False,11.0,11.0,15.0
+2026-12-10,yard,world one,Paneer Makhani,"Indischer Frischkäse, Cashew Nuts, Reis Salat Indische Art, Naan Brot",vegetarian,27.37,578.0,44.09,32.44,4.0,13.81,5.05,395.0,False,11.0,11.0,15.0
+2026-12-10,yard,world two,Vindaloo Curry,"Schweinefleisch, Ingwer, Kartoffeln, Tomaten, gedämpfter Jasminreis, Rohkostsalat mit Cranberrys",meat,36.66,698.0,96.59,16.67,9.23,29.35,1.54,683.0,False,11.0,11.0,15.0
+2026-12-10,zzm,happy bowl,Falafel,"Couscous Gemüse Pfanne, Minz Dip",vegan,21.5,728.0,87.42,30.14,11.15,16.7,4.61,520.0,False,6.1,9.0,13.0
+2026-12-10,zzm,lucky bowl,Meatballs,"Kokos Zitronengras Sauce, Jasmin Reis, Wok Gemüse",meat,35.76,941.0,75.4,54.3,8.62,11.9,7.31,610.0,False,7.5,10.5,15.0
