@@ -3296,19 +3296,19 @@ pro 100 gr.",meat,39.6,791.8,96.3,24.6,,3.2,3.4,535,True,3.2,3.2,3.2
 2026-12-10,foodlab,East,Coconut Curry,Süsskartoffeln · Karotten · Chinakohl · Lattich · Limetten · Koriander · Sojasprossen · Jasminreis,vegan,11.8,631.3,74.9,30.5,,8.0,5.4,535,True,8.9,10.9,12.9
 2026-12-10,foodlab,Pasta,Pasta Plausch,Rigatoni · Bolognese · Käserahmsauce · Basilikum Pesto · Reibkäse,meat,58.9,1187.7,117.7,53.5,,6.4,4.9,535,True,7.9,9.9,11.9
 2026-12-10,foodlab,West,Lasagne al Forno,Rindfleischbolognese · Bechamel · Tomatensauce · Teigwarenblätter · Reibkäse,meat,30.0,609.9,58.9,27.8,,17.7,3.6,535,True,9.9,11.9,13.9
-2026-12-10,foodmarket,fire,Alpenkräuter Bratwurst,Zwiebelsauce · Rösti · Mischgemüse,meat,25.1,695.5,45.5,43.9,,7.5,4.5,535,True,8.5,12.5,15.5
+2026-12-10,foodmarket,fire,Alpenkräuter Bratwurst,Zwiebelsauce · Steakhouse Fries · Mischgemüse,meat,25.1,695.5,45.5,43.9,,7.5,4.5,535,True,8.5,12.5,15.5
 2026-12-10,foodmarket,green daily,Melanzane alla Ricotta,Tomatensugo · Röstzwiebeln · Kräuterpolenta,vegetarian,18.7,513.6,38.0,31.6,,8.6,3.9,535,True,7.0,11.5,14.5
 2026-12-10,foodmarket,grill,Chicken & Orzo,Grillierte Pouletbrust · Teigwarenreis · Tomaten · Peperoni · Mais · Tirokafteri Dip · Feta · Petersilie,meat,53.0,770.4,64.2,32.1,,8.0,5.1,535,True,12.5,15.5,18.5
 2026-12-10,foodmarket,pasta classica vegi,Farfalle al pesto,Reibkäse · Grillgemüse · Rucola · Salat oder Lemonade,vegetarian,24.6,791.8,107.0,28.4,,10.7,2.0,535,True,7.0,11.5,14.5
 2026-12-10,foodmarket,pasta della nonna,Fried Mandu,Sriracha Mayo · Gebratener Reis · Wok Gemüse · Sesam · Koriander,vegan,12.3,727.6,149.8,8.6,,25.7,7.7,535,True,9.5,13.5,16.5
-2026-12-10,foodmarket,pizza classica,Pizza Margherita,Salat oder Lemonade,vegetarian,49.2,1070.0,149.8,28.9,,6.4,6.7,535,True,7.0,11.5,14.5
-2026-12-10,foodmarket,pizza mamma mia,Pizza bufala,Tomatensauce · Büffel Mozzarella · Basilikum · Salat oder Lemonade,vegetarian,53.5,1086.0,123.0,39.6,,6.4,5.9,535,True,10.5,13.5,16.5
-2026-12-10,fusion,MEATWORKS,Poulet-Unterschenkel,Pommes Frites · Ketchup · Salat oder Homemade-Getränk,meat,,,,,,,,,False,8.5,12.5,15.5
+2026-12-10,foodmarket,pizza classica,Pizza Margherita,"Salat oder Lemonade
+Topping: Büffel Mozzarella und Rucola CHF 3.00",vegetarian,49.2,1070.0,149.8,28.9,,6.4,6.7,535,True,7.0,11.5,14.5
+2026-12-10,fusion,MEATWORKS,Poulet-Unterschenkel,Bratkartoffeln · Ketchup · Salat oder Homemade-Getränk,meat,,,,,,,,,False,8.5,12.5,15.5
 2026-12-10,fusion,SOUL FOOD,Hot Dog mit Kalbsbratwurst,Cole-Slaw · Röstzwiebeln · Essiggurken · Chipotle-Dip · Cheddar-Käse · Wedges Kartoffeln,meat,,,,,,,,,False,11.5,14.5,17.5
-2026-12-10,fusion,VEGAN,Chili sin Carne,Süsskartoffeln · Nachos · Jalapeños · Sourcream,vegan,,,,,,,,,False,8.9,12.9,16.9
-2026-12-10,fusion,VEGI,Linguine mit Kürbissauce,Reibkäse · Salat oder Homemade-Getränk,vegetarian,,,,,,,,,False,7.0,11.5,14.5
+2026-12-10,fusion,VEGAN,Chili sin Carne,Süsskartoffel · Nachos · Jalapeños · Sourcream · Salat oder Homemade-Getränk,vegan,,,,,,,,,False,8.9,12.9,16.9
+2026-12-10,fusion,VEGI,Älplermakkronen,Röstzwiebeln · Apfelmus oder Salat,vegetarian,,,,,,,,,False,7.0,11.5,14.5
 2026-12-10,fusion,WORLD OF ASIA,Beef-Madras,Jasminreis · Asia-Gemüse,meat,,,,,,,,,False,10.5,12.9,14.5
-2026-12-10,fusion,WORLD OF ASIA VEGI,Fried Noodles & Spring Rolls,Asia-Gemüse,vegetarian,,,,,,,,,False,8.5,10.5,12.5
+2026-12-10,fusion,WORLD OF ASIA VEGI,Fried Noodles & Spring Roll,Asia-Gemüse,vegetarian,,,,,,,,,False,8.5,10.5,12.5
 2026-12-10,greenlab,one,Reis Bowl,"Teriyaki Räuchertofu, Wildreis, Erbsen, Gurken, Sesam, Rüebli, Zwiebel Pickels",vegan,22.55,678.0,94.92,16.77,8.27,25.15,4.93,540.0,False,8.9,11.0,17.5
 2026-12-10,greenlab,two,Urdinkel Pasta,"Kürbis-Linsen-Pilz Bolognese, Federkohl, Sbrinz",vegetarian,28.47,561.0,76.3,11.18,16.07,10.77,3.4,490.0,False,8.9,11.0,17.5
 2026-12-10,insieme,pasta due,Italia Bowl,,meat,25.79,654.0,75.55,26.09,12.35,22.58,2.83,535.0,False,7.8,10.5,15.0

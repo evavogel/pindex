@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T01:19+01:00",
+ "generated": "2026-12-10T19:27+01:00",
  "today": "2026-12-10",
  "estimated_portion_g": 535,
  "mensas": [
@@ -798,11 +798,10 @@
     "ext": 14.5
    },
    "allergens": [
-    "Ei",
     "Milch, Laktose",
     "Schalenfrüchte",
-    "Sellerie",
-    "Senf"
+    "Senf",
+    "Sulfite"
    ],
    "climate": null,
    "balanced": null,
@@ -841,7 +840,9 @@
    "allergens": [
     "Gluten",
     "Soja",
-    "Sesam"
+    "Sellerie",
+    "Sesam",
+    "Sulfite"
    ],
    "climate": null,
    "balanced": null,
@@ -878,7 +879,8 @@
     "ext": 15.9
    },
    "allergens": [
-    "Senf"
+    "Senf",
+    "Sulfite"
    ],
    "climate": null,
    "balanced": null,
@@ -916,7 +918,8 @@
    },
    "allergens": [
     "Krebstiere",
-    "Senf"
+    "Senf",
+    "Sulfite"
    ],
    "climate": null,
    "balanced": null,
@@ -1169,7 +1172,7 @@
    "date": "2026-12-10",
    "line": "fire",
    "name": "Alpenkräuter Bratwurst",
-   "desc": "Zwiebelsauce · Rösti · Mischgemüse",
+   "desc": "Zwiebelsauce · Steakhouse Fries · Mischgemüse",
    "diet": "meat",
    "kcal": 695.5,
    "protein": 25.1,
@@ -1369,7 +1372,7 @@
    "date": "2026-12-10",
    "line": "pizza classica",
    "name": "Pizza Margherita",
-   "desc": "Salat oder Lemonade",
+   "desc": "Salat oder Lemonade\nTopping: Büffel Mozzarella und Rucola CHF 3.00",
    "diet": "vegetarian",
    "kcal": 1070.0,
    "protein": 49.2,
@@ -1404,50 +1407,11 @@
    "url": "https://ethz.ch/en/campus/getting-to-know/cafes-restaurants-shops/gastronomy/restaurants-and-cafeterias/hoenggerberg/food-market-pizza-pasta.html"
   },
   {
-   "mensa": "foodmarket",
-   "date": "2026-12-10",
-   "line": "pizza mamma mia",
-   "name": "Pizza bufala",
-   "desc": "Tomatensauce · Büffel Mozzarella · Basilikum · Salat oder Lemonade",
-   "diet": "vegetarian",
-   "kcal": 1086.0,
-   "protein": 53.5,
-   "carbs": 123.0,
-   "fat": 39.6,
-   "fiber": null,
-   "sugar": 6.4,
-   "salt": 5.9,
-   "weight": 535,
-   "estimated": true,
-   "per100": {
-    "kcal": 203,
-    "protein": 10.0,
-    "fat": 7.4,
-    "carbs": 23.0,
-    "sugar": 1.2,
-    "salt": 1.1,
-    "satfat": 4.1
-   },
-   "prices": {
-    "stud": 10.5,
-    "staff": 13.5,
-    "ext": 16.5
-   },
-   "allergens": [
-    "Gluten",
-    "Milch, Laktose",
-    "Sellerie"
-   ],
-   "climate": null,
-   "balanced": null,
-   "url": "https://ethz.ch/en/campus/getting-to-know/cafes-restaurants-shops/gastronomy/restaurants-and-cafeterias/hoenggerberg/food-market-pizza-pasta.html"
-  },
-  {
    "mensa": "fusion",
    "date": "2026-12-10",
    "line": "MEATWORKS",
    "name": "Poulet-Unterschenkel",
-   "desc": "Pommes Frites · Ketchup · Salat oder Homemade-Getränk",
+   "desc": "Bratkartoffeln · Ketchup · Salat oder Homemade-Getränk",
    "diet": "meat",
    "kcal": null,
    "protein": null,
@@ -1516,7 +1480,7 @@
    "date": "2026-12-10",
    "line": "VEGAN",
    "name": "Chili sin Carne",
-   "desc": "Süsskartoffeln · Nachos · Jalapeños · Sourcream",
+   "desc": "Süsskartoffel · Nachos · Jalapeños · Sourcream · Salat oder Homemade-Getränk",
    "diet": "vegan",
    "kcal": null,
    "protein": null,
@@ -1535,6 +1499,7 @@
    },
    "allergens": [
     "Gluten",
+    "Soja",
     "Sellerie",
     "Senf",
     "Sulfite",
@@ -1548,8 +1513,8 @@
    "mensa": "fusion",
    "date": "2026-12-10",
    "line": "VEGI",
-   "name": "Linguine mit Kürbissauce",
-   "desc": "Reibkäse · Salat oder Homemade-Getränk",
+   "name": "Älplermakkronen",
+   "desc": "Röstzwiebeln · Apfelmus oder Salat",
    "diet": "vegetarian",
    "kcal": null,
    "protein": null,
@@ -1615,7 +1580,7 @@
    "mensa": "fusion",
    "date": "2026-12-10",
    "line": "WORLD OF ASIA VEGI",
-   "name": "Fried Noodles & Spring Rolls",
+   "name": "Fried Noodles & Spring Roll",
    "desc": "Asia-Gemüse",
    "diet": "vegetarian",
    "kcal": null,
