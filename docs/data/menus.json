@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T03:51+01:00",
+ "generated": "2026-12-11T20:45+01:00",
  "today": "2026-12-11",
  "estimated_portion_g": 540,
  "mensas": [
@@ -760,7 +760,9 @@
    "allergens": [
     "Gluten",
     "Fisch",
-    "Soja"
+    "Soja",
+    "Sesam",
+    "Sulfite"
    ],
    "climate": null,
    "balanced": null,
@@ -803,7 +805,8 @@
     "Sellerie",
     "Senf",
     "Sesam",
-    "Sulfite"
+    "Sulfite",
+    "Lupinen"
    ],
    "climate": null,
    "balanced": null,
@@ -841,8 +844,10 @@
    },
    "allergens": [
     "Gluten",
-    "Erdnüsse",
-    "Sellerie"
+    "Soja",
+    "Sellerie",
+    "Sulfite",
+    "Lupinen"
    ],
    "climate": null,
    "balanced": null,
@@ -879,11 +884,10 @@
     "ext": 16.5
    },
    "allergens": [
-    "Ei",
-    "Erdnüsse",
-    "Milch, Laktose",
+    "Gluten",
+    "Soja",
     "Sellerie",
-    "Senf"
+    "Sulfite"
    ],
    "climate": null,
    "balanced": null,
@@ -1093,46 +1097,6 @@
   {
    "mensa": "foodmarket",
    "date": "2026-12-11",
-   "line": "grill",
-   "name": "Paniertes Truthahnschnitzel",
-   "desc": "Aioli Dip · Homemade Country Cuts · Kräuter Tomate · Zitronenschnitz",
-   "diet": "meat",
-   "kcal": 750.6,
-   "protein": 34.6,
-   "carbs": 64.8,
-   "fat": 36.7,
-   "fiber": null,
-   "sugar": 5.4,
-   "salt": 5.6,
-   "weight": 540,
-   "estimated": true,
-   "per100": {
-    "kcal": 139,
-    "protein": 6.4,
-    "fat": 6.8,
-    "carbs": 12.0,
-    "sugar": 1.0,
-    "salt": 1.04,
-    "satfat": 0.9
-   },
-   "prices": {
-    "stud": 9.9,
-    "staff": 12.9,
-    "ext": 15.9
-   },
-   "allergens": [
-    "Gluten",
-    "Ei",
-    "Milch, Laktose",
-    "Sulfite"
-   ],
-   "climate": null,
-   "balanced": null,
-   "url": "https://ethz.ch/en/campus/getting-to-know/cafes-restaurants-shops/gastronomy/restaurants-and-cafeterias/hoenggerberg/food-market-pizza-pasta.html"
-  },
-  {
-   "mensa": "foodmarket",
-   "date": "2026-12-11",
    "line": "pasta classica",
    "name": "Risoni alla greca con speck",
    "desc": "Peperoni · Zuchetti · Tomaten · Speck · Feta · Salat oder Lemonade",
@@ -1287,8 +1251,8 @@
    "mensa": "fusion",
    "date": "2026-12-11",
    "line": "SOUL FOOD",
-   "name": "Beef-Buritto",
-   "desc": "Rindfleisch · Mais · Bohnen · Käse · Guacamole · Kräuterreis",
+   "name": "Beef-Burrito",
+   "desc": "Rindfleisch · Mais · Bohnen · Käse · Paprika-Dip · Kräuterreis",
    "diet": "meat",
    "kcal": null,
    "protein": null,
@@ -1321,8 +1285,8 @@
    "mensa": "fusion",
    "date": "2026-12-11",
    "line": "VEGAN",
-   "name": "Vegan Crispy",
-   "desc": "Salzkartoffeln · Spinat · Zitronen-Dip",
+   "name": "Vegan Knusperli",
+   "desc": "Pommes Frites · Spinat · Zitronen-Dip",
    "diet": "vegan",
    "kcal": null,
    "protein": null,
@@ -1356,7 +1320,7 @@
    "date": "2026-12-11",
    "line": "VEGI",
    "name": "Käse-Omelette",
-   "desc": "Quark · Karotten · Brätler-Kartoffeln",
+   "desc": "Quark · Bratkartoffeln · Salat oder Homemade Getränk",
    "diet": "vegetarian",
    "kcal": null,
    "protein": null,
@@ -1375,6 +1339,7 @@
    },
    "allergens": [
     "Gluten",
+    "Ei",
     "Milch, Laktose",
     "Sellerie",
     "Senf",
@@ -1423,7 +1388,7 @@
    "mensa": "fusion",
    "date": "2026-12-11",
    "line": "WORLD OF ASIA VEGI",
-   "name": "Aloo-Goobi",
+   "name": "Aloo-Gobi",
    "desc": "Jasmin Reis · Wok-Gemüse",
    "diet": "vegetarian",
    "kcal": null,
@@ -1442,6 +1407,7 @@
     "ext": 12.5
    },
    "allergens": [
+    "Erdnüsse",
     "Sellerie",
     "Senf",
     "Sulfite",
