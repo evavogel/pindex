@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T07:26+01:00",
+ "generated": "2026-12-14T20:31+01:00",
  "today": "2026-12-14",
  "estimated_portion_g": 550,
  "mensas": [
@@ -518,8 +518,6 @@
    },
    "allergens": [
     "Gluten",
-    "Erdnüsse",
-    "Soja",
     "Sellerie",
     "Sulfite"
    ],
@@ -560,7 +558,8 @@
    "allergens": [
     "Gluten",
     "Ei",
-    "Soja"
+    "Soja",
+    "Sulfite"
    ],
    "climate": null,
    "balanced": null,
@@ -598,7 +597,8 @@
    },
    "allergens": [
     "Ei",
-    "Sellerie"
+    "Sellerie",
+    "Sulfite"
    ],
    "climate": null,
    "balanced": null,
@@ -635,10 +635,8 @@
     "ext": 16.5
    },
    "allergens": [
-    "Ei",
-    "Milch, Laktose",
     "Sellerie",
-    "Senf"
+    "Sulfite"
    ],
    "climate": null,
    "balanced": null,
@@ -798,7 +796,8 @@
    },
    "allergens": [
     "Gluten",
-    "Soja"
+    "Soja",
+    "Sulfite"
    ],
    "climate": null,
    "balanced": null,
@@ -835,8 +834,8 @@
     "ext": 13.9
    },
    "allergens": [
-    "Gluten",
     "Milch, Laktose",
+    "Senf",
     "Sulfite"
    ],
    "climate": null,
@@ -847,7 +846,7 @@
    "mensa": "foodmarket",
    "date": "2026-12-14",
    "line": "fire",
-   "name": "Zaatar Pouletschenkel",
+   "name": "Chicken Nuggets",
    "desc": "Orangensauce · Gewürzreis · Ras el Hanout · Sultaninen · Mandeln",
    "diet": "meat",
    "kcal": 957.0,
@@ -874,6 +873,7 @@
     "ext": 15.5
    },
    "allergens": [
+    "Gluten",
     "Ei",
     "Schalenfrüchte",
     "Sellerie",
@@ -888,8 +888,8 @@
    "mensa": "foodmarket",
    "date": "2026-12-14",
    "line": "green daily",
-   "name": "Melanzane gratinate",
-   "desc": "Auberginen · Mozzarella · Tomaten · Basilikum · Fregola · Zucchetti · Cicorino Rosso · Baumnüssen",
+   "name": "Gemüsesticks",
+   "desc": "Fregola · Zucchetti · Cicorino Rosso · Baumnüssen",
    "diet": "vegetarian",
    "kcal": 654.5,
    "protein": 32.5,
@@ -918,46 +918,6 @@
     "Gluten",
     "Milch, Laktose",
     "Schalenfrüchte"
-   ],
-   "climate": null,
-   "balanced": null,
-   "url": "https://ethz.ch/en/campus/getting-to-know/cafes-restaurants-shops/gastronomy/restaurants-and-cafeterias/hoenggerberg/food-market-pizza-pasta.html"
-  },
-  {
-   "mensa": "foodmarket",
-   "date": "2026-12-14",
-   "line": "grill",
-   "name": "Crispy Spicy Pork",
-   "desc": "Pommes frites · Kabissalat · Limettenschnitz · Onion Ring · Wasabi Mayonnaise",
-   "diet": "meat",
-   "kcal": 984.5,
-   "protein": 37.4,
-   "carbs": 88.0,
-   "fat": 51.1,
-   "fiber": null,
-   "sugar": 14.8,
-   "salt": 5.4,
-   "weight": 550,
-   "estimated": true,
-   "per100": {
-    "kcal": 179,
-    "protein": 6.8,
-    "fat": 9.3,
-    "carbs": 16.0,
-    "sugar": 2.7,
-    "salt": 0.99,
-    "satfat": 1.1
-   },
-   "prices": {
-    "stud": 12.5,
-    "staff": 15.5,
-    "ext": 18.5
-   },
-   "allergens": [
-    "Gluten",
-    "Ei",
-    "Soja",
-    "Sulfite"
    ],
    "climate": null,
    "balanced": null,
@@ -1008,7 +968,7 @@
    "date": "2026-12-14",
    "line": "pasta della nonna",
    "name": "Shirataki Noodless",
-   "desc": "Planted Steak Cuts · Karotten · Auberginen · Bohnen · Sojasprossen",
+   "desc": "Planted Steak Cuts · Karotten · Auberginen · Bohnen · Jung Spinat",
    "diet": "vegan",
    "kcal": 671.0,
    "protein": 29.1,
@@ -1145,6 +1105,7 @@
    },
    "allergens": [
     "Gluten",
+    "Ei",
     "Milch, Laktose",
     "Sellerie",
     "Senf",
@@ -1281,10 +1242,8 @@
    },
    "allergens": [
     "Krebstiere",
-    "Soja",
     "Sellerie",
     "Senf",
-    "Sesam",
     "Sulfite",
     "Lupinen"
    ],
@@ -1643,6 +1602,159 @@
    "climate": null,
    "balanced": null,
    "url": "https://www.restaurant-octavo.ch/unsere-menues/"
+  },
+  {
+   "mensa": "polysnack",
+   "date": "2026-12-14",
+   "line": "AL FORNO",
+   "name": "Pizza Raclette e Speck",
+   "desc": "Tomatensauce · Mozzarella · Speckstreifen · Raclette Käse",
+   "diet": "meat",
+   "kcal": 319.0,
+   "protein": 77.0,
+   "carbs": 126.5,
+   "fat": 55.0,
+   "fiber": null,
+   "sugar": 4.4,
+   "salt": 7.7,
+   "weight": 550,
+   "estimated": true,
+   "per100": {
+    "kcal": 58,
+    "protein": 14.0,
+    "fat": 10.0,
+    "carbs": 23.0,
+    "sugar": 0.8,
+    "salt": 1.4,
+    "satfat": 5.7
+   },
+   "prices": {
+    "stud": 10.9,
+    "staff": 12.9,
+    "ext": 15.9
+   },
+   "allergens": [
+    "Gluten",
+    "Milch, Laktose"
+   ],
+   "climate": null,
+   "balanced": null,
+   "url": "https://ethz.ch/en/campus/getting-to-know/cafes-restaurants-shops/gastronomy/restaurants-and-cafeterias/zentrum/polysnack.html"
+  },
+  {
+   "mensa": "polysnack",
+   "date": "2026-12-14",
+   "line": "MINESTRA",
+   "name": "Zuppa d'orzo grigionese",
+   "desc": "Bündner Gerstensuppe mit Bündnerfleisch",
+   "diet": "meat",
+   "kcal": 132.0,
+   "protein": 20.4,
+   "carbs": 71.5,
+   "fat": 18.1,
+   "fiber": null,
+   "sugar": 3.9,
+   "salt": 6.6,
+   "weight": 550,
+   "estimated": true,
+   "per100": {
+    "kcal": 24,
+    "protein": 3.7,
+    "fat": 3.3,
+    "carbs": 13.0,
+    "sugar": 0.7,
+    "salt": 1.2,
+    "satfat": 1.4
+   },
+   "prices": {
+    "stud": 8.9,
+    "staff": 8.9,
+    "ext": 8.9
+   },
+   "allergens": [
+    "Gluten",
+    "Milch, Laktose",
+    "Sellerie"
+   ],
+   "climate": null,
+   "balanced": null,
+   "url": "https://ethz.ch/en/campus/getting-to-know/cafes-restaurants-shops/gastronomy/restaurants-and-cafeterias/zentrum/polysnack.html"
+  },
+  {
+   "mensa": "polysnack",
+   "date": "2026-12-14",
+   "line": "PASTA",
+   "name": "Fusilli Integrale Toscana",
+   "desc": "Volkorn Fusilli · Peperoncini · Grana Padano · Brunnenkresse · Dörrtomaten · Stangensellerie",
+   "diet": "vegan",
+   "kcal": 258.5,
+   "protein": 50.6,
+   "carbs": 159.5,
+   "fat": 26.9,
+   "fiber": null,
+   "sugar": 4.4,
+   "salt": 3.9,
+   "weight": 550,
+   "estimated": true,
+   "per100": {
+    "kcal": 47,
+    "protein": 9.2,
+    "fat": 4.9,
+    "carbs": 29.0,
+    "sugar": 0.8,
+    "salt": 0.7,
+    "satfat": 2.4
+   },
+   "prices": {
+    "stud": 9.9,
+    "staff": 11.9,
+    "ext": 14.9
+   },
+   "allergens": [
+    "Gluten",
+    "Milch, Laktose",
+    "Sulfite"
+   ],
+   "climate": null,
+   "balanced": null,
+   "url": "https://ethz.ch/en/campus/getting-to-know/cafes-restaurants-shops/gastronomy/restaurants-and-cafeterias/zentrum/polysnack.html"
+  },
+  {
+   "mensa": "polysnack",
+   "date": "2026-12-14",
+   "line": "VERDE",
+   "name": "Insalata \"California\"",
+   "desc": "Gemischte Salate mit Eisberg · Mais · Speck · Croutons",
+   "diet": "meat",
+   "kcal": 143.0,
+   "protein": 32.5,
+   "carbs": 33.5,
+   "fat": 35.8,
+   "fiber": null,
+   "sugar": 10.4,
+   "salt": 3.3,
+   "weight": 550,
+   "estimated": true,
+   "per100": {
+    "kcal": 26,
+    "protein": 5.9,
+    "fat": 6.5,
+    "carbs": 6.1,
+    "sugar": 1.9,
+    "salt": 0.6,
+    "satfat": 2.5
+   },
+   "prices": {
+    "stud": 8.9,
+    "staff": 10.9,
+    "ext": 13.9
+   },
+   "allergens": [
+    "Gluten"
+   ],
+   "climate": null,
+   "balanced": null,
+   "url": "https://ethz.ch/en/campus/getting-to-know/cafes-restaurants-shops/gastronomy/restaurants-and-cafeterias/zentrum/polysnack.html"
   },
   {
    "mensa": "polyterrasse",
@@ -3561,6 +3673,160 @@
    "url": "https://www.restaurant-octavo.ch/unsere-menues/"
   },
   {
+   "mensa": "polysnack",
+   "date": "2026-12-15",
+   "line": "AL FORNO",
+   "name": "Pizza al Pesto Rosso",
+   "desc": "Tomatensauce · Mozzarella · Rucola · Tomaten-Pesto",
+   "diet": "vegetarian",
+   "kcal": 1254.0,
+   "protein": 66.0,
+   "carbs": 154.0,
+   "fat": 43.5,
+   "fiber": null,
+   "sugar": 8.2,
+   "salt": 7.2,
+   "weight": 550,
+   "estimated": true,
+   "per100": {
+    "kcal": 228,
+    "protein": 12.0,
+    "fat": 7.9,
+    "carbs": 28.0,
+    "sugar": 1.5,
+    "salt": 1.3,
+    "satfat": 3.6
+   },
+   "prices": {
+    "stud": 9.9,
+    "staff": 11.9,
+    "ext": 14.9
+   },
+   "allergens": [
+    "Gluten",
+    "Milch, Laktose",
+    "Schalenfrüchte"
+   ],
+   "climate": null,
+   "balanced": null,
+   "url": "https://ethz.ch/en/campus/getting-to-know/cafes-restaurants-shops/gastronomy/restaurants-and-cafeterias/zentrum/polysnack.html"
+  },
+  {
+   "mensa": "polysnack",
+   "date": "2026-12-15",
+   "line": "MINESTRA",
+   "name": "Zuppa di carote e zenzero",
+   "desc": "Karotten-Ingwersuppe · Rahm · Croutons",
+   "diet": "vegetarian",
+   "kcal": 335.5,
+   "protein": 10.4,
+   "carbs": 34.6,
+   "fat": 16.5,
+   "fiber": null,
+   "sugar": 3.9,
+   "salt": 4.4,
+   "weight": 550,
+   "estimated": true,
+   "per100": {
+    "kcal": 61,
+    "protein": 1.9,
+    "fat": 3.0,
+    "carbs": 6.3,
+    "sugar": 0.7,
+    "salt": 0.8,
+    "satfat": 1.0
+   },
+   "prices": {
+    "stud": 8.9,
+    "staff": 8.9,
+    "ext": 8.9
+   },
+   "allergens": [
+    "Gluten",
+    "Milch, Laktose",
+    "Sellerie"
+   ],
+   "climate": null,
+   "balanced": null,
+   "url": "https://ethz.ch/en/campus/getting-to-know/cafes-restaurants-shops/gastronomy/restaurants-and-cafeterias/zentrum/polysnack.html"
+  },
+  {
+   "mensa": "polysnack",
+   "date": "2026-12-15",
+   "line": "PASTA",
+   "name": "Cajun Chicken Pasta",
+   "desc": "Hörnli · Pouletsreifen · Cajunrahmsauce · Peperoniwürfel · Petersilie · Reibkäse",
+   "diet": "meat",
+   "kcal": 907.5,
+   "protein": 50.0,
+   "carbs": 110.0,
+   "fat": 26.9,
+   "fiber": null,
+   "sugar": 8.8,
+   "salt": 3.9,
+   "weight": 550,
+   "estimated": true,
+   "per100": {
+    "kcal": 165,
+    "protein": 9.1,
+    "fat": 4.9,
+    "carbs": 20.0,
+    "sugar": 1.6,
+    "salt": 0.7,
+    "satfat": 1.7
+   },
+   "prices": {
+    "stud": 10.9,
+    "staff": 12.9,
+    "ext": 15.9
+   },
+   "allergens": [
+    "Gluten",
+    "Ei",
+    "Milch, Laktose"
+   ],
+   "climate": null,
+   "balanced": null,
+   "url": "https://ethz.ch/en/campus/getting-to-know/cafes-restaurants-shops/gastronomy/restaurants-and-cafeterias/zentrum/polysnack.html"
+  },
+  {
+   "mensa": "polysnack",
+   "date": "2026-12-15",
+   "line": "VERDE",
+   "name": "Insalata \"California\"",
+   "desc": "Gemischte Salate mit Eisberg · Mais · Speck · Croutons",
+   "diet": "meat",
+   "kcal": 143.0,
+   "protein": 32.5,
+   "carbs": 33.5,
+   "fat": 35.8,
+   "fiber": null,
+   "sugar": 10.4,
+   "salt": 3.3,
+   "weight": 550,
+   "estimated": true,
+   "per100": {
+    "kcal": 26,
+    "protein": 5.9,
+    "fat": 6.5,
+    "carbs": 6.1,
+    "sugar": 1.9,
+    "salt": 0.6,
+    "satfat": 2.5
+   },
+   "prices": {
+    "stud": 8.9,
+    "staff": 10.9,
+    "ext": 13.9
+   },
+   "allergens": [
+    "Gluten"
+   ],
+   "climate": null,
+   "balanced": null,
+   "url": "https://ethz.ch/en/campus/getting-to-know/cafes-restaurants-shops/gastronomy/restaurants-and-cafeterias/zentrum/polysnack.html"
+  },
+  {
    "mensa": "polyterrasse",
    "date": "2026-12-15",
    "line": "GARDEN",
@@ -5463,6 +5729,164 @@
    "climate": null,
    "balanced": null,
    "url": "https://www.restaurant-octavo.ch/unsere-menues/"
+  },
+  {
+   "mensa": "polysnack",
+   "date": "2026-12-16",
+   "line": "AL FORNO",
+   "name": "Pizza di manzo e aglio",
+   "desc": "Tomatensauce · Mozzarella · Rindfleisch · Knoblauch · Baby Spinat",
+   "diet": "meat",
+   "kcal": 990.0,
+   "protein": 66.0,
+   "carbs": 110.0,
+   "fat": 29.1,
+   "fiber": null,
+   "sugar": 3.9,
+   "salt": 5.0,
+   "weight": 550,
+   "estimated": true,
+   "per100": {
+    "kcal": 180,
+    "protein": 12.0,
+    "fat": 5.3,
+    "carbs": 20.0,
+    "sugar": 0.7,
+    "salt": 0.9,
+    "satfat": 2.7
+   },
+   "prices": {
+    "stud": 10.9,
+    "staff": 12.9,
+    "ext": 15.9
+   },
+   "allergens": [
+    "Gluten",
+    "Milch, Laktose"
+   ],
+   "climate": null,
+   "balanced": null,
+   "url": "https://ethz.ch/en/campus/getting-to-know/cafes-restaurants-shops/gastronomy/restaurants-and-cafeterias/zentrum/polysnack.html"
+  },
+  {
+   "mensa": "polysnack",
+   "date": "2026-12-16",
+   "line": "MINESTRA",
+   "name": "Zuppa di zucchine e melanzane",
+   "desc": "Zucchetti und Aubergine Suppe · Rahm · Croutons",
+   "diet": "vegetarian",
+   "kcal": 192.5,
+   "protein": 9.3,
+   "carbs": 18.7,
+   "fat": 8.2,
+   "fiber": null,
+   "sugar": 1.6,
+   "salt": 2.8,
+   "weight": 550,
+   "estimated": true,
+   "per100": {
+    "kcal": 35,
+    "protein": 1.7,
+    "fat": 1.5,
+    "carbs": 3.4,
+    "sugar": 0.3,
+    "salt": 0.5,
+    "satfat": 0.2
+   },
+   "prices": {
+    "stud": 8.5,
+    "staff": 8.5,
+    "ext": 8.5
+   },
+   "allergens": [
+    "Gluten",
+    "Milch, Laktose",
+    "Sulfite"
+   ],
+   "climate": null,
+   "balanced": null,
+   "url": "https://ethz.ch/en/campus/getting-to-know/cafes-restaurants-shops/gastronomy/restaurants-and-cafeterias/zentrum/polysnack.html"
+  },
+  {
+   "mensa": "polysnack",
+   "date": "2026-12-16",
+   "line": "PASTA",
+   "name": "Gnocchi burro e salvia Combo",
+   "desc": "Kartoffelngnocchi · Salbeibutter · Reibkäse · 3dl SV Ice Tea · Mini Toblerone",
+   "diet": "vegetarian",
+   "kcal": 1006.5,
+   "protein": 18.1,
+   "carbs": 170.5,
+   "fat": 24.2,
+   "fiber": null,
+   "sugar": 33.0,
+   "salt": 4.4,
+   "weight": 550,
+   "estimated": true,
+   "per100": {
+    "kcal": 183,
+    "protein": 3.3,
+    "fat": 4.4,
+    "carbs": 31.0,
+    "sugar": 6.0,
+    "salt": 0.8,
+    "satfat": 2.2
+   },
+   "prices": {
+    "stud": 9.9,
+    "staff": 11.9,
+    "ext": 14.9
+   },
+   "allergens": [
+    "Gluten",
+    "Ei",
+    "Soja",
+    "Milch, Laktose",
+    "Schalenfrüchte"
+   ],
+   "climate": null,
+   "balanced": null,
+   "url": "https://ethz.ch/en/campus/getting-to-know/cafes-restaurants-shops/gastronomy/restaurants-and-cafeterias/zentrum/polysnack.html"
+  },
+  {
+   "mensa": "polysnack",
+   "date": "2026-12-16",
+   "line": "VERDE",
+   "name": "Pink Couscous Bowl",
+   "desc": "Randen-Couscous · Pfälzerkarotten · Spinat · Fetakäse · Falafel",
+   "diet": "vegetarian",
+   "kcal": 1089.0,
+   "protein": 40.1,
+   "carbs": 82.5,
+   "fat": 66.0,
+   "fiber": null,
+   "sugar": 20.4,
+   "salt": 5.5,
+   "weight": 550,
+   "estimated": true,
+   "per100": {
+    "kcal": 198,
+    "protein": 7.3,
+    "fat": 12.0,
+    "carbs": 15.0,
+    "sugar": 3.7,
+    "salt": 1.0,
+    "satfat": 3.5
+   },
+   "prices": {
+    "stud": 9.9,
+    "staff": 11.9,
+    "ext": 14.9
+   },
+   "allergens": [
+    "Gluten",
+    "Milch, Laktose",
+    "Schalenfrüchte",
+    "Senf"
+   ],
+   "climate": null,
+   "balanced": null,
+   "url": "https://ethz.ch/en/campus/getting-to-know/cafes-restaurants-shops/gastronomy/restaurants-and-cafeterias/zentrum/polysnack.html"
   },
   {
    "mensa": "polyterrasse",
@@ -7371,6 +7795,163 @@
    "climate": null,
    "balanced": null,
    "url": "https://www.restaurant-octavo.ch/unsere-menues/"
+  },
+  {
+   "mensa": "polysnack",
+   "date": "2026-12-17",
+   "line": "AL FORNO",
+   "name": "Pizza brie, miele e fichi",
+   "desc": "Tomatensauce · Mozzarella · Brie · Honig · Feigen · Walnüsse",
+   "diet": "vegetarian",
+   "kcal": 1446.5,
+   "protein": 71.5,
+   "carbs": 132.0,
+   "fat": 71.5,
+   "fiber": null,
+   "sugar": 28.6,
+   "salt": 6.0,
+   "weight": 550,
+   "estimated": true,
+   "per100": {
+    "kcal": 263,
+    "protein": 13.0,
+    "fat": 13.0,
+    "carbs": 24.0,
+    "sugar": 5.2,
+    "salt": 1.1,
+    "satfat": 5.8
+   },
+   "prices": {
+    "stud": 10.9,
+    "staff": 12.9,
+    "ext": 15.9
+   },
+   "allergens": [
+    "Gluten",
+    "Milch, Laktose",
+    "Schalenfrüchte"
+   ],
+   "climate": null,
+   "balanced": null,
+   "url": "https://ethz.ch/en/campus/getting-to-know/cafes-restaurants-shops/gastronomy/restaurants-and-cafeterias/zentrum/polysnack.html"
+  },
+  {
+   "mensa": "polysnack",
+   "date": "2026-12-17",
+   "line": "MINESTRA",
+   "name": "Zuppa di zucchine e melanzane",
+   "desc": "Zucchetti und Aubergine Suppe · Rahm · Croutons",
+   "diet": "vegetarian",
+   "kcal": 192.5,
+   "protein": 9.3,
+   "carbs": 18.7,
+   "fat": 8.2,
+   "fiber": null,
+   "sugar": 1.6,
+   "salt": 2.8,
+   "weight": 550,
+   "estimated": true,
+   "per100": {
+    "kcal": 35,
+    "protein": 1.7,
+    "fat": 1.5,
+    "carbs": 3.4,
+    "sugar": 0.3,
+    "salt": 0.5,
+    "satfat": 0.2
+   },
+   "prices": {
+    "stud": 8.5,
+    "staff": 8.5,
+    "ext": 8.5
+   },
+   "allergens": [
+    "Gluten",
+    "Milch, Laktose",
+    "Sulfite"
+   ],
+   "climate": null,
+   "balanced": null,
+   "url": "https://ethz.ch/en/campus/getting-to-know/cafes-restaurants-shops/gastronomy/restaurants-and-cafeterias/zentrum/polysnack.html"
+  },
+  {
+   "mensa": "polysnack",
+   "date": "2026-12-17",
+   "line": "PASTA",
+   "name": "Pasta \"al salame piccante\"",
+   "desc": "Krawättli · Artischocken · Oliven · Kapern · Scharfe Salami · Reibkäse",
+   "diet": "meat",
+   "kcal": 1111.0,
+   "protein": 77.0,
+   "carbs": 52.2,
+   "fat": 60.5,
+   "fiber": null,
+   "sugar": 6.0,
+   "salt": 8.8,
+   "weight": 550,
+   "estimated": true,
+   "per100": {
+    "kcal": 202,
+    "protein": 14.0,
+    "fat": 11.0,
+    "carbs": 9.5,
+    "sugar": 1.1,
+    "salt": 1.6,
+    "satfat": 5.5
+   },
+   "prices": {
+    "stud": 10.9,
+    "staff": 12.9,
+    "ext": 15.9
+   },
+   "allergens": [
+    "Gluten",
+    "Milch, Laktose",
+    "Sulfite"
+   ],
+   "climate": null,
+   "balanced": null,
+   "url": "https://ethz.ch/en/campus/getting-to-know/cafes-restaurants-shops/gastronomy/restaurants-and-cafeterias/zentrum/polysnack.html"
+  },
+  {
+   "mensa": "polysnack",
+   "date": "2026-12-17",
+   "line": "VERDE",
+   "name": "Pink Couscous Bowl",
+   "desc": "Randen-Couscous · Pfälzerkarotten · Spinat · Fetakäse · Falafel",
+   "diet": "vegetarian",
+   "kcal": 1089.0,
+   "protein": 40.1,
+   "carbs": 82.5,
+   "fat": 66.0,
+   "fiber": null,
+   "sugar": 20.4,
+   "salt": 5.5,
+   "weight": 550,
+   "estimated": true,
+   "per100": {
+    "kcal": 198,
+    "protein": 7.3,
+    "fat": 12.0,
+    "carbs": 15.0,
+    "sugar": 3.7,
+    "salt": 1.0,
+    "satfat": 3.5
+   },
+   "prices": {
+    "stud": 9.9,
+    "staff": 11.9,
+    "ext": 14.9
+   },
+   "allergens": [
+    "Gluten",
+    "Milch, Laktose",
+    "Schalenfrüchte",
+    "Senf"
+   ],
+   "climate": null,
+   "balanced": null,
+   "url": "https://ethz.ch/en/campus/getting-to-know/cafes-restaurants-shops/gastronomy/restaurants-and-cafeterias/zentrum/polysnack.html"
   },
   {
    "mensa": "polyterrasse",
@@ -9479,11 +10060,6 @@
   {
    "mensa": "botgarten",
    "error": "KeyError: 'dish'",
-   "kept": 0
-  },
-  {
-   "mensa": "polysnack",
-   "error": "menu page returned no dishes",
    "kept": 0
   }
  ]

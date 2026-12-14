@@ -3461,11 +3461,10 @@ pro 100 gr.",fish,27.5,836.0,55.0,53.9,,7.7,8.1,550,True,3.2,3.2,3.2
 2026-12-14,dozentenfoyer,vitality,Cappelletti Tomaten & Mozzarella,Pesto · Ratatouille · Grana Padano · Rucola,vegetarian,37.4,962.5,115.5,36.3,,11.6,7.1,550,True,14.9,14.9,14.9
 2026-12-14,foodlab,East,Spaghetti Plant-Based Meatballs,Spaghetti · Tomatensauce · Knoblauch · Kräuter,vegan,33.5,605.0,82.5,12.1,,14.3,2.9,550,True,8.9,10.9,12.9
 2026-12-14,foodlab,West,Murgh Xacuti,Trutenragout nach Goa Art · Tamarindenpaste - Kokosnussmilch · Zitronenreis · Zuccchetti · Curry,meat,34.1,583.0,50.0,27.5,,9.3,7.8,550,True,9.9,11.9,13.9
-2026-12-14,foodmarket,fire,Zaatar Pouletschenkel,Orangensauce · Gewürzreis · Ras el Hanout · Sultaninen · Mandeln,meat,42.9,957.0,82.5,51.1,,15.9,10.9,550,True,8.5,12.5,15.5
-2026-12-14,foodmarket,green daily,Melanzane gratinate,Auberginen · Mozzarella · Tomaten · Basilikum · Fregola · Zucchetti · Cicorino Rosso · Baumnüssen,vegetarian,32.5,654.5,60.5,28.6,,12.1,2.8,550,True,7.0,11.5,14.5
-2026-12-14,foodmarket,grill,Crispy Spicy Pork,Pommes frites · Kabissalat · Limettenschnitz · Onion Ring · Wasabi Mayonnaise,meat,37.4,984.5,88.0,51.1,,14.8,5.4,550,True,12.5,15.5,18.5
+2026-12-14,foodmarket,fire,Chicken Nuggets,Orangensauce · Gewürzreis · Ras el Hanout · Sultaninen · Mandeln,meat,42.9,957.0,82.5,51.1,,15.9,10.9,550,True,8.5,12.5,15.5
+2026-12-14,foodmarket,green daily,Gemüsesticks,Fregola · Zucchetti · Cicorino Rosso · Baumnüssen,vegetarian,32.5,654.5,60.5,28.6,,12.1,2.8,550,True,7.0,11.5,14.5
 2026-12-14,foodmarket,pasta classica,Gnocchetti al tonno,Tomatensauce · Tuna · Kapern · Reibkäse · Salat oder Lemonade,fish,42.4,830.5,137.5,11.6,,13.2,2.6,550,True,8.5,12.5,15.5
-2026-12-14,foodmarket,pasta della nonna,Shirataki Noodless,Planted Steak Cuts · Karotten · Auberginen · Bohnen · Sojasprossen,vegan,29.1,671.0,104.5,13.2,,23.6,11.7,550,True,9.5,13.5,16.5
+2026-12-14,foodmarket,pasta della nonna,Shirataki Noodless,Planted Steak Cuts · Karotten · Auberginen · Bohnen · Jung Spinat,vegan,29.1,671.0,104.5,13.2,,23.6,11.7,550,True,9.5,13.5,16.5
 2026-12-14,foodmarket,pizza classica,Pizza Margherita,Salat oder Lemonade,vegetarian,52.8,1127.5,159.5,29.1,,6.6,7.0,550,True,7.0,11.5,14.5
 2026-12-14,foodmarket,pizza mamma mia,Pizza Prosciutto e Salami,Tomatensauce · Mozzarella · Prosciutto · Salami · Salat oder Lemonade,meat,66.0,1166.0,115.5,46.8,,5.5,7.9,550,True,11.5,14.5,17.5
 2026-12-14,fusion,MEATWORKS,Cevapcici,Ajvar · Pommes Frites · Salat oder Homemade-Getränk,meat,,,,,,,,,False,8.5,12.5,15.5
@@ -3482,6 +3481,10 @@ pro 100 gr.",fish,27.5,836.0,55.0,53.9,,7.7,8.1,550,True,3.2,3.2,3.2
 2026-12-14,octavo,Drei,Risotto | Burrata,Tomaten · Basilikumöl · Balsamico · Parmigiano Reggiano · Beilagensalat,vegetarian,22.6,715.0,66.0,38.0,,6.0,4.0,550,True,12.9,12.9,14.9
 2026-12-14,octavo,Eins,Rind Geschnetzeltes | Berner Art,Speck · Champignons · Pappardelle · Erbsen · Beilagensalat,meat,38.5,599.5,60.5,19.2,,7.2,2.5,550,True,17.5,17.5,19.5
 2026-12-14,octavo,Zwei,Hirschbratwurst | Rotweinsauce,Peterli Kartoffeln · Apfel- Sauerkrautgemüse · Beilagensalat,meat,29.7,462.0,38.5,17.6,,7.7,4.5,550,True,12.9,12.9,14.9
+2026-12-14,polysnack,AL FORNO,Pizza Raclette e Speck,Tomatensauce · Mozzarella · Speckstreifen · Raclette Käse,meat,77.0,319.0,126.5,55.0,,4.4,7.7,550,True,10.9,12.9,15.9
+2026-12-14,polysnack,MINESTRA,Zuppa d'orzo grigionese,Bündner Gerstensuppe mit Bündnerfleisch,meat,20.4,132.0,71.5,18.1,,3.9,6.6,550,True,8.9,8.9,8.9
+2026-12-14,polysnack,PASTA,Fusilli Integrale Toscana,Volkorn Fusilli · Peperoncini · Grana Padano · Brunnenkresse · Dörrtomaten · Stangensellerie,vegan,50.6,258.5,159.5,26.9,,4.4,3.9,550,True,9.9,11.9,14.9
+2026-12-14,polysnack,VERDE,"Insalata ""California""",Gemischte Salate mit Eisberg · Mais · Speck · Croutons,meat,32.5,143.0,33.5,35.8,,10.4,3.3,550,True,8.9,10.9,13.9
 2026-12-14,polyterrasse,GARDEN,Gnocchi al Burro e Salvia,Salbeibutter · Nüssen · Dörrtomaten · Reibkäse · Salat,vegetarian,27.5,1281.5,126.5,77.0,,17.6,4.3,550,True,7.0,11.5,14.5
 2026-12-14,polyterrasse,HOME,Köfte,Rindsköfte · Zatar-Gewürz · Zimt · Gewürzreis · Ras el Hanout · Fava Bohnen,meat,33.5,709.5,82.5,26.4,,17.1,5.5,550,True,8.5,12.5,15.5
 2026-12-14,polyterrasse,STREET,Schnitzeljagd,Poulet Cordon Bleu · Aiolisauce · Pommes frites · Zweierlei Karotten · Zitronenschnitz,meat,33.0,924.0,99.0,51.7,,7.7,5.8,550,True,9.9,11.9,15.9
