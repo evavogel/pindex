@@ -3568,18 +3568,17 @@ pro 100 gr.",meat,51.1,781.0,60.5,37.4,,5.0,4.7,550,True,3.2,3.2,3.2
 2026-12-16,dozentenfoyer,chefs world,Krustenbraten,Serviettenknödel · Ofen Fenchel mit Kümmel · Rande · Pimentjus,meat,36.9,484.0,38.0,19.2,,13.8,2.7,550,True,20.5,20.5,20.5
 2026-12-16,dozentenfoyer,vitality,Scharfe Knoblauch Ramen,Planted · Ei · Pak Choi · Chilli · Koriander,vegetarian,28.6,506.0,38.5,25.3,,1.6,4.5,550,True,14.9,14.9,14.9
 2026-12-16,foodlab,East,Westindisches Vindaloo,Kartoffeln · Quorn · Ananas · Tomaten · Basmatireis,vegetarian,15.9,528.0,143.0,7.2,,7.2,4.2,550,True,8.9,10.9,12.9
-2026-12-16,foodlab,Pasta,Pasta Plausch,Penne · Bolognese · Tomatensauce · Basilikum Pesto · Reibkäse,meat,50.6,1056.0,93.5,52.2,,7.7,4.5,550,True,7.9,9.9,11.9
+2026-12-16,foodlab,Pasta,Pasta Plausch,Spagehtti · Bolognese · Tomatensauce · Basilikum Pesto · Reibkäse,meat,50.6,1056.0,93.5,52.2,,7.7,4.5,550,True,7.9,9.9,11.9
 2026-12-16,foodlab,West,Dorsch Knusperli,Brokkoli · Jasminreis · Remoulade · Zitrone,fish,28.6,885.5,99.0,41.2,,2.2,5.2,550,True,9.9,11.9,13.9
 2026-12-16,foodmarket,fire,Kreolisches Curry,Poulet · Currysauce · Peperoni · Basmatireis · Kabis · Mango · Karotten,meat,22.6,605.0,77.0,23.1,,9.9,4.7,550,True,8.5,12.5,15.5
-2026-12-16,foodmarket,green daily,Mini Samosas,Biryani Couscous · Karotten · Blumenkohl · Zucchetti · Broccoli · Peperoni · Gurken Raita,vegan,26.4,830.5,159.5,14.8,,6.0,4.5,550,True,7.0,11.5,14.5
-2026-12-16,foodmarket,grill,Bacon Cheddar King,Rindsburger · Brioche Bun · Cheddar · Bacon · Smoky Relish · Steak House Pommes,meat,44.0,1155.0,104.5,60.5,,8.8,7.4,550,True,12.5,15.5,18.5
+2026-12-16,foodmarket,green daily,Samosas oder Frühlingsrollen,Biryani Couscous · Karotten · Blumenkohl · Zucchetti · Broccoli · Peperoni · Gurken Raita,vegan,26.4,830.5,159.5,14.8,,6.0,4.5,550,True,7.0,11.5,14.5
 2026-12-16,foodmarket,pasta classica,Greek Manestra,Kritharaki Teigwaren · Rindsbolognese · Reibkäse · Feta · Salat oder Lemonade,meat,32.5,715.0,93.5,20.9,,9.9,3.2,550,True,8.5,12.5,15.5
 2026-12-16,foodmarket,pasta della nonna,Tteokbokki,Koreanische Reiskuchen · Gochujang-Sauce · Frühlingszwiebeln · Sesam · Mariniertes Ei · Gurkensalat,vegetarian,18.1,621.5,121.0,6.0,,14.3,9.7,550,True,9.5,13.5,16.5
 2026-12-16,foodmarket,pizza classica,Pizza Margherita,Salat oder Lemonade,vegetarian,52.8,1127.5,159.5,29.1,,6.6,7.0,550,True,7.0,11.5,14.5
-2026-12-16,foodmarket,pizza mamma mia,Pizza Rusticana,Tomaten · Mozzarella · Austernpilze · Ricotta · Rucola · Salat oder Lemonade,vegetarian,53.4,1006.5,110.0,37.4,,6.0,5.5,550,True,11.5,14.5,17.5
+2026-12-16,foodmarket,pizza mamma mia,Pizza Rusticana,Tomaten · Mozzarella · Austernpilze · Ricotta · Salat oder Lemonade,vegetarian,53.4,1006.5,110.0,37.4,,6.0,5.5,550,True,11.5,14.5,17.5
 2026-12-16,fusion,MEATWORKS,Hörnli & Gehacktes,Rindshackfleisch · Apfelmus oder Salat,meat,,,,,,,,,False,8.5,12.5,15.5
 2026-12-16,fusion,SOUL FOOD,Poulet-Cordon Bleu-Greyerzer Art,Karotten · Pommes Frites · Ketchup · Zitrone,meat,,,,,,,,,False,12.5,15.5,18.5
-2026-12-16,fusion,VEGAN,Erbsenprotein Burger,Sesam-Bun · Eisberg · Rotkabis · Tomaten · Apfel-BBQ Sauce · Pommes Frites,vegan,,,,,,,,,False,8.9,12.9,16.9
+2026-12-16,fusion,VEGAN,Veganer Hot-Dog,Eisberg · Rotkabis · Zwiebeln · Röstzwiebeln · BBQ Sauce · Wedges,vegan,,,,,,,,,False,8.9,12.9,16.9
 2026-12-16,fusion,VEGI,Spätzli & Pilzrahmsauce,Salat oder Homemade-Getränke,vegetarian,,,,,,,,,False,7.0,11.5,14.5
 2026-12-16,fusion,WORLD OF ASIA,Beef-Gyudon,Jasminreis · Wok-Gemüse,meat,,,,,,,,,False,10.5,12.9,14.5
 2026-12-16,fusion,WORLD OF ASIA VEGI,Palak Paneer,Jasminreis · Wok-Gemüse,vegetarian,,,,,,,,,False,8.5,10.5,12.5
