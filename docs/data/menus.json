@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T12:48+01:00",
+ "generated": "2026-12-17T15:34+01:00",
  "today": "2026-12-17",
  "estimated_portion_g": 550,
  "mensas": [
@@ -925,47 +925,9 @@
   {
    "mensa": "foodmarket",
    "date": "2026-12-17",
-   "line": "grill",
-   "name": "Weihnachts- Special",
-   "desc": "Kalbs - Schulterbraten · Rotweinjus · Wurzelgemüse · Lyoner Kartoffeln",
-   "diet": "meat",
-   "kcal": 484.0,
-   "protein": 32.5,
-   "carbs": 36.9,
-   "fat": 19.2,
-   "fiber": null,
-   "sugar": 8.8,
-   "salt": 3.2,
-   "weight": 550,
-   "estimated": true,
-   "per100": {
-    "kcal": 88,
-    "protein": 5.9,
-    "fat": 3.5,
-    "carbs": 6.7,
-    "sugar": 1.6,
-    "salt": 0.58,
-    "satfat": 0.5
-   },
-   "prices": {
-    "stud": 13.5,
-    "staff": 16.5,
-    "ext": 19.5
-   },
-   "allergens": [
-    "Sellerie",
-    "Sulfite"
-   ],
-   "climate": null,
-   "balanced": null,
-   "url": "https://ethz.ch/en/campus/getting-to-know/cafes-restaurants-shops/gastronomy/restaurants-and-cafeterias/hoenggerberg/food-market-pizza-pasta.html"
-  },
-  {
-   "mensa": "foodmarket",
-   "date": "2026-12-17",
    "line": "pasta classica vegi",
    "name": "Carbonara di zucchine",
-   "desc": "Fusilli Integrale · Zucchini · Cremesauce · Vegane Reibkäse · geräucherter Tofu · Salat oder Lemonade",
+   "desc": "Hörnli · Zucchini · Cremesauce · Vegane Reibkäse · geräucherter Tofu · Salat oder Lemonade",
    "diet": "vegan",
    "kcal": 742.5,
    "protein": 26.4,
