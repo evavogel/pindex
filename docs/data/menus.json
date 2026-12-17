@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T10:59+01:00",
+ "generated": "2026-12-17T12:48+01:00",
  "today": "2026-12-17",
  "estimated_portion_g": 550,
  "mensas": [
@@ -517,6 +517,7 @@
    "allergens": [
     "Gluten",
     "Soja",
+    "Sellerie",
     "Senf",
     "Sesam",
     "Sulfite"
@@ -1082,7 +1083,7 @@
    "date": "2026-12-17",
    "line": "pizza mamma mia",
    "name": "Pizza Rusticana",
-   "desc": "Tomaten · Mozzarella · Austernpilze · Ricotta · Rucola · Salat oder Lemonade",
+   "desc": "Tomaten · Mozzarella · Austernpilze · Ricotta · Salat oder Lemonade",
    "diet": "vegetarian",
    "kcal": 1006.5,
    "protein": 53.4,
