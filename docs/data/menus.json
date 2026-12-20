@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-18T16:55+01:00",
- "today": "2026-12-18",
+ "generated": "2026-12-20T21:04+01:00",
+ "today": "2026-12-20",
  "estimated_portion_g": 550,
  "mensas": [
   {
@@ -168,1316 +168,31 @@
  ],
  "dishes": [
   {
-   "mensa": "alumni",
-   "date": "2026-12-18",
-   "line": "Classic Pot",
-   "name": "G`hacktes mit Hörnli",
-   "desc": "Rindsgehacktes · Hörnli · Apfelmus · Extrahartkäse",
-   "diet": "meat",
-   "kcal": 753.5,
-   "protein": 35.2,
-   "carbs": 99.0,
-   "fat": 22.0,
-   "fiber": null,
-   "sugar": 14.8,
-   "salt": 2.9,
-   "weight": 550,
-   "estimated": true,
-   "per100": {
-    "kcal": 137,
-    "protein": 6.4,
-    "fat": 4.0,
-    "carbs": 18.0,
-    "sugar": 2.7,
-    "salt": 0.52,
-    "satfat": 1.7
-   },
-   "prices": {
-    "stud": 8.5,
-    "staff": 10.5,
-    "ext": 14.5
-   },
-   "allergens": [
-    "Gluten",
-    "Milch, Laktose",
-    "Sellerie"
-   ],
-   "climate": null,
-   "balanced": null,
-   "url": "https://ethz.ch/en/campus/getting-to-know/cafes-restaurants-shops/gastronomy/restaurants-and-cafeterias/hoenggerberg/alumni-quattro-lounge.html"
-  },
-  {
-   "mensa": "alumni",
-   "date": "2026-12-18",
-   "line": "Classic Pot Vegan",
-   "name": "G`hacktes mit Hörnli vegan",
-   "desc": "Sojagehacktes · Hörnli · Apfelmus · veganer Käse",
-   "diet": "vegan",
-   "kcal": 654.5,
-   "protein": 25.9,
-   "carbs": 115.5,
-   "fat": 6.0,
-   "fiber": null,
-   "sugar": 19.2,
-   "salt": 3.6,
-   "weight": 550,
-   "estimated": true,
-   "per100": {
-    "kcal": 119,
-    "protein": 4.7,
-    "fat": 1.1,
-    "carbs": 21.0,
-    "sugar": 3.5,
-    "salt": 0.65,
-    "satfat": 0.4
-   },
-   "prices": {
-    "stud": 8.5,
-    "staff": 10.5,
-    "ext": 14.5
-   },
-   "allergens": [
-    "Gluten",
-    "Soja",
-    "Sellerie"
-   ],
-   "climate": null,
-   "balanced": null,
-   "url": "https://ethz.ch/en/campus/getting-to-know/cafes-restaurants-shops/gastronomy/restaurants-and-cafeterias/hoenggerberg/alumni-quattro-lounge.html"
-  },
-  {
-   "mensa": "alumni",
-   "date": "2026-12-18",
-   "line": "World Pot",
-   "name": "Chicken Meatballs",
-   "desc": "Pilzrahmsauce · Pilaw Reis · Karotten · Erbsen",
-   "diet": "meat",
-   "kcal": 654.5,
-   "protein": 31.4,
-   "carbs": 66.0,
-   "fat": 25.9,
-   "fiber": null,
-   "sugar": 8.8,
-   "salt": 4.2,
-   "weight": 550,
-   "estimated": true,
-   "per100": {
-    "kcal": 119,
-    "protein": 5.7,
-    "fat": 4.7,
-    "carbs": 12.0,
-    "sugar": 1.6,
-    "salt": 0.76,
-    "satfat": 1.6
-   },
-   "prices": {
-    "stud": 9.9,
-    "staff": 11.9,
-    "ext": 15.9
-   },
-   "allergens": [
-    "Gluten",
-    "Milch, Laktose",
-    "Senf",
-    "Sulfite"
-   ],
-   "climate": null,
-   "balanced": null,
-   "url": "https://ethz.ch/en/campus/getting-to-know/cafes-restaurants-shops/gastronomy/restaurants-and-cafeterias/hoenggerberg/alumni-quattro-lounge.html"
-  },
-  {
-   "mensa": "archimedes",
-   "date": "2026-12-18",
-   "line": "The Chef",
-   "name": "Poulet Flügeli",
-   "desc": "Pfeffersauce · Rosmarinkartoffeln · Grüne Bohnen",
-   "diet": "meat",
-   "kcal": 638.0,
-   "protein": 39.6,
-   "carbs": 40.7,
-   "fat": 33.0,
-   "fiber": null,
-   "sugar": 7.7,
-   "salt": 5.4,
-   "weight": 550,
-   "estimated": true,
-   "per100": {
-    "kcal": 116,
-    "protein": 7.2,
-    "fat": 6.0,
-    "carbs": 7.4,
-    "sugar": 1.4,
-    "salt": 0.98,
-    "satfat": 1.4
-   },
-   "prices": {
-    "stud": 8.9,
-    "staff": 11.9,
-    "ext": 14.9
-   },
-   "allergens": [
-    "Sulfite"
-   ],
-   "climate": null,
-   "balanced": null,
-   "url": "https://ethz.ch/en/campus/getting-to-know/cafes-restaurants-shops/gastronomy/restaurants-and-cafeterias/zentrum/archimedes.html"
-  },
-  {
-   "mensa": "archimedes",
-   "date": "2026-12-18",
-   "line": "The Expert",
-   "name": "Rauchlachs Pasta",
-   "desc": "Lachs · Pasta · Safranrahmsauce · Salat",
-   "diet": "fish",
-   "kcal": 913.0,
-   "protein": 37.4,
-   "carbs": 132.0,
-   "fat": 22.0,
-   "fiber": null,
-   "sugar": 6.6,
-   "salt": 3.6,
-   "weight": 550,
-   "estimated": true,
-   "per100": {
-    "kcal": 166,
-    "protein": 6.8,
-    "fat": 4.0,
-    "carbs": 24.0,
-    "sugar": 1.2,
-    "salt": 0.66,
-    "satfat": 1.1
-   },
-   "prices": {
-    "stud": 11.5,
-    "staff": 13.5,
-    "ext": 16.5
-   },
-   "allergens": [
-    "Gluten",
-    "Fisch",
-    "Milch, Laktose",
-    "Sellerie",
-    "Sulfite"
-   ],
-   "climate": null,
-   "balanced": null,
-   "url": "https://ethz.ch/en/campus/getting-to-know/cafes-restaurants-shops/gastronomy/restaurants-and-cafeterias/zentrum/archimedes.html"
-  },
-  {
-   "mensa": "archimedes",
-   "date": "2026-12-18",
-   "line": "The Gardener",
-   "name": "Spaghetti Bolo",
-   "desc": "Linsenbolognese · Vegane Reibkäse · Salat",
-   "diet": "vegan",
-   "kcal": 583.0,
-   "protein": 19.2,
-   "carbs": 88.0,
-   "fat": 12.1,
-   "fiber": null,
-   "sugar": 8.2,
-   "salt": 3.4,
-   "weight": 550,
-   "estimated": true,
-   "per100": {
-    "kcal": 106,
-    "protein": 3.5,
-    "fat": 2.2,
-    "carbs": 16.0,
-    "sugar": 1.5,
-    "salt": 0.61,
-    "satfat": 0.5
-   },
-   "prices": {
-    "stud": 7.9,
-    "staff": 10.9,
-    "ext": 13.9
-   },
-   "allergens": [
-    "Gluten",
-    "Sellerie",
-    "Sulfite",
-    "Lupinen"
-   ],
-   "climate": null,
-   "balanced": null,
-   "url": "https://ethz.ch/en/campus/getting-to-know/cafes-restaurants-shops/gastronomy/restaurants-and-cafeterias/zentrum/archimedes.html"
-  },
-  {
-   "mensa": "clausiusbar",
-   "date": "2026-12-18",
-   "line": "DELIGHT",
-   "name": "Bulgogi",
-   "desc": "Schwein Schnitzel - Koreanische Art · Gochujang · Ingwer · Sesamöl · Weizennudeln · Mischgemüse",
-   "diet": "meat",
-   "kcal": 1105.5,
-   "protein": 104.5,
-   "carbs": 0.0,
-   "fat": 77.0,
-   "fiber": null,
-   "sugar": 0.0,
-   "salt": 0.6,
-   "weight": 550,
-   "estimated": true,
-   "per100": {
-    "kcal": 201,
-    "protein": 19.0,
-    "fat": 14.0,
-    "carbs": 0.0,
-    "sugar": 0.0,
-    "salt": 0.1,
-    "satfat": 5.5
-   },
-   "prices": {
-    "stud": 9.2,
-    "staff": 12.2,
-    "ext": 14.5
-   },
-   "allergens": [
-    "Gluten",
-    "Soja",
-    "Sesam",
-    "Sulfite",
-    "Lupinen"
-   ],
-   "climate": null,
-   "balanced": null,
-   "url": "https://ethz.ch/en/campus/getting-to-know/cafes-restaurants-shops/gastronomy/restaurants-and-cafeterias/zentrum/clausiusbar.html"
-  },
-  {
-   "mensa": "clausiusbar",
-   "date": "2026-12-18",
+   "mensa": "polyterrasse",
+   "date": "2026-12-21",
    "line": "GARDEN",
-   "name": "Indisches Gemüse Curry",
-   "desc": "Kokosmilch · Linsen\nKurkuma · Ingwer\nBasmatireis",
-   "diet": "vegan",
-   "kcal": 588.5,
-   "protein": 16.5,
-   "carbs": 66.0,
-   "fat": 26.9,
-   "fiber": null,
-   "sugar": 2.8,
-   "salt": 4.5,
-   "weight": 550,
-   "estimated": true,
-   "per100": {
-    "kcal": 107,
-    "protein": 3.0,
-    "fat": 4.9,
-    "carbs": 12.0,
-    "sugar": 0.5,
-    "salt": 0.82,
-    "satfat": 2.2
-   },
-   "prices": {
-    "stud": 8.9,
-    "staff": 11.9,
-    "ext": 13.9
-   },
-   "allergens": [
-    "Gluten",
-    "Soja"
-   ],
-   "climate": null,
-   "balanced": null,
-   "url": "https://ethz.ch/en/campus/getting-to-know/cafes-restaurants-shops/gastronomy/restaurants-and-cafeterias/zentrum/clausiusbar.html"
-  },
-  {
-   "mensa": "clausiusbar",
-   "date": "2026-12-18",
-   "line": "WOK GREEN",
-   "name": "Esplanade",
-   "desc": "hausgemachter Saitan · Curry - Chiliölsauce · rote Zwiebeln · Peperoni · Stangensellerie · Pfälzer · Jasminr..",
-   "diet": "vegan",
-   "kcal": 676.5,
-   "protein": 31.9,
+   "name": "Weihnachtsmenu",
+   "desc": "Auberginen Piccata · Pfeffersauce · Nudeln · Gemüse Bouquet",
+   "diet": "vegetarian",
+   "kcal": 698.5,
+   "protein": 26.4,
    "carbs": 88.0,
-   "fat": 19.2,
-   "fiber": null,
-   "sugar": 16.5,
-   "salt": 4.1,
-   "weight": 550,
-   "estimated": true,
-   "per100": {
-    "kcal": 123,
-    "protein": 5.8,
-    "fat": 3.5,
-    "carbs": 16.0,
-    "sugar": 3.0,
-    "salt": 0.74,
-    "satfat": 1.2
-   },
-   "prices": {
-    "stud": 12.9,
-    "staff": 13.9,
-    "ext": 15.9
-   },
-   "allergens": [
-    "Gluten",
-    "Erdnüsse",
-    "Sellerie",
-    "Sulfite"
-   ],
-   "climate": null,
-   "balanced": null,
-   "url": "https://ethz.ch/en/campus/getting-to-know/cafes-restaurants-shops/gastronomy/restaurants-and-cafeterias/zentrum/clausiusbar.html"
-  },
-  {
-   "mensa": "clausiusbar",
-   "date": "2026-12-18",
-   "line": "WOK STREET",
-   "name": "Sentosa",
-   "desc": "Ente · Curry - Chiliölsauce · rote Zwiebeln · Peperoni · Stangensellerie · Pfälzer · Jasminreis",
-   "diet": "meat",
-   "kcal": 616.0,
-   "protein": 25.9,
-   "carbs": 71.5,
-   "fat": 24.8,
-   "fiber": null,
-   "sugar": 16.5,
-   "salt": 4.2,
-   "weight": 550,
-   "estimated": true,
-   "per100": {
-    "kcal": 112,
-    "protein": 4.7,
-    "fat": 4.5,
-    "carbs": 13.0,
-    "sugar": 3.0,
-    "salt": 0.76,
-    "satfat": 1.8
-   },
-   "prices": {
-    "stud": 13.2,
-    "staff": 14.2,
-    "ext": 16.5
-   },
-   "allergens": [
-    "Erdnüsse",
-    "Sellerie",
-    "Sulfite"
-   ],
-   "climate": null,
-   "balanced": null,
-   "url": "https://ethz.ch/en/campus/getting-to-know/cafes-restaurants-shops/gastronomy/restaurants-and-cafeterias/zentrum/clausiusbar.html"
-  },
-  {
-   "mensa": "dozentenfoyer",
-   "date": "2026-12-18",
-   "line": "Favorite",
-   "name": "Poulet Curry",
-   "desc": "Basmatireis · Erdnuss · Gemüse",
-   "diet": "meat",
-   "kcal": 720.5,
-   "protein": 29.7,
-   "carbs": 77.0,
-   "fat": 31.9,
-   "fiber": null,
-   "sugar": 12.7,
-   "salt": 6.0,
-   "weight": 550,
-   "estimated": true,
-   "per100": {
-    "kcal": 131,
-    "protein": 5.4,
-    "fat": 5.8,
-    "carbs": 14.0,
-    "sugar": 2.3,
-    "salt": 1.1,
-    "satfat": 2.2
-   },
-   "prices": {
-    "stud": 3.2,
-    "staff": 3.2,
-    "ext": 3.2
-   },
-   "allergens": [
-    "Gluten",
-    "Erdnüsse",
-    "Soja"
-   ],
-   "climate": null,
-   "balanced": null,
-   "url": "https://ethz.ch/en/campus/getting-to-know/cafes-restaurants-shops/gastronomy/restaurants-and-cafeterias/zentrum/dozentenfoyer.html"
-  },
-  {
-   "mensa": "dozentenfoyer",
-   "date": "2026-12-18",
-   "line": "chefs world",
-   "name": "Kalbsragout Marengo",
-   "desc": "Kartoffelstock · Mischgemüse",
-   "diet": "meat",
-   "kcal": 528.0,
-   "protein": 30.8,
-   "carbs": 37.4,
-   "fat": 26.4,
-   "fiber": null,
-   "sugar": 5.0,
-   "salt": 2.4,
-   "weight": 550,
-   "estimated": true,
-   "per100": {
-    "kcal": 96,
-    "protein": 5.6,
-    "fat": 4.8,
-    "carbs": 6.8,
-    "sugar": 0.9,
-    "salt": 0.43,
-    "satfat": 1.8
-   },
-   "prices": {
-    "stud": 20.5,
-    "staff": 20.5,
-    "ext": 20.5
-   },
-   "allergens": [
-    "Gluten",
-    "Milch, Laktose",
-    "Sellerie",
-    "Sulfite"
-   ],
-   "climate": null,
-   "balanced": null,
-   "url": "https://ethz.ch/en/campus/getting-to-know/cafes-restaurants-shops/gastronomy/restaurants-and-cafeterias/zentrum/dozentenfoyer.html"
-  },
-  {
-   "mensa": "dozentenfoyer",
-   "date": "2026-12-18",
-   "line": "vitality",
-   "name": "Sensation Burger",
-   "desc": "Brioche Bun · Coleslow · Wedges",
-   "diet": "vegan",
-   "kcal": 880.0,
-   "protein": 24.2,
-   "carbs": 88.0,
-   "fat": 44.5,
-   "fiber": null,
-   "sugar": 12.1,
-   "salt": 7.3,
-   "weight": 550,
-   "estimated": true,
-   "per100": {
-    "kcal": 160,
-    "protein": 4.4,
-    "fat": 8.1,
-    "carbs": 16.0,
-    "sugar": 2.2,
-    "salt": 1.33,
-    "satfat": 1.2
-   },
-   "prices": {
-    "stud": 14.9,
-    "staff": 14.9,
-    "ext": 14.9
-   },
-   "allergens": [
-    "Gluten",
-    "Soja",
-    "Schalenfrüchte",
-    "Senf",
-    "Sulfite"
-   ],
-   "climate": null,
-   "balanced": null,
-   "url": "https://ethz.ch/en/campus/getting-to-know/cafes-restaurants-shops/gastronomy/restaurants-and-cafeterias/zentrum/dozentenfoyer.html"
-  },
-  {
-   "mensa": "foodmarket",
-   "date": "2026-12-18",
-   "line": "fire",
-   "name": "Gamberoni al limone",
-   "desc": "Tagliatelle · Riesencrevetten · Zitronensauce · Reibkäse · Salat",
-   "diet": "fish",
-   "kcal": 682.0,
-   "protein": 34.6,
-   "carbs": 88.0,
-   "fat": 19.2,
-   "fiber": null,
-   "sugar": 4.4,
-   "salt": 2.6,
-   "weight": 550,
-   "estimated": true,
-   "per100": {
-    "kcal": 124,
-    "protein": 6.3,
-    "fat": 3.5,
-    "carbs": 16.0,
-    "sugar": 0.8,
-    "salt": 0.48,
-    "satfat": 1.3
-   },
-   "prices": {
-    "stud": 8.5,
-    "staff": 12.5,
-    "ext": 15.5
-   },
-   "allergens": [
-    "Gluten",
-    "Krebstiere",
-    "Ei",
-    "Fisch",
-    "Milch, Laktose",
-    "Sellerie",
-    "Sulfite"
-   ],
-   "climate": null,
-   "balanced": null,
-   "url": "https://ethz.ch/en/campus/getting-to-know/cafes-restaurants-shops/gastronomy/restaurants-and-cafeterias/hoenggerberg/food-market-pizza-pasta.html"
-  },
-  {
-   "mensa": "foodmarket",
-   "date": "2026-12-18",
-   "line": "green daily",
-   "name": "Rotes Thai Curry",
-   "desc": "Tofu · Karotten · Broccoli · Peperoni · Erdnüssen · Basmatireis · Linsen · Quinoa",
-   "diet": "vegan",
-   "kcal": 748.0,
-   "protein": 32.5,
-   "carbs": 82.5,
-   "fat": 28.1,
-   "fiber": null,
-   "sugar": 8.8,
-   "salt": 4.6,
-   "weight": 550,
-   "estimated": true,
-   "per100": {
-    "kcal": 136,
-    "protein": 5.9,
-    "fat": 5.1,
-    "carbs": 15.0,
-    "sugar": 1.6,
-    "salt": 0.83,
-    "satfat": 2.4
-   },
-   "prices": {
-    "stud": 7.0,
-    "staff": 11.5,
-    "ext": 14.5
-   },
-   "allergens": [
-    "Gluten",
-    "Erdnüsse",
-    "Soja",
-    "Sulfite"
-   ],
-   "climate": null,
-   "balanced": null,
-   "url": "https://ethz.ch/en/campus/getting-to-know/cafes-restaurants-shops/gastronomy/restaurants-and-cafeterias/hoenggerberg/food-market-pizza-pasta.html"
-  },
-  {
-   "mensa": "foodmarket",
-   "date": "2026-12-18",
-   "line": "grill",
-   "name": "Truthahn Piccata",
-   "desc": "Tomatensauce · Safran Risotto · Broccoli",
-   "diet": "meat",
-   "kcal": 522.5,
-   "protein": 42.9,
-   "carbs": 44.5,
-   "fat": 17.1,
-   "fiber": null,
-   "sugar": 7.2,
-   "salt": 3.0,
-   "weight": 550,
-   "estimated": true,
-   "per100": {
-    "kcal": 95,
-    "protein": 7.8,
-    "fat": 3.1,
-    "carbs": 8.1,
-    "sugar": 1.3,
-    "salt": 0.54,
-    "satfat": 0.9
-   },
-   "prices": {
-    "stud": 11.5,
-    "staff": 14.5,
-    "ext": 17.5
-   },
-   "allergens": [
-    "Gluten",
-    "Ei",
-    "Milch, Laktose",
-    "Sellerie",
-    "Sulfite"
-   ],
-   "climate": null,
-   "balanced": null,
-   "url": "https://ethz.ch/en/campus/getting-to-know/cafes-restaurants-shops/gastronomy/restaurants-and-cafeterias/hoenggerberg/food-market-pizza-pasta.html"
-  },
-  {
-   "mensa": "foodmarket",
-   "date": "2026-12-18",
-   "line": "pasta classica",
-   "name": "Älplermagronen mit Kürbis & Speck",
-   "desc": "Rahm · Kartoffeln · Röstzwiebeln · Salat oder Lemonade",
-   "diet": "meat",
-   "kcal": 957.0,
-   "protein": 31.4,
-   "carbs": 93.5,
-   "fat": 47.9,
+   "fat": 23.6,
    "fiber": null,
    "sugar": 11.0,
    "salt": 3.4,
    "weight": 550,
    "estimated": true,
    "per100": {
-    "kcal": 174,
-    "protein": 5.7,
-    "fat": 8.7,
-    "carbs": 17.0,
-    "sugar": 2.0,
-    "salt": 0.61,
-    "satfat": 3.0
-   },
-   "prices": {
-    "stud": 8.5,
-    "staff": 12.5,
-    "ext": 15.5
-   },
-   "allergens": [
-    "Gluten",
-    "Ei",
-    "Milch, Laktose",
-    "Sellerie",
-    "Sulfite"
-   ],
-   "climate": null,
-   "balanced": null,
-   "url": "https://ethz.ch/en/campus/getting-to-know/cafes-restaurants-shops/gastronomy/restaurants-and-cafeterias/hoenggerberg/food-market-pizza-pasta.html"
-  },
-  {
-   "mensa": "foodmarket",
-   "date": "2026-12-18",
-   "line": "pasta della nonna",
-   "name": "Casarecce bufala e pomodoro",
-   "desc": "Tomatensugo · Büffelmozzarella · Bunte Sprossen · Reibkäse · Salat oder Lemonade",
-   "diet": "vegetarian",
-   "kcal": 825.0,
-   "protein": 34.1,
-   "carbs": 115.5,
-   "fat": 22.6,
-   "fiber": null,
-   "sugar": 12.1,
-   "salt": 1.9,
-   "weight": 550,
-   "estimated": true,
-   "per100": {
-    "kcal": 150,
-    "protein": 6.2,
-    "fat": 4.1,
-    "carbs": 21.0,
-    "sugar": 2.2,
-    "salt": 0.35,
-    "satfat": 1.8
-   },
-   "prices": {
-    "stud": 9.5,
-    "staff": 13.5,
-    "ext": 16.5
-   },
-   "allergens": [
-    "Gluten",
-    "Milch, Laktose",
-    "Sellerie",
-    "Sulfite"
-   ],
-   "climate": null,
-   "balanced": null,
-   "url": "https://ethz.ch/en/campus/getting-to-know/cafes-restaurants-shops/gastronomy/restaurants-and-cafeterias/hoenggerberg/food-market-pizza-pasta.html"
-  },
-  {
-   "mensa": "foodmarket",
-   "date": "2026-12-18",
-   "line": "pizza classica",
-   "name": "Pizza Margherita",
-   "desc": "Salat oder Lemonade",
-   "diet": "vegetarian",
-   "kcal": 1127.5,
-   "protein": 52.8,
-   "carbs": 159.5,
-   "fat": 29.1,
-   "fiber": null,
-   "sugar": 6.6,
-   "salt": 7.0,
-   "weight": 550,
-   "estimated": true,
-   "per100": {
-    "kcal": 205,
-    "protein": 9.6,
-    "fat": 5.3,
-    "carbs": 29.0,
-    "sugar": 1.2,
-    "salt": 1.28,
-    "satfat": 2.5
-   },
-   "prices": {
-    "stud": 7.0,
-    "staff": 11.5,
-    "ext": 14.5
-   },
-   "allergens": [
-    "Gluten",
-    "Milch, Laktose",
-    "Sellerie"
-   ],
-   "climate": null,
-   "balanced": null,
-   "url": "https://ethz.ch/en/campus/getting-to-know/cafes-restaurants-shops/gastronomy/restaurants-and-cafeterias/hoenggerberg/food-market-pizza-pasta.html"
-  },
-  {
-   "mensa": "fusion",
-   "date": "2026-12-18",
-   "line": "MEATWORKS",
-   "name": "Kibbeling im Backteig",
-   "desc": "Dill-Mayo · Brätler · Spinat",
-   "diet": "fish",
-   "kcal": null,
-   "protein": null,
-   "carbs": null,
-   "fat": null,
-   "fiber": null,
-   "sugar": null,
-   "salt": null,
-   "weight": null,
-   "estimated": false,
-   "per100": null,
-   "prices": {
-    "stud": 8.5,
-    "staff": 12.5,
-    "ext": 15.5
-   },
-   "allergens": [
-    "Gluten",
-    "Ei",
-    "Fisch",
-    "Milch, Laktose",
-    "Sellerie",
-    "Senf",
-    "Sulfite",
-    "Lupinen"
-   ],
-   "climate": null,
-   "balanced": null,
-   "url": "https://ethz.ch/en/campus/getting-to-know/cafes-restaurants-shops/gastronomy/restaurants-and-cafeterias/hoenggerberg/fusion-meal.html"
-  },
-  {
-   "mensa": "fusion",
-   "date": "2026-12-18",
-   "line": "SOUL FOOD",
-   "name": "Pulled Pork",
-   "desc": "Loaded Sweet Potatoes · Röstzwiebeln · Cranberrys · Apfel-Rotkabis Slaw",
-   "diet": "meat",
-   "kcal": null,
-   "protein": null,
-   "carbs": null,
-   "fat": null,
-   "fiber": null,
-   "sugar": null,
-   "salt": null,
-   "weight": null,
-   "estimated": false,
-   "per100": null,
-   "prices": {
-    "stud": 10.5,
-    "staff": 13.5,
-    "ext": 16.5
-   },
-   "allergens": [
-    "Gluten",
-    "Ei",
-    "Milch, Laktose",
-    "Sellerie",
-    "Senf",
-    "Sulfite",
-    "Lupinen"
-   ],
-   "climate": null,
-   "balanced": null,
-   "url": "https://ethz.ch/en/campus/getting-to-know/cafes-restaurants-shops/gastronomy/restaurants-and-cafeterias/hoenggerberg/fusion-meal.html"
-  },
-  {
-   "mensa": "fusion",
-   "date": "2026-12-18",
-   "line": "VEGAN",
-   "name": "Randen-Falafel",
-   "desc": "Zimt-Cashew Couscous · Blumenkohl · Hummus",
-   "diet": "vegan",
-   "kcal": null,
-   "protein": null,
-   "carbs": null,
-   "fat": null,
-   "fiber": null,
-   "sugar": null,
-   "salt": null,
-   "weight": null,
-   "estimated": false,
-   "per100": null,
-   "prices": {
-    "stud": 8.9,
-    "staff": 12.9,
-    "ext": 16.9
-   },
-   "allergens": [
-    "Gluten",
-    "Soja",
-    "Schalenfrüchte",
-    "Sellerie",
-    "Senf",
-    "Sesam",
-    "Sulfite",
-    "Lupinen"
-   ],
-   "climate": null,
-   "balanced": null,
-   "url": "https://ethz.ch/en/campus/getting-to-know/cafes-restaurants-shops/gastronomy/restaurants-and-cafeterias/hoenggerberg/fusion-meal.html"
-  },
-  {
-   "mensa": "fusion",
-   "date": "2026-12-18",
-   "line": "VEGI",
-   "name": "Vegi Nuggets",
-   "desc": "Pommes Frites · Cocktail Sauce · Salat oder Homemade-Getränk",
-   "diet": "vegetarian",
-   "kcal": null,
-   "protein": null,
-   "carbs": null,
-   "fat": null,
-   "fiber": null,
-   "sugar": null,
-   "salt": null,
-   "weight": null,
-   "estimated": false,
-   "per100": null,
-   "prices": {
-    "stud": 7.0,
-    "staff": 11.5,
-    "ext": 14.5
-   },
-   "allergens": [
-    "Gluten",
-    "Milch, Laktose",
-    "Sellerie",
-    "Senf",
-    "Sulfite",
-    "Lupinen"
-   ],
-   "climate": null,
-   "balanced": null,
-   "url": "https://ethz.ch/en/campus/getting-to-know/cafes-restaurants-shops/gastronomy/restaurants-and-cafeterias/hoenggerberg/fusion-meal.html"
-  },
-  {
-   "mensa": "fusion",
-   "date": "2026-12-18",
-   "line": "WORLD OF ASIA",
-   "name": "Crispy Chicken",
-   "desc": "Katsu-Sauce · Jasmin Reis · Wok-Gemüse",
-   "diet": "meat",
-   "kcal": null,
-   "protein": null,
-   "carbs": null,
-   "fat": null,
-   "fiber": null,
-   "sugar": null,
-   "salt": null,
-   "weight": null,
-   "estimated": false,
-   "per100": null,
-   "prices": {
-    "stud": 10.5,
-    "staff": 12.9,
-    "ext": 14.5
-   },
-   "allergens": [
-    "Gluten",
-    "Soja",
-    "Sellerie",
-    "Senf",
-    "Sesam",
-    "Sulfite",
-    "Lupinen"
-   ],
-   "climate": null,
-   "balanced": null,
-   "url": "https://ethz.ch/en/campus/getting-to-know/cafes-restaurants-shops/gastronomy/restaurants-and-cafeterias/hoenggerberg/fusion-meal.html"
-  },
-  {
-   "mensa": "fusion",
-   "date": "2026-12-18",
-   "line": "WORLD OF ASIA VEGI",
-   "name": "Gemüse-Kokoscurry",
-   "desc": "Jasminreis · Wok-Gemüse",
-   "diet": "vegetarian",
-   "kcal": null,
-   "protein": null,
-   "carbs": null,
-   "fat": null,
-   "fiber": null,
-   "sugar": null,
-   "salt": null,
-   "weight": null,
-   "estimated": false,
-   "per100": null,
-   "prices": {
-    "stud": 8.5,
-    "staff": 10.5,
-    "ext": 12.5
-   },
-   "allergens": [
-    "Soja",
-    "Sellerie",
-    "Senf",
-    "Sulfite",
-    "Lupinen"
-   ],
-   "climate": null,
-   "balanced": null,
-   "url": "https://ethz.ch/en/campus/getting-to-know/cafes-restaurants-shops/gastronomy/restaurants-and-cafeterias/hoenggerberg/fusion-meal.html"
-  },
-  {
-   "mensa": "mendokoro",
-   "date": "2026-12-18",
-   "line": "Ichi",
-   "name": "Miso Ramen",
-   "desc": "Pak Choi · Nori · Mariniertes Ei · Gerösteter Sesam",
-   "diet": "vegetarian",
-   "kcal": 385.0,
-   "protein": 15.4,
-   "carbs": 55.0,
-   "fat": 19.8,
-   "fiber": null,
-   "sugar": 5.0,
-   "salt": 6.7,
-   "weight": 550,
-   "estimated": true,
-   "per100": {
-    "kcal": 70,
-    "protein": 2.8,
-    "fat": 3.6,
-    "carbs": 10.0,
-    "sugar": 0.9,
-    "salt": 1.22,
-    "satfat": 0.2
-   },
-   "prices": {
-    "stud": 10.5,
-    "staff": 12.5,
-    "ext": 15.5
-   },
-   "allergens": [
-    "Gluten",
-    "Ei",
-    "Soja",
-    "Sesam"
-   ],
-   "climate": null,
-   "balanced": null,
-   "url": "https://ethz.ch/en/campus/getting-to-know/cafes-restaurants-shops/gastronomy/restaurants-and-cafeterias/hoenggerberg/mendokoro.html"
-  },
-  {
-   "mensa": "mendokoro",
-   "date": "2026-12-18",
-   "line": "Ni",
-   "name": "Shoyu Ramen",
-   "desc": "Austernpilze · Nori · Mariniertes Ei · Frühlingszwiebeln",
-   "diet": "vegetarian",
-   "kcal": 407.0,
-   "protein": 15.9,
-   "carbs": 60.5,
-   "fat": 20.4,
-   "fiber": null,
-   "sugar": 4.4,
-   "salt": 7.2,
-   "weight": 550,
-   "estimated": true,
-   "per100": {
-    "kcal": 74,
-    "protein": 2.9,
-    "fat": 3.7,
-    "carbs": 11.0,
-    "sugar": 0.8,
-    "salt": 1.3,
-    "satfat": 0.2
-   },
-   "prices": {
-    "stud": 10.5,
-    "staff": 12.5,
-    "ext": 15.5
-   },
-   "allergens": [
-    "Gluten",
-    "Ei",
-    "Soja",
-    "Sesam"
-   ],
-   "climate": null,
-   "balanced": null,
-   "url": "https://ethz.ch/en/campus/getting-to-know/cafes-restaurants-shops/gastronomy/restaurants-and-cafeterias/hoenggerberg/mendokoro.html"
-  },
-  {
-   "mensa": "mendokoro",
-   "date": "2026-12-18",
-   "line": "Roku",
-   "name": "Kimchi Ramen",
-   "desc": "Tofu Chashu · Nori · mariniertes Ei · Kimchi · Frühlingszwiebeln",
-   "diet": "vegetarian",
-   "kcal": 412.5,
-   "protein": 7.7,
-   "carbs": 9.9,
-   "fat": 8.2,
-   "fiber": null,
-   "sugar": 7.2,
-   "salt": 2.6,
-   "weight": 550,
-   "estimated": true,
-   "per100": {
-    "kcal": 75,
-    "protein": 1.4,
-    "fat": 1.5,
-    "carbs": 1.8,
-    "sugar": 1.3,
-    "salt": 0.48,
-    "satfat": 0.2
-   },
-   "prices": {
-    "stud": 12.5,
-    "staff": 14.5,
-    "ext": 17.5
-   },
-   "allergens": [
-    "Gluten",
-    "Ei",
-    "Soja",
-    "Sesam"
-   ],
-   "climate": null,
-   "balanced": null,
-   "url": "https://ethz.ch/en/campus/getting-to-know/cafes-restaurants-shops/gastronomy/restaurants-and-cafeterias/hoenggerberg/mendokoro.html"
-  },
-  {
-   "mensa": "mendokoro",
-   "date": "2026-12-18",
-   "line": "San",
-   "name": "Tantanmen Ramen",
-   "desc": "Pflanzenhack · Pak Choi · Nori · Mariniertes Ei · Chiliöl",
-   "diet": "vegetarian",
-   "kcal": 412.5,
-   "protein": 20.9,
-   "carbs": 55.0,
-   "fat": 19.2,
-   "fiber": null,
-   "sugar": 5.0,
-   "salt": 7.1,
-   "weight": 550,
-   "estimated": true,
-   "per100": {
-    "kcal": 75,
-    "protein": 3.8,
-    "fat": 3.5,
-    "carbs": 10.0,
-    "sugar": 0.9,
-    "salt": 1.29,
-    "satfat": 0.2
-   },
-   "prices": {
-    "stud": 12.5,
-    "staff": 14.5,
-    "ext": 17.5
-   },
-   "allergens": [
-    "Gluten",
-    "Ei",
-    "Soja",
-    "Sesam"
-   ],
-   "climate": null,
-   "balanced": null,
-   "url": "https://ethz.ch/en/campus/getting-to-know/cafes-restaurants-shops/gastronomy/restaurants-and-cafeterias/hoenggerberg/mendokoro.html"
-  },
-  {
-   "mensa": "mendokoro",
-   "date": "2026-12-18",
-   "line": "Shi",
-   "name": "Chicken Tonkatsu Bowl",
-   "desc": "Crunchy Chicken · Tonkatsu Sauce · Sushireis · Japanischer Krautsalat · Sesam",
-   "diet": "meat",
-   "kcal": 962.5,
-   "protein": 31.9,
-   "carbs": 159.5,
-   "fat": 20.9,
-   "fiber": null,
-   "sugar": 33.5,
-   "salt": 5.8,
-   "weight": 550,
-   "estimated": true,
-   "per100": {
-    "kcal": 175,
-    "protein": 5.8,
-    "fat": 3.8,
-    "carbs": 29.0,
-    "sugar": 6.1,
-    "salt": 1.06,
-    "satfat": 0.5
-   },
-   "prices": {
-    "stud": 13.8,
-    "staff": 15.8,
-    "ext": 18.8
-   },
-   "allergens": [
-    "Gluten",
-    "Soja",
-    "Senf",
-    "Sesam"
-   ],
-   "climate": null,
-   "balanced": null,
-   "url": "https://ethz.ch/en/campus/getting-to-know/cafes-restaurants-shops/gastronomy/restaurants-and-cafeterias/hoenggerberg/mendokoro.html"
-  },
-  {
-   "mensa": "octavo",
-   "date": "2026-12-18",
-   "line": "Drei",
-   "name": "Blumenkohl-Käse-Medaillon",
-   "desc": "Kräuterrahmsauce · Spätzle · Rüebli · Broccoli · Beilagensalat",
-   "diet": "vegetarian",
-   "kcal": 858.0,
-   "protein": 25.9,
-   "carbs": 88.0,
-   "fat": 42.4,
-   "fiber": null,
-   "sugar": 12.1,
-   "salt": 4.8,
-   "weight": 550,
-   "estimated": true,
-   "per100": {
-    "kcal": 156,
-    "protein": 4.7,
-    "fat": 7.7,
+    "kcal": 127,
+    "protein": 4.8,
+    "fat": 4.3,
     "carbs": 16.0,
-    "sugar": 2.2,
-    "salt": 0.88,
-    "satfat": 1.8
-   },
-   "prices": {
-    "stud": 12.9,
-    "staff": 12.9,
-    "ext": 14.9
-   },
-   "allergens": [
-    "Gluten",
-    "Milch, Laktose",
-    "Schalenfrüchte",
-    "Sesam"
-   ],
-   "climate": null,
-   "balanced": null,
-   "url": "https://www.restaurant-octavo.ch/unsere-menues/"
-  },
-  {
-   "mensa": "octavo",
-   "date": "2026-12-18",
-   "line": "Eins",
-   "name": "Currywurst | Pommes Frites",
-   "desc": "Octavo Currysauce · Grilltomate · Beilagensalat",
-   "diet": "meat",
-   "kcal": 874.5,
-   "protein": 24.2,
-   "carbs": 71.5,
-   "fat": 51.7,
-   "fiber": null,
-   "sugar": 24.8,
-   "salt": 6.7,
-   "weight": 550,
-   "estimated": true,
-   "per100": {
-    "kcal": 159,
-    "protein": 4.4,
-    "fat": 9.4,
-    "carbs": 13.0,
-    "sugar": 4.5,
-    "salt": 1.21,
-    "satfat": 2.2
-   },
-   "prices": {
-    "stud": 15.5,
-    "staff": 15.5,
-    "ext": 17.5
-   },
-   "allergens": [
-    "Gluten",
-    "Milch, Laktose"
-   ],
-   "climate": null,
-   "balanced": null,
-   "url": "https://www.restaurant-octavo.ch/unsere-menues/"
-  },
-  {
-   "mensa": "octavo",
-   "date": "2026-12-18",
-   "line": "Zwei",
-   "name": "\"Zürcher\" Pouletgeschnetzeltes (CH)",
-   "desc": "Nudeln · Karotten · Erbsen · Beilagensalat",
-   "diet": "meat",
-   "kcal": 610.5,
-   "protein": 34.1,
-   "carbs": 55.0,
-   "fat": 24.8,
-   "fiber": null,
-   "sugar": 11.6,
-   "salt": 2.4,
-   "weight": 550,
-   "estimated": true,
-   "per100": {
-    "kcal": 111,
-    "protein": 6.2,
-    "fat": 4.5,
-    "carbs": 10.0,
-    "sugar": 2.1,
-    "salt": 0.43,
+    "sugar": 2.0,
+    "salt": 0.62,
     "satfat": 1.6
    },
    "prices": {
-    "stud": 12.9,
-    "staff": 12.9,
-    "ext": 14.9
-   },
-   "allergens": [
-    "Gluten",
-    "Milch, Laktose",
-    "Sellerie",
-    "Sulfite"
-   ],
-   "climate": null,
-   "balanced": null,
-   "url": "https://www.restaurant-octavo.ch/unsere-menues/"
-  },
-  {
-   "mensa": "polyterrasse",
-   "date": "2026-12-18",
-   "line": "GARDEN",
-   "name": "Hong Kong Rice",
-   "desc": "Lotuswurzeln · Kefen · Sojasprossen · Maiskölbchen · Sesamöl · Erdnüsse · Spiegelei · Menusalat",
-   "diet": "vegetarian",
-   "kcal": 643.5,
-   "protein": 19.8,
-   "carbs": 93.5,
-   "fat": 20.4,
-   "fiber": null,
-   "sugar": 12.7,
-   "salt": 6.4,
-   "weight": 550,
-   "estimated": true,
-   "per100": {
-    "kcal": 117,
-    "protein": 3.6,
-    "fat": 3.7,
-    "carbs": 17.0,
-    "sugar": 2.3,
-    "salt": 1.16,
-    "satfat": 0.6
-   },
-   "prices": {
     "stud": 7.0,
     "staff": 11.5,
     "ext": 14.5
@@ -1485,11 +200,8 @@
    "allergens": [
     "Gluten",
     "Ei",
-    "Erdnüsse",
-    "Soja",
-    "Sellerie",
-    "Senf",
-    "Sesam"
+    "Milch, Laktose",
+    "Sulfite"
    ],
    "climate": null,
    "balanced": null,
@@ -1497,28 +209,28 @@
   },
   {
    "mensa": "polyterrasse",
-   "date": "2026-12-18",
+   "date": "2026-12-21",
    "line": "HOME",
-   "name": "Pouletschenkel Pfeffersauce",
-   "desc": "Pommes rissolées · Grüne Bohnen",
+   "name": "Weihnachtsmenu",
+   "desc": "Schweinsnierstück · Pfeffersauce · Nudeln · Gemüse Bouquet",
    "diet": "meat",
-   "kcal": 841.5,
-   "protein": 38.0,
-   "carbs": 53.4,
-   "fat": 50.0,
+   "kcal": 654.5,
+   "protein": 50.0,
+   "carbs": 71.5,
+   "fat": 14.8,
    "fiber": null,
-   "sugar": 6.0,
-   "salt": 6.1,
+   "sugar": 8.2,
+   "salt": 3.5,
    "weight": 550,
    "estimated": true,
    "per100": {
-    "kcal": 153,
-    "protein": 6.9,
-    "fat": 9.1,
-    "carbs": 9.7,
-    "sugar": 1.1,
-    "salt": 1.11,
-    "satfat": 2.0
+    "kcal": 119,
+    "protein": 9.1,
+    "fat": 2.7,
+    "carbs": 13.0,
+    "sugar": 1.5,
+    "salt": 0.64,
+    "satfat": 1.0
    },
    "prices": {
     "stud": 8.5,
@@ -1526,88 +238,9 @@
     "ext": 15.5
    },
    "allergens": [
-    "Sulfite"
-   ],
-   "climate": null,
-   "balanced": null,
-   "url": "https://ethz.ch/en/campus/getting-to-know/cafes-restaurants-shops/gastronomy/restaurants-and-cafeterias/zentrum/mensa-polyterrasse.html"
-  },
-  {
-   "mensa": "polyterrasse",
-   "date": "2026-12-18",
-   "line": "STREET",
-   "name": "Paniertes Schweinsschnitzel",
-   "desc": "Champignonsauce · Käsespätzle · Gemüse Brunoise · Onion Rings",
-   "diet": "meat",
-   "kcal": 1001.0,
-   "protein": 50.0,
-   "carbs": 71.5,
-   "fat": 55.0,
-   "fiber": null,
-   "sugar": 6.6,
-   "salt": 4.6,
-   "weight": 550,
-   "estimated": true,
-   "per100": {
-    "kcal": 182,
-    "protein": 9.1,
-    "fat": 10.0,
-    "carbs": 13.0,
-    "sugar": 1.2,
-    "salt": 0.84,
-    "satfat": 2.7
-   },
-   "prices": {
-    "stud": 12.5,
-    "staff": 14.5,
-    "ext": 18.5
-   },
-   "allergens": [
     "Gluten",
-    "Ei",
     "Milch, Laktose",
-    "Sellerie",
     "Sulfite"
-   ],
-   "climate": null,
-   "balanced": null,
-   "url": "https://ethz.ch/en/campus/getting-to-know/cafes-restaurants-shops/gastronomy/restaurants-and-cafeterias/zentrum/mensa-polyterrasse.html"
-  },
-  {
-   "mensa": "polyterrasse",
-   "date": "2026-12-18",
-   "line": "VEGAN",
-   "name": "Spaghetti Bolo",
-   "desc": "Linsenbolognese · Vegane Reibkäse · Salat",
-   "diet": "vegan",
-   "kcal": 583.0,
-   "protein": 19.2,
-   "carbs": 88.0,
-   "fat": 12.1,
-   "fiber": null,
-   "sugar": 8.8,
-   "salt": 3.3,
-   "weight": 550,
-   "estimated": true,
-   "per100": {
-    "kcal": 106,
-    "protein": 3.5,
-    "fat": 2.2,
-    "carbs": 16.0,
-    "sugar": 1.6,
-    "salt": 0.6,
-    "satfat": 0.5
-   },
-   "prices": {
-    "stud": 7.0,
-    "staff": 11.5,
-    "ext": 14.5
-   },
-   "allergens": [
-    "Gluten",
-    "Sellerie",
-    "Sulfite",
-    "Lupinen"
    ],
    "climate": null,
    "balanced": null,
@@ -1615,7 +248,7 @@
   },
   {
    "mensa": "riceup",
-   "date": "2026-12-18",
+   "date": "2026-12-21",
    "line": " Tofu Cashew Bowl",
    "name": "Tofu Cashew Bowl",
    "desc": "Roter Reis · Marinierter Tofu · Saison Gemüse · Satay Sauce · Asia Krautsalat · Kräutersalat · Saison Topping",
@@ -1645,7 +278,7 @@
   },
   {
    "mensa": "riceup",
-   "date": "2026-12-18",
+   "date": "2026-12-21",
    "line": "Chicken Satay Bowl",
    "name": "Chicken Satay Bowl",
    "desc": "Reisnudeln · Gegrilltes Poulet Satay · Grüne Bohnen · Rotes Curry · Asia Krautsalat · Kräutersalat · Thai Chilli",
@@ -1679,7 +312,7 @@
   },
   {
    "mensa": "riceup",
-   "date": "2026-12-18",
+   "date": "2026-12-21",
    "line": "Grilled Shrimps",
    "name": "Grilled Shrimps Bowl",
    "desc": "Jasmine Rice · Grilled Shrimps · Broccoli · rotes Curry · Asia Krautsalat · Kräutersalat · Puffed Rice",
@@ -1711,7 +344,7 @@
   },
   {
    "mensa": "riceup",
-   "date": "2026-12-18",
+   "date": "2026-12-21",
    "line": "Planted Bowl",
    "name": "Planted Bowl",
    "desc": "Salatmischung · Planted Chicken Teriyaki · Sweet Corn · Tamarinden Sauce · Asia Kräutersalat · Erdnüsse",
@@ -1742,7 +375,7 @@
   },
   {
    "mensa": "riceup",
-   "date": "2026-12-18",
+   "date": "2026-12-21",
    "line": "Rice Up! Bowl",
    "name": "Rice Up! Bowl",
    "desc": "Jasmine Rice · Poulet-Bällchen · Broccoli · Grünes Curry · Asia Krautsalat · Kräutersalat · Saison Topping",
@@ -1774,84 +407,800 @@
    "url": "https://ethz.ch/en/campus/getting-to-know/cafes-restaurants-shops/gastronomy/restaurants-and-cafeterias/hoenggerberg/rice-up.html"
   },
   {
-   "mensa": "tannenbar",
-   "date": "2026-12-18",
-   "line": "Green",
-   "name": "Gyoza Bowl",
-   "desc": "Teriyakisauce oder Wasabimayo · Basmatireis oder Weizennudeln · Asia Slaw · Broccoli · Mango · Edamame · Mun..",
-   "diet": "vegetarian",
-   "kcal": 775.5,
-   "protein": 21.4,
-   "carbs": 126.5,
-   "fat": 19.2,
+   "mensa": "polyterrasse",
+   "date": "2026-12-22",
+   "line": "GARDEN",
+   "name": "Panang Tofu Curry",
+   "desc": "Tofu · Panang Curry · Asiagemüse · Jasminreis · Bambussprossen",
+   "diet": "vegan",
+   "kcal": 676.5,
+   "protein": 22.0,
+   "carbs": 82.5,
+   "fat": 28.6,
    "fiber": null,
-   "sugar": 12.7,
-   "salt": 8.0,
+   "sugar": 5.5,
+   "salt": 5.4,
    "weight": 550,
    "estimated": true,
    "per100": {
-    "kcal": 141,
-    "protein": 3.9,
-    "fat": 3.5,
-    "carbs": 23.0,
-    "sugar": 2.3,
-    "salt": 1.45,
-    "satfat": 0.5
+    "kcal": 123,
+    "protein": 4.0,
+    "fat": 5.2,
+    "carbs": 15.0,
+    "sugar": 1.0,
+    "salt": 0.98,
+    "satfat": 2.7
    },
    "prices": {
-    "stud": 9.9,
-    "staff": 9.9,
+    "stud": 7.0,
+    "staff": 11.5,
     "ext": 14.5
    },
    "allergens": [
-    "Gluten",
-    "Ei",
     "Soja",
-    "Sesam"
+    "Sellerie"
    ],
    "climate": null,
    "balanced": null,
-   "url": "https://ethz.ch/en/campus/getting-to-know/cafes-restaurants-shops/gastronomy/restaurants-and-cafeterias/zentrum/tannenbar.html"
+   "url": "https://ethz.ch/en/campus/getting-to-know/cafes-restaurants-shops/gastronomy/restaurants-and-cafeterias/zentrum/mensa-polyterrasse.html"
   },
   {
-   "mensa": "tannenbar",
-   "date": "2026-12-18",
-   "line": "World",
-   "name": "Spicy Chicken Bowl",
-   "desc": "Teriyakisauce oder Wasabimayo · Basmatireis oder Weizennudeln · Asia Slaw · Broccoli · Mango · Edamame · Mun..",
+   "mensa": "polyterrasse",
+   "date": "2026-12-22",
+   "line": "HOME",
+   "name": "Panang Chicken Curry",
+   "desc": "Poulet · Panang Curry · Asiagemüse · Jasminreis · Bambussprossen",
    "diet": "meat",
-   "kcal": 731.5,
-   "protein": 41.8,
-   "carbs": 88.0,
-   "fat": 23.6,
+   "kcal": 654.5,
+   "protein": 26.4,
+   "carbs": 82.5,
+   "fat": 24.2,
    "fiber": null,
-   "sugar": 11.0,
-   "salt": 8.2,
+   "sugar": 5.0,
+   "salt": 5.2,
    "weight": 550,
    "estimated": true,
    "per100": {
-    "kcal": 133,
-    "protein": 7.6,
-    "fat": 4.3,
-    "carbs": 16.0,
-    "sugar": 2.0,
-    "salt": 1.49,
-    "satfat": 0.4
+    "kcal": 119,
+    "protein": 4.8,
+    "fat": 4.4,
+    "carbs": 15.0,
+    "sugar": 0.9,
+    "salt": 0.95,
+    "satfat": 2.5
    },
    "prices": {
+    "stud": 8.5,
+    "staff": 12.5,
+    "ext": 15.5
+   },
+   "allergens": [
+    "Soja",
+    "Sellerie"
+   ],
+   "climate": null,
+   "balanced": null,
+   "url": "https://ethz.ch/en/campus/getting-to-know/cafes-restaurants-shops/gastronomy/restaurants-and-cafeterias/zentrum/mensa-polyterrasse.html"
+  },
+  {
+   "mensa": "riceup",
+   "date": "2026-12-22",
+   "line": " Tofu Cashew Bowl",
+   "name": "Tofu Cashew Bowl",
+   "desc": "Roter Reis · Marinierter Tofu · Saison Gemüse · Satay Sauce · Asia Krautsalat · Kräutersalat · Saison Topping",
+   "diet": "vegan",
+   "kcal": null,
+   "protein": null,
+   "carbs": null,
+   "fat": null,
+   "fiber": null,
+   "sugar": null,
+   "salt": null,
+   "weight": null,
+   "estimated": false,
+   "per100": null,
+   "prices": {
     "stud": 9.9,
-    "staff": 9.9,
+    "staff": 14.9,
+    "ext": 15.9
+   },
+   "allergens": [
+    "Erdnüsse",
+    "Soja"
+   ],
+   "climate": null,
+   "balanced": null,
+   "url": "https://ethz.ch/en/campus/getting-to-know/cafes-restaurants-shops/gastronomy/restaurants-and-cafeterias/hoenggerberg/rice-up.html"
+  },
+  {
+   "mensa": "riceup",
+   "date": "2026-12-22",
+   "line": "Chicken Satay Bowl",
+   "name": "Chicken Satay Bowl",
+   "desc": "Reisnudeln · Gegrilltes Poulet Satay · Grüne Bohnen · Rotes Curry · Asia Krautsalat · Kräutersalat · Thai Chilli",
+   "diet": "meat",
+   "kcal": null,
+   "protein": null,
+   "carbs": null,
+   "fat": null,
+   "fiber": null,
+   "sugar": null,
+   "salt": null,
+   "weight": null,
+   "estimated": false,
+   "per100": null,
+   "prices": {
+    "stud": 10.9,
+    "staff": 15.9,
+    "ext": 16.9
+   },
+   "allergens": [
+    "Krebstiere",
+    "Fisch",
+    "Erdnüsse",
+    "Soja",
+    "Schalenfrüchte",
+    "Weichtiere"
+   ],
+   "climate": null,
+   "balanced": null,
+   "url": "https://ethz.ch/en/campus/getting-to-know/cafes-restaurants-shops/gastronomy/restaurants-and-cafeterias/hoenggerberg/rice-up.html"
+  },
+  {
+   "mensa": "riceup",
+   "date": "2026-12-22",
+   "line": "Grilled Shrimps",
+   "name": "Grilled Shrimps Bowl",
+   "desc": "Jasmine Rice · Grilled Shrimps · Broccoli · rotes Curry · Asia Krautsalat · Kräutersalat · Puffed Rice",
+   "diet": "fish",
+   "kcal": null,
+   "protein": null,
+   "carbs": null,
+   "fat": null,
+   "fiber": null,
+   "sugar": null,
+   "salt": null,
+   "weight": null,
+   "estimated": false,
+   "per100": null,
+   "prices": {
+    "stud": 11.9,
+    "staff": 16.9,
+    "ext": 17.9
+   },
+   "allergens": [
+    "Krebstiere",
+    "Fisch",
+    "Soja",
+    "Weichtiere"
+   ],
+   "climate": null,
+   "balanced": null,
+   "url": "https://ethz.ch/en/campus/getting-to-know/cafes-restaurants-shops/gastronomy/restaurants-and-cafeterias/hoenggerberg/rice-up.html"
+  },
+  {
+   "mensa": "riceup",
+   "date": "2026-12-22",
+   "line": "Planted Bowl",
+   "name": "Planted Bowl",
+   "desc": "Salatmischung · Planted Chicken Teriyaki · Sweet Corn · Tamarinden Sauce · Asia Kräutersalat · Erdnüsse",
+   "diet": "vegan",
+   "kcal": null,
+   "protein": null,
+   "carbs": null,
+   "fat": null,
+   "fiber": null,
+   "sugar": null,
+   "salt": null,
+   "weight": null,
+   "estimated": false,
+   "per100": null,
+   "prices": {
+    "stud": 10.9,
+    "staff": 15.9,
+    "ext": 16.9
+   },
+   "allergens": [
+    "Erdnüsse",
+    "Sesam",
+    "Sulfite"
+   ],
+   "climate": null,
+   "balanced": null,
+   "url": "https://ethz.ch/en/campus/getting-to-know/cafes-restaurants-shops/gastronomy/restaurants-and-cafeterias/hoenggerberg/rice-up.html"
+  },
+  {
+   "mensa": "riceup",
+   "date": "2026-12-22",
+   "line": "Rice Up! Bowl",
+   "name": "Rice Up! Bowl",
+   "desc": "Jasmine Rice · Poulet-Bällchen · Broccoli · Grünes Curry · Asia Krautsalat · Kräutersalat · Saison Topping",
+   "diet": "meat",
+   "kcal": null,
+   "protein": null,
+   "carbs": null,
+   "fat": null,
+   "fiber": null,
+   "sugar": null,
+   "salt": null,
+   "weight": null,
+   "estimated": false,
+   "per100": null,
+   "prices": {
+    "stud": 8.9,
+    "staff": 13.9,
+    "ext": 14.9
+   },
+   "allergens": [
+    "Krebstiere",
+    "Fisch",
+    "Soja",
+    "Schalenfrüchte",
+    "Sellerie"
+   ],
+   "climate": null,
+   "balanced": null,
+   "url": "https://ethz.ch/en/campus/getting-to-know/cafes-restaurants-shops/gastronomy/restaurants-and-cafeterias/hoenggerberg/rice-up.html"
+  },
+  {
+   "mensa": "polyterrasse",
+   "date": "2026-12-23",
+   "line": "GARDEN",
+   "name": "Quorn Schlemmer",
+   "desc": "Quorn · Rahmsauce · Gnocchi · Saison Gemüse",
+   "diet": "vegetarian",
+   "kcal": 621.5,
+   "protein": 19.8,
+   "carbs": 71.5,
+   "fat": 25.9,
+   "fiber": null,
+   "sugar": 8.2,
+   "salt": 4.4,
+   "weight": 550,
+   "estimated": true,
+   "per100": {
+    "kcal": 113,
+    "protein": 3.6,
+    "fat": 4.7,
+    "carbs": 13.0,
+    "sugar": 1.5,
+    "salt": 0.8,
+    "satfat": 0.6
+   },
+   "prices": {
+    "stud": 7.0,
+    "staff": 11.5,
     "ext": 14.5
    },
    "allergens": [
     "Gluten",
     "Ei",
-    "Soja",
-    "Sesam"
+    "Milch, Laktose",
+    "Sellerie"
    ],
    "climate": null,
    "balanced": null,
-   "url": "https://ethz.ch/en/campus/getting-to-know/cafes-restaurants-shops/gastronomy/restaurants-and-cafeterias/zentrum/tannenbar.html"
+   "url": "https://ethz.ch/en/campus/getting-to-know/cafes-restaurants-shops/gastronomy/restaurants-and-cafeterias/zentrum/mensa-polyterrasse.html"
+  },
+  {
+   "mensa": "polyterrasse",
+   "date": "2026-12-23",
+   "line": "HOME",
+   "name": "Roasted Beef Moussaka",
+   "desc": "Rindfleisch · Kartoffel · Auberginen · Zucchetti · Tomaten · Bechamel · Salat",
+   "diet": "meat",
+   "kcal": 379.5,
+   "protein": 19.2,
+   "carbs": 26.9,
+   "fat": 19.8,
+   "fiber": null,
+   "sugar": 12.7,
+   "salt": 3.5,
+   "weight": 550,
+   "estimated": true,
+   "per100": {
+    "kcal": 69,
+    "protein": 3.5,
+    "fat": 3.6,
+    "carbs": 4.9,
+    "sugar": 2.3,
+    "salt": 0.64,
+    "satfat": 1.1
+   },
+   "prices": {
+    "stud": 8.5,
+    "staff": 12.5,
+    "ext": 15.5
+   },
+   "allergens": [
+    "Gluten",
+    "Milch, Laktose",
+    "Sellerie",
+    "Sulfite"
+   ],
+   "climate": null,
+   "balanced": null,
+   "url": "https://ethz.ch/en/campus/getting-to-know/cafes-restaurants-shops/gastronomy/restaurants-and-cafeterias/zentrum/mensa-polyterrasse.html"
+  },
+  {
+   "mensa": "riceup",
+   "date": "2026-12-23",
+   "line": " Tofu Cashew Bowl",
+   "name": "Tofu Cashew Bowl",
+   "desc": "Roter Reis · Marinierter Tofu · Saison Gemüse · Satay Sauce · Asia Krautsalat · Kräutersalat · Saison Topping",
+   "diet": "vegan",
+   "kcal": null,
+   "protein": null,
+   "carbs": null,
+   "fat": null,
+   "fiber": null,
+   "sugar": null,
+   "salt": null,
+   "weight": null,
+   "estimated": false,
+   "per100": null,
+   "prices": {
+    "stud": 9.9,
+    "staff": 14.9,
+    "ext": 15.9
+   },
+   "allergens": [
+    "Erdnüsse",
+    "Soja"
+   ],
+   "climate": null,
+   "balanced": null,
+   "url": "https://ethz.ch/en/campus/getting-to-know/cafes-restaurants-shops/gastronomy/restaurants-and-cafeterias/hoenggerberg/rice-up.html"
+  },
+  {
+   "mensa": "riceup",
+   "date": "2026-12-23",
+   "line": "Chicken Satay Bowl",
+   "name": "Chicken Satay Bowl",
+   "desc": "Reisnudeln · Gegrilltes Poulet Satay · Grüne Bohnen · Rotes Curry · Asia Krautsalat · Kräutersalat · Thai Chilli",
+   "diet": "meat",
+   "kcal": null,
+   "protein": null,
+   "carbs": null,
+   "fat": null,
+   "fiber": null,
+   "sugar": null,
+   "salt": null,
+   "weight": null,
+   "estimated": false,
+   "per100": null,
+   "prices": {
+    "stud": 10.9,
+    "staff": 15.9,
+    "ext": 16.9
+   },
+   "allergens": [
+    "Krebstiere",
+    "Fisch",
+    "Erdnüsse",
+    "Soja",
+    "Schalenfrüchte",
+    "Weichtiere"
+   ],
+   "climate": null,
+   "balanced": null,
+   "url": "https://ethz.ch/en/campus/getting-to-know/cafes-restaurants-shops/gastronomy/restaurants-and-cafeterias/hoenggerberg/rice-up.html"
+  },
+  {
+   "mensa": "riceup",
+   "date": "2026-12-23",
+   "line": "Grilled Shrimps",
+   "name": "Grilled Shrimps Bowl",
+   "desc": "Jasmine Rice · Grilled Shrimps · Broccoli · rotes Curry · Asia Krautsalat · Kräutersalat · Puffed Rice",
+   "diet": "fish",
+   "kcal": null,
+   "protein": null,
+   "carbs": null,
+   "fat": null,
+   "fiber": null,
+   "sugar": null,
+   "salt": null,
+   "weight": null,
+   "estimated": false,
+   "per100": null,
+   "prices": {
+    "stud": 11.9,
+    "staff": 16.9,
+    "ext": 17.9
+   },
+   "allergens": [
+    "Krebstiere",
+    "Fisch",
+    "Soja",
+    "Weichtiere"
+   ],
+   "climate": null,
+   "balanced": null,
+   "url": "https://ethz.ch/en/campus/getting-to-know/cafes-restaurants-shops/gastronomy/restaurants-and-cafeterias/hoenggerberg/rice-up.html"
+  },
+  {
+   "mensa": "riceup",
+   "date": "2026-12-23",
+   "line": "Planted Bowl",
+   "name": "Planted Bowl",
+   "desc": "Salatmischung · Planted Chicken Teriyaki · Sweet Corn · Tamarinden Sauce · Asia Kräutersalat · Erdnüsse",
+   "diet": "vegan",
+   "kcal": null,
+   "protein": null,
+   "carbs": null,
+   "fat": null,
+   "fiber": null,
+   "sugar": null,
+   "salt": null,
+   "weight": null,
+   "estimated": false,
+   "per100": null,
+   "prices": {
+    "stud": 10.9,
+    "staff": 15.9,
+    "ext": 16.9
+   },
+   "allergens": [
+    "Erdnüsse",
+    "Sesam",
+    "Sulfite"
+   ],
+   "climate": null,
+   "balanced": null,
+   "url": "https://ethz.ch/en/campus/getting-to-know/cafes-restaurants-shops/gastronomy/restaurants-and-cafeterias/hoenggerberg/rice-up.html"
+  },
+  {
+   "mensa": "riceup",
+   "date": "2026-12-23",
+   "line": "Rice Up! Bowl",
+   "name": "Rice Up! Bowl",
+   "desc": "Jasmine Rice · Poulet-Bällchen · Broccoli · Grünes Curry · Asia Krautsalat · Kräutersalat · Saison Topping",
+   "diet": "meat",
+   "kcal": null,
+   "protein": null,
+   "carbs": null,
+   "fat": null,
+   "fiber": null,
+   "sugar": null,
+   "salt": null,
+   "weight": null,
+   "estimated": false,
+   "per100": null,
+   "prices": {
+    "stud": 8.9,
+    "staff": 13.9,
+    "ext": 14.9
+   },
+   "allergens": [
+    "Krebstiere",
+    "Fisch",
+    "Soja",
+    "Schalenfrüchte",
+    "Sellerie"
+   ],
+   "climate": null,
+   "balanced": null,
+   "url": "https://ethz.ch/en/campus/getting-to-know/cafes-restaurants-shops/gastronomy/restaurants-and-cafeterias/hoenggerberg/rice-up.html"
+  },
+  {
+   "mensa": "riceup",
+   "date": "2026-12-24",
+   "line": " Tofu Cashew Bowl",
+   "name": "Tofu Cashew Bowl",
+   "desc": "Roter Reis · Marinierter Tofu · Saison Gemüse · Satay Sauce · Asia Krautsalat · Kräutersalat · Saison Topping",
+   "diet": "vegan",
+   "kcal": null,
+   "protein": null,
+   "carbs": null,
+   "fat": null,
+   "fiber": null,
+   "sugar": null,
+   "salt": null,
+   "weight": null,
+   "estimated": false,
+   "per100": null,
+   "prices": {
+    "stud": 9.9,
+    "staff": 14.9,
+    "ext": 15.9
+   },
+   "allergens": [
+    "Erdnüsse",
+    "Soja"
+   ],
+   "climate": null,
+   "balanced": null,
+   "url": "https://ethz.ch/en/campus/getting-to-know/cafes-restaurants-shops/gastronomy/restaurants-and-cafeterias/hoenggerberg/rice-up.html"
+  },
+  {
+   "mensa": "riceup",
+   "date": "2026-12-24",
+   "line": "Chicken Satay Bowl",
+   "name": "Chicken Satay Bowl",
+   "desc": "Reisnudeln · Gegrilltes Poulet Satay · Grüne Bohnen · Rotes Curry · Asia Krautsalat · Kräutersalat · Thai Chilli",
+   "diet": "meat",
+   "kcal": null,
+   "protein": null,
+   "carbs": null,
+   "fat": null,
+   "fiber": null,
+   "sugar": null,
+   "salt": null,
+   "weight": null,
+   "estimated": false,
+   "per100": null,
+   "prices": {
+    "stud": 10.9,
+    "staff": 15.9,
+    "ext": 16.9
+   },
+   "allergens": [
+    "Krebstiere",
+    "Fisch",
+    "Erdnüsse",
+    "Soja",
+    "Schalenfrüchte",
+    "Weichtiere"
+   ],
+   "climate": null,
+   "balanced": null,
+   "url": "https://ethz.ch/en/campus/getting-to-know/cafes-restaurants-shops/gastronomy/restaurants-and-cafeterias/hoenggerberg/rice-up.html"
+  },
+  {
+   "mensa": "riceup",
+   "date": "2026-12-24",
+   "line": "Grilled Shrimps",
+   "name": "Grilled Shrimps Bowl",
+   "desc": "Jasmine Rice · Grilled Shrimps · Broccoli · rotes Curry · Asia Krautsalat · Kräutersalat · Puffed Rice",
+   "diet": "fish",
+   "kcal": null,
+   "protein": null,
+   "carbs": null,
+   "fat": null,
+   "fiber": null,
+   "sugar": null,
+   "salt": null,
+   "weight": null,
+   "estimated": false,
+   "per100": null,
+   "prices": {
+    "stud": 11.9,
+    "staff": 16.9,
+    "ext": 17.9
+   },
+   "allergens": [
+    "Krebstiere",
+    "Fisch",
+    "Soja",
+    "Weichtiere"
+   ],
+   "climate": null,
+   "balanced": null,
+   "url": "https://ethz.ch/en/campus/getting-to-know/cafes-restaurants-shops/gastronomy/restaurants-and-cafeterias/hoenggerberg/rice-up.html"
+  },
+  {
+   "mensa": "riceup",
+   "date": "2026-12-24",
+   "line": "Planted Bowl",
+   "name": "Planted Bowl",
+   "desc": "Salatmischung · Planted Chicken Teriyaki · Sweet Corn · Tamarinden Sauce · Asia Kräutersalat · Erdnüsse",
+   "diet": "vegan",
+   "kcal": null,
+   "protein": null,
+   "carbs": null,
+   "fat": null,
+   "fiber": null,
+   "sugar": null,
+   "salt": null,
+   "weight": null,
+   "estimated": false,
+   "per100": null,
+   "prices": {
+    "stud": 10.9,
+    "staff": 15.9,
+    "ext": 16.9
+   },
+   "allergens": [
+    "Erdnüsse",
+    "Sesam",
+    "Sulfite"
+   ],
+   "climate": null,
+   "balanced": null,
+   "url": "https://ethz.ch/en/campus/getting-to-know/cafes-restaurants-shops/gastronomy/restaurants-and-cafeterias/hoenggerberg/rice-up.html"
+  },
+  {
+   "mensa": "riceup",
+   "date": "2026-12-24",
+   "line": "Rice Up! Bowl",
+   "name": "Rice Up! Bowl",
+   "desc": "Jasmine Rice · Poulet-Bällchen · Broccoli · Grünes Curry · Asia Krautsalat · Kräutersalat · Saison Topping",
+   "diet": "meat",
+   "kcal": null,
+   "protein": null,
+   "carbs": null,
+   "fat": null,
+   "fiber": null,
+   "sugar": null,
+   "salt": null,
+   "weight": null,
+   "estimated": false,
+   "per100": null,
+   "prices": {
+    "stud": 8.9,
+    "staff": 13.9,
+    "ext": 14.9
+   },
+   "allergens": [
+    "Krebstiere",
+    "Fisch",
+    "Soja",
+    "Schalenfrüchte",
+    "Sellerie"
+   ],
+   "climate": null,
+   "balanced": null,
+   "url": "https://ethz.ch/en/campus/getting-to-know/cafes-restaurants-shops/gastronomy/restaurants-and-cafeterias/hoenggerberg/rice-up.html"
+  },
+  {
+   "mensa": "riceup",
+   "date": "2026-12-25",
+   "line": " Tofu Cashew Bowl",
+   "name": "Tofu Cashew Bowl",
+   "desc": "Roter Reis · Marinierter Tofu · Saison Gemüse · Satay Sauce · Asia Krautsalat · Kräutersalat · Saison Topping",
+   "diet": "vegan",
+   "kcal": null,
+   "protein": null,
+   "carbs": null,
+   "fat": null,
+   "fiber": null,
+   "sugar": null,
+   "salt": null,
+   "weight": null,
+   "estimated": false,
+   "per100": null,
+   "prices": {
+    "stud": 9.9,
+    "staff": 14.9,
+    "ext": 15.9
+   },
+   "allergens": [
+    "Erdnüsse",
+    "Soja"
+   ],
+   "climate": null,
+   "balanced": null,
+   "url": "https://ethz.ch/en/campus/getting-to-know/cafes-restaurants-shops/gastronomy/restaurants-and-cafeterias/hoenggerberg/rice-up.html"
+  },
+  {
+   "mensa": "riceup",
+   "date": "2026-12-25",
+   "line": "Chicken Satay Bowl",
+   "name": "Chicken Satay Bowl",
+   "desc": "Reisnudeln · Gegrilltes Poulet Satay · Grüne Bohnen · Rotes Curry · Asia Krautsalat · Kräutersalat · Thai Chilli",
+   "diet": "meat",
+   "kcal": null,
+   "protein": null,
+   "carbs": null,
+   "fat": null,
+   "fiber": null,
+   "sugar": null,
+   "salt": null,
+   "weight": null,
+   "estimated": false,
+   "per100": null,
+   "prices": {
+    "stud": 10.9,
+    "staff": 15.9,
+    "ext": 16.9
+   },
+   "allergens": [
+    "Krebstiere",
+    "Fisch",
+    "Erdnüsse",
+    "Soja",
+    "Schalenfrüchte",
+    "Weichtiere"
+   ],
+   "climate": null,
+   "balanced": null,
+   "url": "https://ethz.ch/en/campus/getting-to-know/cafes-restaurants-shops/gastronomy/restaurants-and-cafeterias/hoenggerberg/rice-up.html"
+  },
+  {
+   "mensa": "riceup",
+   "date": "2026-12-25",
+   "line": "Grilled Shrimps",
+   "name": "Grilled Shrimps Bowl",
+   "desc": "Jasmine Rice · Grilled Shrimps · Broccoli · rotes Curry · Asia Krautsalat · Kräutersalat · Puffed Rice",
+   "diet": "fish",
+   "kcal": null,
+   "protein": null,
+   "carbs": null,
+   "fat": null,
+   "fiber": null,
+   "sugar": null,
+   "salt": null,
+   "weight": null,
+   "estimated": false,
+   "per100": null,
+   "prices": {
+    "stud": 11.9,
+    "staff": 16.9,
+    "ext": 17.9
+   },
+   "allergens": [
+    "Krebstiere",
+    "Fisch",
+    "Soja",
+    "Weichtiere"
+   ],
+   "climate": null,
+   "balanced": null,
+   "url": "https://ethz.ch/en/campus/getting-to-know/cafes-restaurants-shops/gastronomy/restaurants-and-cafeterias/hoenggerberg/rice-up.html"
+  },
+  {
+   "mensa": "riceup",
+   "date": "2026-12-25",
+   "line": "Planted Bowl",
+   "name": "Planted Bowl",
+   "desc": "Salatmischung · Planted Chicken Teriyaki · Sweet Corn · Tamarinden Sauce · Asia Kräutersalat · Erdnüsse",
+   "diet": "vegan",
+   "kcal": null,
+   "protein": null,
+   "carbs": null,
+   "fat": null,
+   "fiber": null,
+   "sugar": null,
+   "salt": null,
+   "weight": null,
+   "estimated": false,
+   "per100": null,
+   "prices": {
+    "stud": 10.9,
+    "staff": 15.9,
+    "ext": 16.9
+   },
+   "allergens": [
+    "Erdnüsse",
+    "Sesam",
+    "Sulfite"
+   ],
+   "climate": null,
+   "balanced": null,
+   "url": "https://ethz.ch/en/campus/getting-to-know/cafes-restaurants-shops/gastronomy/restaurants-and-cafeterias/hoenggerberg/rice-up.html"
+  },
+  {
+   "mensa": "riceup",
+   "date": "2026-12-25",
+   "line": "Rice Up! Bowl",
+   "name": "Rice Up! Bowl",
+   "desc": "Jasmine Rice · Poulet-Bällchen · Broccoli · Grünes Curry · Asia Krautsalat · Kräutersalat · Saison Topping",
+   "diet": "meat",
+   "kcal": null,
+   "protein": null,
+   "carbs": null,
+   "fat": null,
+   "fiber": null,
+   "sugar": null,
+   "salt": null,
+   "weight": null,
+   "estimated": false,
+   "per100": null,
+   "prices": {
+    "stud": 8.9,
+    "staff": 13.9,
+    "ext": 14.9
+   },
+   "allergens": [
+    "Krebstiere",
+    "Fisch",
+    "Soja",
+    "Schalenfrüchte",
+    "Sellerie"
+   ],
+   "climate": null,
+   "balanced": null,
+   "url": "https://ethz.ch/en/campus/getting-to-know/cafes-restaurants-shops/gastronomy/restaurants-and-cafeterias/hoenggerberg/rice-up.html"
   }
  ],
  "errors": [
@@ -1862,27 +1211,27 @@
   },
   {
    "mensa": "untere",
-   "error": "KeyError: 'dish'",
+   "error": "menu page returned no dishes",
    "kept": 0
   },
   {
    "mensa": "raemi59",
-   "error": "KeyError: 'dish'",
+   "error": "menu page returned no dishes",
    "kept": 0
   },
   {
    "mensa": "platte14",
-   "error": "KeyError: 'dish'",
+   "error": "menu page returned no dishes",
    "kept": 0
   },
   {
    "mensa": "insieme",
-   "error": "KeyError: 'dish'",
+   "error": "menu page returned no dishes",
    "kept": 0
   },
   {
    "mensa": "zzm",
-   "error": "KeyError: 'dish'",
+   "error": "menu page returned no dishes",
    "kept": 0
   },
   {
@@ -1892,37 +1241,42 @@
   },
   {
    "mensa": "yard",
-   "error": "KeyError: 'dish'",
+   "error": "menu page returned no dishes",
    "kept": 0
   },
   {
    "mensa": "greenlab",
-   "error": "KeyError: 'dish'",
+   "error": "menu page returned no dishes",
    "kept": 0
   },
   {
    "mensa": "tierspital",
-   "error": "KeyError: 'dish'",
+   "error": "menu page returned no dishes",
    "kept": 0
   },
   {
    "mensa": "binzmuehle",
-   "error": "KeyError: 'dish'",
+   "error": "menu page returned no dishes",
    "kept": 0
   },
   {
    "mensa": "bim11",
-   "error": "KeyError: 'dish'",
+   "error": "menu page returned no dishes",
    "kept": 0
   },
   {
    "mensa": "cityport",
-   "error": "KeyError: 'dish'",
+   "error": "menu page returned no dishes",
+   "kept": 0
+  },
+  {
+   "mensa": "octavo",
+   "error": "menu page returned no dishes",
    "kept": 0
   },
   {
    "mensa": "botgarten",
-   "error": "KeyError: 'dish'",
+   "error": "menu page returned no dishes",
    "kept": 0
   },
   {
@@ -1931,7 +1285,47 @@
    "kept": 0
   },
   {
+   "mensa": "archimedes",
+   "error": "menu page returned no dishes",
+   "kept": 0
+  },
+  {
+   "mensa": "clausiusbar",
+   "error": "menu page returned no dishes",
+   "kept": 0
+  },
+  {
+   "mensa": "tannenbar",
+   "error": "menu page returned no dishes",
+   "kept": 0
+  },
+  {
    "mensa": "polysnack",
+   "error": "menu page returned no dishes",
+   "kept": 0
+  },
+  {
+   "mensa": "dozentenfoyer",
+   "error": "menu page returned no dishes",
+   "kept": 0
+  },
+  {
+   "mensa": "foodmarket",
+   "error": "menu page returned no dishes",
+   "kept": 0
+  },
+  {
+   "mensa": "mendokoro",
+   "error": "menu page returned no dishes",
+   "kept": 0
+  },
+  {
+   "mensa": "alumni",
+   "error": "menu page returned no dishes",
+   "kept": 0
+  },
+  {
+   "mensa": "fusion",
    "error": "menu page returned no dishes",
    "kept": 0
   }
